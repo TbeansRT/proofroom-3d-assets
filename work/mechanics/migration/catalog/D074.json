@@ -1,0 +1,59 @@
+{
+  "terminals": {
+    "E1": {
+      "span": 0
+    },
+    "E5": {
+      "span": 1
+    },
+    "E8": {
+      "span": 0
+    },
+    "E12": {
+      "rings": 6,
+      "reverse": true
+    },
+    "E13": {
+      "span": 0
+    },
+    "E14": {
+      "rings": 6
+    }
+  },
+  "controls": [
+    {
+      "id": "press",
+      "name": "按压扳机",
+      "type": "torque",
+      "local": true,
+      "body": "B4",
+      "vector": [
+        0,
+        0,
+        -0.03
+      ]
+    }
+  ],
+  "testPose": {
+    "p": [
+      -0.049600000000000005,
+      0,
+      0
+    ],
+    "q": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "cradle": {
+    "base": "A3",
+    "cushion": {
+      "rate": 220,
+      "damping": 120,
+      "tear": 0.09
+    }
+  },
+  "source": "沿用旧场景剖视图的游戏位置。单元占用一份原有库存。按压只施加外力。"
+}

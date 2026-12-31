@@ -1,0 +1,12 @@
+table center x px C3 110.27868700667484 width 1065 span 13.1
+PASS focused camera unchanged through selection and drag C3 2.5008827752672205
+released camera span 2.5008827752672205
+PASS kar98k C3 table, pick and drop 1 colliders
+PASS kar98k refitted Space events 0 -> 1 ammo 5 -> 4
+PASS kar98k detached Space events 1 -> 2 ammo 4 -> 3
+table center x px C5 116.22150316250494 width 1065 span 13.1
+PASS focused camera unchanged through selection and drag C5 2.3390852759903398
+released camera span 2.3390852759903398
+PASS smle C5 table, pick and drop 1 colliders
+PASS smle refitted Space events 0 -> 1 ammo 10 -> 9
+PASS smle detached Space events 1 -> 2 ammo 9 -> 8

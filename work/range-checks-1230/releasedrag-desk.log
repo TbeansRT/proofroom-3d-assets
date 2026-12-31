@@ -1,0 +1,16 @@
+before sten 已取下 false true 75 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS sten C1 direct landed [ '-2.36', '-4.05', '1.34' ] 已装回T 形托与三角托耳
+before m3 已取下 false true 11 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS m3 C2 direct landed [ '-3.32', '-5.42', '3.33' ] 已装回钢丝托
+before kar98k 已取下 false true 113 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS kar98k C3 direct landed [ '-2.26', '-4.20', '2.16' ] 已装回托底板
+before m1911 已取下 false true 1027 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS m1911 C1 direct landed [ '-0.07', '-7.22', '-1.34' ] 已装回左木握片
+before smle 已取下 false true 114 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS smle C5 direct landed [ '-2.54', '-4.21', '1.55' ] 已装回托底板
+before glock17 已取下 false true 5 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS glock17 D2 direct landed [ '-0.12', '-7.22', '-2.31' ] 已装回后照门
+before p320 已取下 false true 38 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS p320 D2 direct landed [ '-0.52', '-7.22', '-2.54' ] 已装回后照门
+before pdp 已取下 false true 18 金色是选中件，绿色是原位。拖动拿起，松手放下。
+PASS pdp C1 direct landed [ '-0.70', '-7.18', '-2.35' ] 已装回弧形握背片

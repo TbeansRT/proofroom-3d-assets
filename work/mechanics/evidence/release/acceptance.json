@@ -1,0 +1,5811 @@
+[
+  {
+    "group": "motion",
+    "name": "T1-Tx-neg",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          -1.9999748468399048,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          -1.9999748468399048,
+          -4.547473231308885e-10,
+          0
+        ],
+        "v": [
+          -1,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.5,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Tx-pos",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          1.9999748468399048,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          1.9999748468399048,
+          -4.547473231308885e-10,
+          0
+        ],
+        "v": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.5,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Ty-neg",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          0,
+          -1.9999748468399048,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          9.09494646261777e-10,
+          -1.9999748468399048,
+          0
+        ],
+        "v": [
+          0,
+          -1,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.5,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Ty-pos",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          0,
+          1.9999748468399048,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          9.09494646261777e-10,
+          1.9999748468399048,
+          0
+        ],
+        "v": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.5,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Tz-neg",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          0,
+          0,
+          -1.9999748468399048
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          9.09494646261777e-10,
+          -4.547473231308885e-10,
+          -1.9999748468399048
+        ],
+        "v": [
+          0,
+          0,
+          -1
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.5,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Tz-pos",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          0,
+          0,
+          1.9999748468399048
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          9.09494646261777e-10,
+          -4.547473231308885e-10,
+          1.9999748468399048
+        ],
+        "v": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.5,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Rx-neg",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          0,
+          -6.439613842168512e-10,
+          -4.1349951240832183e-10
+        ],
+        "q": [
+          -0.8414641618728638,
+          0,
+          0,
+          0.5403130054473877
+        ],
+        "com": [
+          9.09494646261777e-10,
+          -4.5473017018515804e-10,
+          5.88418203051333e-15
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          -0.9999998807907104,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.0005208330616976249,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Rx-pos",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          0,
+          -6.439613842168512e-10,
+          4.1349951240832183e-10
+        ],
+        "q": [
+          0.8414641618728638,
+          0,
+          0,
+          0.5403130054473877
+        ],
+        "com": [
+          9.09494646261777e-10,
+          -4.5473017018515804e-10,
+          -5.88418203051333e-15
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0.9999998807907104,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0.0005208332945282131,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Ry-neg",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          1.2879198818538384e-09,
+          -5.764561470133456e-17,
+          -8.270000240173658e-10
+        ],
+        "q": [
+          2.4447457946941142e-14,
+          -0.8414637446403503,
+          -4.890113203259716e-08,
+          0.5403135418891907
+        ],
+        "com": [
+          9.094587860580816e-10,
+          -4.5474743415319097e-10,
+          1.1157741397482823e-14
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          8.171241461241152e-14,
+          -0.9999992847442627,
+          -5.811432401969796e-08
+        ],
+        "mass": 1,
+        "kinetic": 0.001770832370965346,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Ry-pos",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          1.2879198818538384e-09,
+          5.764562131877946e-17,
+          8.270000240173658e-10
+        ],
+        "q": [
+          2.4447457946941142e-14,
+          0.8414637446403503,
+          4.890113203259716e-08,
+          0.5403135418891907
+        ],
+        "com": [
+          9.094587860580816e-10,
+          -4.5474721210858604e-10,
+          -1.1268763699945339e-14
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          8.171241461241152e-14,
+          0.9999992847442627,
+          5.811432401969796e-08
+        ],
+        "mass": 1,
+        "kinetic": 0.001770832370965346,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Rz-neg",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          1.7015344688786627e-09,
+          1.8306106630561203e-10,
+          -1.2515242667927309e-17
+        ],
+        "q": [
+          -7.306308336119116e-14,
+          -5.75319774043237e-08,
+          -0.8414645791053772,
+          0.5403122901916504
+        ],
+        "com": [
+          9.09565700535353e-10,
+          -4.5471720833134555e-10,
+          -1.0422475718168149e-21
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          2.291500322826323e-13,
+          -6.837034050022339e-08,
+          -1.000000238418579
+        ],
+        "mass": 1,
+        "kinetic": 0.002083334668229329,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "T1-Rz-pos",
+    "measurements": {
+      "end": {
+        "id": "a",
+        "p": [
+          8.744637236546282e-10,
+          -1.470978894246855e-09,
+          1.0057543484244454e-16
+        ],
+        "q": [
+          -7.306308336119116e-14,
+          5.75319774043237e-08,
+          0.8414645791053772,
+          0.5403122901916504
+        ],
+        "com": [
+          9.095050268470573e-10,
+          -4.5473691479003264e-10,
+          1.998468359928115e-21
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          2.291500322826323e-13,
+          6.837034050022339e-08,
+          1.000000238418579
+        ],
+        "mass": 1,
+        "kinetic": 0.002083334668229329,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "eccentric-neg",
+    "measurements": {
+      "omega": [
+        -1.4210854715202004e-13,
+        -1.6408786507327022e-07,
+        -2.4000048637390137
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "eccentric-pos",
+    "measurements": {
+      "omega": [
+        -1.4210854715202004e-13,
+        1.6408786507327022e-07,
+        2.4000048637390137
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "gravity-half-step",
+    "measurements": {
+      "verticalErrors": [
+        0.0012751150131224964,
+        0.0006348419189452503
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "equal-shape-density",
+    "measurements": {
+      "speeds": [
+        0.30000001192092896,
+        0.10000000149011612
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "motion",
+    "name": "faceted-cylinder",
+    "measurements": {
+      "expected": {
+        "m": 2.2616501060860728,
+        "J": 0.016281745547461726
+      },
+      "actual": {
+        "mass": 2.261657238006592,
+        "velocity": [
+          1.8189894035458565e-12,
+          -1.4730466318724211e-05,
+          0.9999938011169434
+        ],
+        "energy": 0.008140807624928754
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "plate-mass-0",
+    "measurements": {
+      "inertia": [
+        0.32992011308670044,
+        0.8499197959899902,
+        1.1760001182556152
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "plate-mass-0.17",
+    "measurements": {
+      "inertia": [
+        0.32992011308670044,
+        1.1246224641799927,
+        0.7985424995422363
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-center",
+    "measurements": {
+      "first": null,
+      "maxDepth": 0,
+      "final": [
+        0,
+        0,
+        -0.2500030994415283
+      ],
+      "v": [
+        0,
+        0,
+        -0.9999998807907104
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-rim",
+    "measurements": {
+      "first": {
+        "tick": 50,
+        "localCOM": [
+          0.08955501019954681,
+          0,
+          0.04268563538789749
+        ],
+        "contacts": [
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0.9166673421859741,
+            "normalLoss": 0.42013949155807495,
+            "slipLoss": 0,
+            "tangentImpulse": 0,
+            "normal": [
+              -0.39965102076530457,
+              0,
+              0.9166674017906189
+            ],
+            "point": [
+              0.10000000401494122,
+              0,
+              0.019999999001671764
+            ],
+            "pointB": [
+              0.09999128178599262,
+              0,
+              0.020020004913161304
+            ],
+            "site": [
+              0.09999564290046692,
+              0,
+              0.020010001957416534
+            ],
+            "penetration": 2.9528513550758362e-05,
+            "features": [
+              0,
+              0
+            ],
+            "closingSpeed": 0.9166672925153492
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              0.10000000149011612,
+              0,
+              0.019999999552965164
+            ],
+            "normal": [
+              -0.4155939221382141,
+              0,
+              0.9095503091812134
+            ],
+            "penetration": 2.6654452085494995e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              0.10000000149011612,
+              0,
+              0.019999999552965164
+            ],
+            "normal": [
+              -0.4182227849960327,
+              0,
+              0.9083444476127625
+            ],
+            "penetration": 2.5294721126556396e-05,
+            "features": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "maxDepth": 2.9528513550758362e-05,
+      "final": [
+        -0.017296679317951202,
+        0,
+        -0.0038997335359454155
+      ],
+      "v": [
+        -0.36634698510169983,
+        0,
+        -0.15972089767456055
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-solid",
+    "measurements": {
+      "first": {
+        "tick": 50,
+        "localCOM": [
+          4.923996210770554e-10,
+          2.461998105385277e-10,
+          0.044969432055950165
+        ],
+        "contacts": [
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -3.725290298461914e-09,
+              -1.862645149230957e-09,
+              0.019999999552965164
+            ],
+            "normal": [
+              1.49011640360186e-07,
+              7.4505820180093e-08,
+              1
+            ],
+            "penetration": 5.587935447692871e-09,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 1,
+            "normalLoss": 0.4999999403953552,
+            "slipLoss": 0,
+            "tangentImpulse": 0,
+            "normal": [
+              1.49011640360186e-07,
+              7.4505820180093e-08,
+              1
+            ],
+            "point": [
+              -3.72529032621741e-09,
+              -1.862645163108705e-09,
+              0.01999999862164259
+            ],
+            "pointB": [
+              -3.7252911588848376e-09,
+              -1.8626455794424188e-09,
+              0.019999993033707142
+            ],
+            "site": [
+              -3.725290742551124e-09,
+              -1.862645371275562e-09,
+              0.019999995827674866
+            ],
+            "penetration": 3.181584179401398e-05,
+            "features": [
+              0,
+              0
+            ],
+            "closingSpeed": 0.9999998807907104
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -3.725290298461914e-09,
+              -1.862645149230957e-09,
+              0.019999999552965164
+            ],
+            "normal": [
+              1.5497973038236523e-07,
+              7.748986519118262e-08,
+              1
+            ],
+            "penetration": 3.1577423214912415e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -3.725290298461914e-09,
+              -1.862645149230957e-09,
+              0.019999999552965164
+            ],
+            "normal": [
+              1.579636688120445e-07,
+              7.898183440602224e-08,
+              1
+            ],
+            "penetration": 3.133900463581085e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -3.725290298461914e-09,
+              -1.862645149230957e-09,
+              0.019999999552965164
+            ],
+            "normal": [
+              1.609475646091596e-07,
+              8.04737823045798e-08,
+              1
+            ],
+            "penetration": 3.110431134700775e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -3.725290298461914e-09,
+              -1.862645149230957e-09,
+              0.019999999552965164
+            ],
+            "normal": [
+              1.6393155988225772e-07,
+              8.196577994112886e-08,
+              1
+            ],
+            "penetration": 3.0895695090293884e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -3.725290298461914e-09,
+              -1.862645149230957e-09,
+              0.019999999552965164
+            ],
+            "normal": [
+              1.6691546989022754e-07,
+              8.345773494511377e-08,
+              1
+            ],
+            "penetration": 3.068707883358002e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -3.725290298461914e-09,
+              -1.862645149230957e-09,
+              0.019999999552965164
+            ],
+            "normal": [
+              1.689141271299377e-07,
+              8.445706356496885e-08,
+              1
+            ],
+            "penetration": 3.0567869544029236e-05,
+            "features": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "maxDepth": 3.181584179401398e-05,
+      "final": [
+        4.395509023424893e-08,
+        2.1977520248128712e-08,
+        0.044974975287914276
+      ],
+      "v": [
+        1.4901161193847656e-07,
+        7.450580596923828e-08,
+        2.2737367544323206e-13
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-moved",
+    "measurements": {
+      "first": null,
+      "maxDepth": 0,
+      "final": [
+        0.17000000178813934,
+        0,
+        -0.2500030994415283
+      ],
+      "v": [
+        0,
+        0,
+        -0.9999998807907104
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-flipped",
+    "measurements": {
+      "first": null,
+      "maxDepth": 0,
+      "final": [
+        0.17000000178813932,
+        0,
+        -0.2500030994415283
+      ],
+      "v": [
+        6.707819172309056e-24,
+        0,
+        -0.9999998807907104
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-flipped-edge",
+    "measurements": {
+      "first": {
+        "tick": 50,
+        "localCOM": [
+          0.2595548927783966,
+          0,
+          0.04268565401434895
+        ],
+        "contacts": [
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0.9166669845581055,
+            "normalLoss": 0.4201391935348511,
+            "slipLoss": 0,
+            "tangentImpulse": 0,
+            "normal": [
+              0.39965176582336426,
+              0,
+              -0.9166670441627502
+            ],
+            "point": [
+              -0.2699999927710732,
+              0,
+              -0.01999999846230105
+            ],
+            "pointB": [
+              -0.2699912668038169,
+              0,
+              -0.020020012903112616
+            ],
+            "site": [
+              -0.26999562978744507,
+              0,
+              -0.020010005682706833
+            ],
+            "penetration": 2.948567271232605e-05,
+            "features": [
+              0,
+              0
+            ],
+            "closingSpeed": 0.9166669348875232
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -0.27000001072883606,
+              0,
+              -0.0199999995529652
+            ],
+            "normal": [
+              0.41559627652168274,
+              0,
+              -0.9095491766929626
+            ],
+            "penetration": 2.6635825634002686e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -0.27000001072883606,
+              0,
+              -0.0199999995529652
+            ],
+            "normal": [
+              0.4182267189025879,
+              0,
+              -0.908342719078064
+            ],
+            "penetration": 2.522580325603485e-05,
+            "features": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "maxDepth": 2.948567271232605e-05,
+      "final": [
+        0.15270239114761353,
+        0,
+        -0.0038998289965093322
+      ],
+      "v": [
+        -0.3663474917411804,
+        0,
+        -0.15972147881984705
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-turned",
+    "measurements": {
+      "first": null,
+      "maxDepth": 0,
+      "final": [
+        0,
+        0,
+        -0.2500030994415283
+      ],
+      "v": [
+        0,
+        0,
+        -0.9999998807907104
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "hole-turned-edge",
+    "measurements": {
+      "first": {
+        "tick": 50,
+        "localCOM": [
+          -0.08955501019954681,
+          0,
+          0.042685661464929595
+        ],
+        "contacts": [
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0.9166673421859741,
+            "normalLoss": 0.42013946175575256,
+            "slipLoss": 0,
+            "tangentImpulse": 0,
+            "normal": [
+              0.9166672229766846,
+              0,
+              -0.3996511697769165
+            ],
+            "point": [
+              0.019999999314061823,
+              0,
+              0.1000000055053839
+            ],
+            "pointB": [
+              0.020020012051351843,
+              0,
+              0.09999128029554993
+            ],
+            "site": [
+              0.020010005682706833,
+              0,
+              0.09999564290046692
+            ],
+            "penetration": 2.9534101486206055e-05,
+            "features": [
+              0,
+              0
+            ],
+            "closingSpeed": 0.916667113701436
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              0.019999995445540125,
+              0,
+              0.09999999875183271
+            ],
+            "normal": [
+              0.9095500707626343,
+              0,
+              -0.4155944585800171
+            ],
+            "penetration": 2.6648864150047302e-05,
+            "features": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": "panel",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              0.019999995445540125,
+              0,
+              0.09999999875183271
+            ],
+            "normal": [
+              0.9083446264266968,
+              0,
+              -0.41822224855422974
+            ],
+            "penetration": 2.526305615901947e-05,
+            "features": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "maxDepth": 2.9534101486206055e-05,
+      "final": [
+        0.01729668490588665,
+        0,
+        -0.00389971258118749
+      ],
+      "v": [
+        0.36634713411331177,
+        0,
+        -0.15972106158733373
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0",
+    "measurements": {
+      "idealImpactTick": 48,
+      "firstLoad": 49,
+      "speeds": [
+        0.49999988079071045,
+        0.4999999701976776
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-240-1",
+    "measurements": {
+      "idealImpactTick": 48.125,
+      "firstLoad": 49,
+      "speeds": [
+        0.4999999403953552,
+        0.4999999403953552
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-240-2",
+    "measurements": {
+      "idealImpactTick": 48.25,
+      "firstLoad": 49,
+      "speeds": [
+        0.49999988079071045,
+        0.4999999701976776
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-240-3",
+    "measurements": {
+      "idealImpactTick": 48.375,
+      "firstLoad": 49,
+      "speeds": [
+        0.4999998211860657,
+        0.4999999403953552
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-240-4",
+    "measurements": {
+      "idealImpactTick": 48.5,
+      "firstLoad": 49,
+      "speeds": [
+        0.49999988079071045,
+        0.5
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-240-5",
+    "measurements": {
+      "idealImpactTick": 48.625,
+      "firstLoad": 49,
+      "speeds": [
+        0.49999988079071045,
+        0.4999999701976776
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-240-6",
+    "measurements": {
+      "idealImpactTick": 48.75,
+      "firstLoad": 49,
+      "speeds": [
+        0.49999991059303284,
+        0.4999999403953552
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-240-7",
+    "measurements": {
+      "idealImpactTick": 48.875,
+      "firstLoad": 49,
+      "speeds": [
+        0.49999988079071045,
+        0.5
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-0",
+    "measurements": {
+      "idealImpactTick": 96,
+      "firstLoad": 97,
+      "speeds": [
+        0.49999985098838806,
+        0.49999991059303284
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-1",
+    "measurements": {
+      "idealImpactTick": 96.125,
+      "firstLoad": 97,
+      "speeds": [
+        0.4999997913837433,
+        0.49999985098838806
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-2",
+    "measurements": {
+      "idealImpactTick": 96.25,
+      "firstLoad": 97,
+      "speeds": [
+        0.4999997913837433,
+        0.49999985098838806
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-3",
+    "measurements": {
+      "idealImpactTick": 96.375,
+      "firstLoad": 97,
+      "speeds": [
+        0.4999999403953552,
+        0.4999999403953552
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-4",
+    "measurements": {
+      "idealImpactTick": 96.5,
+      "firstLoad": 97,
+      "speeds": [
+        0.4999997913837433,
+        0.4999998211860657
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-5",
+    "measurements": {
+      "idealImpactTick": 96.625,
+      "firstLoad": 97,
+      "speeds": [
+        0.4999998211860657,
+        0.49999985098838806
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-6",
+    "measurements": {
+      "idealImpactTick": 96.75,
+      "firstLoad": 97,
+      "speeds": [
+        0.49999985098838806,
+        0.49999991059303284
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0-480-7",
+    "measurements": {
+      "idealImpactTick": 96.875,
+      "firstLoad": 97,
+      "speeds": [
+        0.4999999403953552,
+        0.4999999701976776
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8",
+    "measurements": {
+      "idealImpactTick": 48,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-240-1",
+    "measurements": {
+      "idealImpactTick": 48.125,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999998569488525
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-240-2",
+    "measurements": {
+      "idealImpactTick": 48.25,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999998569488525
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-240-3",
+    "measurements": {
+      "idealImpactTick": 48.375,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-240-4",
+    "measurements": {
+      "idealImpactTick": 48.5,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-240-5",
+    "measurements": {
+      "idealImpactTick": 48.625,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-240-6",
+    "measurements": {
+      "idealImpactTick": 48.75,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-240-7",
+    "measurements": {
+      "idealImpactTick": 48.875,
+      "firstLoad": 49,
+      "speeds": [
+        0.09999996423721313,
+        0.8999998569488525
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-0",
+    "measurements": {
+      "idealImpactTick": 96,
+      "firstLoad": 97,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-1",
+    "measurements": {
+      "idealImpactTick": 96.125,
+      "firstLoad": 97,
+      "speeds": [
+        0.10000002384185791,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-2",
+    "measurements": {
+      "idealImpactTick": 96.25,
+      "firstLoad": 97,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-3",
+    "measurements": {
+      "idealImpactTick": 96.375,
+      "firstLoad": 97,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-4",
+    "measurements": {
+      "idealImpactTick": 96.5,
+      "firstLoad": 97,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-5",
+    "measurements": {
+      "idealImpactTick": 96.625,
+      "firstLoad": 97,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-6",
+    "measurements": {
+      "idealImpactTick": 96.75,
+      "firstLoad": 97,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "two-balls-e0.8-480-7",
+    "measurements": {
+      "idealImpactTick": 96.875,
+      "firstLoad": 97,
+      "speeds": [
+        0.09999996423721313,
+        0.8999999165534973
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "rough-plane",
+    "measurements": {
+      "runs": [
+        {
+          "mu": 0,
+          "firstOutside": null,
+          "maxPenetration": 2.952797331090551e-05
+        },
+        {
+          "mu": 0.4,
+          "firstOutside": null,
+          "maxPenetration": 2.9929282391094603e-05
+        }
+      ],
+      "speeds": [
+        1,
+        -7.710987119935453e-07
+      ],
+      "heights": [
+        0.04997070133686066,
+        0.049970682710409164
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "rough-plane-half-step",
+    "measurements": {
+      "runs": [
+        {
+          "mu": 0,
+          "firstOutside": null,
+          "maxPenetration": 2.976807445520535e-05
+        },
+        {
+          "mu": 0.4,
+          "firstOutside": null,
+          "maxPenetration": 2.9764840292045847e-05
+        }
+      ],
+      "speeds": [
+        1,
+        -7.556463060609531e-06
+      ],
+      "heights": [
+        0.049970731139183044,
+        0.04997071623802185
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "thin-wall",
+    "measurements": {
+      "firstLoad": 1,
+      "final": {
+        "id": "probe",
+        "p": [
+          -0.0059748427011072636,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          -0.0059748427011072636,
+          0,
+          0
+        ],
+        "v": [
+          -6.193295121192932e-08,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 1.9178452229096088e-15,
+        "surface": {
+          "heat": 36,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        },
+        "displacement": [
+          0.0140251568518579,
+          0,
+          0
+        ],
+        "deltaP": [
+          0,
+          0,
+          0
+        ],
+        "contacts": [
+          {
+            "a": "sheet",
+            "b": "probe",
+            "normalImpulse": 0,
+            "point": [
+              -0.0010000000474974513,
+              0,
+              0
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "penetration": 2.5157351046800613e-05,
+            "features": [
+              0,
+              0
+            ]
+          }
+        ],
+        "normalImpulse": 0,
+        "penetration": 2.5157351046800613e-05,
+        "reaction": [
+          0,
+          0,
+          0
+        ],
+        "links": [],
+        "axes": [
+          "接触",
+          "自由",
+          "自由",
+          "自由",
+          "自由",
+          "自由"
+        ],
+        "sources": [],
+        "supported": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "reference": null,
+        "dof": 6
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "incline--0.25",
+    "measurements": {
+      "localCOM": [
+        0.30369555955859834,
+        0.04997082161133885,
+        2.2804767922934843e-06
+      ],
+      "localV": [
+        1.21351366791621,
+        -7.413445575945449e-07,
+        4.941188308293931e-06
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "contact",
+    "name": "incline-0.25",
+    "measurements": {
+      "localCOM": [
+        -0.30369555955859834,
+        0.04997082161133885,
+        2.2804767922934843e-06
+      ],
+      "localV": [
+        -1.21351366791621,
+        -7.413445575945449e-07,
+        4.941188308293931e-06
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Tx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 1,
+      "reported": [
+        1,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Tx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -1,
+      "reported": [
+        -1,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Ty-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 1,
+      "reported": [
+        0,
+        1,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Ty-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -1,
+      "reported": [
+        0,
+        -1,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Tz-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 1,
+      "reported": [
+        0,
+        0,
+        1
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Tz-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -1,
+      "reported": [
+        0,
+        0,
+        -1
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Rx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Rx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Ry-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 4.764414778704378e-44,
+      "reaction": 0.0035416666666666674,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Ry-pos",
+    "measurements": {
+      "mobile": false,
+      "response": -4.764414778704378e-44,
+      "reaction": -0.0035416666666666674,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Rz-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0041666666666666675,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "fixed-Rz-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0041666666666666675,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Tx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -4.963082020956941e-17,
+      "reaction": 1,
+      "reported": [
+        1,
+        -9.926164041913882e-17,
+        -3.7295466452861006e-31
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Tx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 4.963082020956941e-17,
+      "reaction": -1,
+      "reported": [
+        -1,
+        9.926164041913882e-17,
+        3.7295466452861006e-31
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Ty-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -1.9852328083827764e-16,
+      "reaction": 0.9999999999999998,
+      "reported": [
+        -9.926164041913882e-17,
+        0.9999999999999998,
+        -7.459093290572201e-31
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Ty-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 1.9852328083827764e-16,
+      "reaction": -0.9999999999999998,
+      "reported": [
+        9.926164041913882e-17,
+        -0.9999999999999998,
+        7.459093290572201e-31
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Tz-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -2.802596928649634e-45,
+      "reaction": 1,
+      "reported": [
+        -3.7295466452861006e-31,
+        -7.459093290572201e-31,
+        1
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Tz-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 2.802596928649634e-45,
+      "reaction": -1,
+      "reported": [
+        3.7295466452861006e-31,
+        7.459093290572201e-31,
+        -1
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Rx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Rx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Ry-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0035416666666666674,
+      "reported": [
+        2.2823428480443288e-26,
+        4.5646856960886576e-26,
+        1.7150912294410734e-40
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Ry-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0035416666666666674,
+      "reported": [
+        -2.2823428480443288e-26,
+        -4.5646856960886576e-26,
+        -1.7150912294410734e-40
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Rz-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999998807907104,
+      "reaction": 4.96705373012607e-10,
+      "reported": [
+        -4.580600898584919e-10,
+        -9.078305884813176e-10,
+        8.271806125530277e-25
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "hinge-Rz-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999998807907104,
+      "reaction": -4.96705373012607e-10,
+      "reported": [
+        4.5142839466549844e-10,
+        9.111464360778143e-10,
+        -8.271806125530277e-25
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Tx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 1,
+      "reported": [
+        1,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Tx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -1,
+      "reported": [
+        -1,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Ty-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 1,
+      "reported": [
+        0,
+        1,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Ty-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -1,
+      "reported": [
+        0,
+        -1,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Tz-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -1,
+      "reaction": 0,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Tz-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 1,
+      "reaction": 0,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Rx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Rx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Ry-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 4.764414778704378e-44,
+      "reaction": 0.0035416666666666674,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Ry-pos",
+    "measurements": {
+      "mobile": false,
+      "response": -4.764414778704378e-44,
+      "reaction": -0.0035416666666666674,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Rz-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0041666666666666675,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "slider-Rz-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0041666666666666675,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "约束"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Tx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -4.963082020956941e-17,
+      "reaction": 1,
+      "reported": [
+        1,
+        -9.926164041913882e-17,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Tx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 4.963082020956941e-17,
+      "reaction": -1,
+      "reported": [
+        -1,
+        9.926164041913882e-17,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Ty-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -1.9852328083827764e-16,
+      "reaction": 0.9999999999999998,
+      "reported": [
+        -9.926164041913882e-17,
+        0.9999999999999998,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Ty-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 1.9852328083827764e-16,
+      "reaction": -0.9999999999999998,
+      "reported": [
+        9.926164041913882e-17,
+        -0.9999999999999998,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Tz-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -1,
+      "reaction": 0,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Tz-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 1,
+      "reaction": 0,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Rx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Rx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0010416666666666669,
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Ry-neg",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": 0.0035416666666666674,
+      "reported": [
+        2.2823428480443288e-26,
+        4.5646856960886576e-26,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Ry-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 0,
+      "reaction": -0.0035416666666666674,
+      "reported": [
+        -2.2823428480443288e-26,
+        -4.5646856960886576e-26,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Rz-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999998807907104,
+      "reaction": 4.96705373012607e-10,
+      "reported": [
+        -4.580600898584919e-10,
+        -9.078305884813176e-10,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "cylinder-Rz-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999998807907104,
+      "reaction": -4.96705373012607e-10,
+      "reported": [
+        4.5142839466549844e-10,
+        9.111464360778143e-10,
+        0
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "自由",
+        "约束",
+        "约束",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Tx-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -4.963082020956941e-17,
+      "reaction": 1,
+      "reported": [
+        1,
+        -9.926164041913882e-17,
+        6.786507258743947e-24
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Tx-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 4.963082020956941e-17,
+      "reaction": -1,
+      "reported": [
+        -1,
+        9.926164041913882e-17,
+        -6.786507258743947e-24
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Ty-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -1.9852328083827764e-16,
+      "reaction": 0.9999999999999998,
+      "reported": [
+        -9.926164041913882e-17,
+        0.9999999999999998,
+        1.3573014517487894e-23
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Ty-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 1.9852328083827764e-16,
+      "reaction": -0.9999999999999998,
+      "reported": [
+        9.926164041913882e-17,
+        -0.9999999999999998,
+        -1.3573014517487894e-23
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Tz-neg",
+    "measurements": {
+      "mobile": false,
+      "response": -4.3208002966345035e-16,
+      "reaction": 0.9999999999999996,
+      "reported": [
+        6.786507258743947e-24,
+        1.3573014517487894e-23,
+        0.9999999999999996
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Tz-pos",
+    "measurements": {
+      "mobile": false,
+      "response": 4.3208002966345035e-16,
+      "reaction": -0.9999999999999996,
+      "reported": [
+        -6.786507258743947e-24,
+        -1.3573014517487894e-23,
+        -0.9999999999999996
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Rx-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999998807907104,
+      "reaction": 1.2417634325315174e-10,
+      "reported": [
+        2.904439578644489e-29,
+        1.6579287855783553e-12,
+        4.547442700175708e-10
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Rx-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999998807907104,
+      "reaction": -1.2417634325315174e-10,
+      "reported": [
+        2.9038232810622853e-29,
+        1.6579287855783553e-12,
+        -4.547442700175708e-10
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Ry-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999995231628418,
+      "reaction": 1.6887982687632808e-09,
+      "reported": [
+        -3.3158814236045053e-12,
+        -5.285438276135796e-17,
+        9.094882069682342e-10
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Ry-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999995231628418,
+      "reaction": -1.6887982687632808e-09,
+      "reported": [
+        -3.3158287313789225e-12,
+        5.285438276135796e-17,
+        -9.094882069682342e-10
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Rz-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999998807907104,
+      "reaction": 4.96705373012607e-10,
+      "reported": [
+        -4.580600898584919e-10,
+        -9.078305884813176e-10,
+        6.206828473885958e-17
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "ball-Rz-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999998807907104,
+      "reaction": -4.96705373012607e-10,
+      "reported": [
+        4.5142839466549844e-10,
+        9.111464360778143e-10,
+        -6.229498516625832e-17
+      ],
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Tx-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9978216290473938,
+      "reaction": 0.002178370952606201,
+      "reported": [
+        0.002178370952606201,
+        0,
+        0
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Tx-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9978216290473938,
+      "reaction": -0.002178370952606201,
+      "reported": [
+        -0.002178370952606201,
+        0,
+        0
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Ty-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -1,
+      "reaction": 0,
+      "reported": [
+        -6.555063464475097e-06,
+        0,
+        0
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Ty-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 1,
+      "reaction": 0,
+      "reported": [
+        -6.555063464475097e-06,
+        0,
+        0
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Tz-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -1,
+      "reaction": 0,
+      "reported": [
+        -6.555063464475097e-06,
+        0,
+        0
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Tz-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 1,
+      "reaction": 0,
+      "reported": [
+        -6.555063464475097e-06,
+        0,
+        0
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Rx-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999998807907104,
+      "reaction": 1.2417634325315174e-10,
+      "reported": [
+        -1.321513987922533e-24,
+        3.7353796592182346e-39,
+        2.6081001097592148e-36
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Rx-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999998807907104,
+      "reaction": -1.2417634325315174e-10,
+      "reported": [
+        -1.321513987922533e-24,
+        3.7353796592182346e-39,
+        -2.6081001097592148e-36
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Ry-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999995231628418,
+      "reaction": 1.6887982687632808e-09,
+      "reported": [
+        -3.4873013476905508e-15,
+        1.1467273749078562e-39,
+        1.3764795416602547e-26
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Ry-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999995231628418,
+      "reaction": -1.6887982687632808e-09,
+      "reported": [
+        -3.4871901746162236e-15,
+        -1.146704954132427e-39,
+        -1.37644888085554e-26
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Rz-neg",
+    "measurements": {
+      "mobile": true,
+      "response": -0.9999998807907104,
+      "reaction": 4.96705373012607e-10,
+      "reported": [
+        -9.596115135152017e-13,
+        -2.652900570073907e-24,
+        1.8138317468075104e-31
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "spring-Rz-pos",
+    "measurements": {
+      "mobile": true,
+      "response": 0.9999998807907104,
+      "reaction": -4.96705373012607e-10,
+      "reported": [
+        9.526369493598197e-13,
+        -2.6288941522214473e-24,
+        1.7973606024143534e-31
+      ],
+      "axes": [
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由",
+        "自由"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "rotated-cylinder",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "inclined-slider",
+    "measurements": {
+      "axes": [
+        "联动",
+        "联动",
+        "约束",
+        "约束",
+        "约束",
+        "约束"
+      ],
+      "v": [
+        0.7071067690849304,
+        0.7071067690849304,
+        -3.64153715862181e-12
+      ],
+      "w": [
+        -2.0995445316562957e-19,
+        -2.2772791496649455e-19,
+        -2.3049095084630985e-26
+      ],
+      "sources": [
+        {
+          "id": "frame-a",
+          "type": "slider",
+          "other": "frame",
+          "axis": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0
+          ],
+          "source": "试验夹具的两个局部接点",
+          "offset": 1.68587394200619e-08,
+          "angle": 0,
+          "axes": [
+            "联动",
+            "联动",
+            "约束",
+            "约束",
+            "约束",
+            "约束"
+          ],
+          "dof": 1
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "inclined-cylinder",
+    "measurements": {
+      "axes": [
+        "联动",
+        "联动",
+        "约束",
+        "联动",
+        "联动",
+        "约束"
+      ],
+      "v": [
+        0.7071067690849304,
+        0.7071067690849304,
+        -4.3524714388176733e-10
+      ],
+      "w": [
+        0.30855557322502136,
+        0.308555543422699,
+        4.130912945043974e-09
+      ],
+      "sources": [
+        {
+          "id": "frame-a",
+          "type": "cylinder",
+          "other": "frame",
+          "axis": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0
+          ],
+          "source": "试验夹具的两个局部接点",
+          "offset": 1.6858739420064826e-08,
+          "angle": 4.840610286330062e-08,
+          "axes": [
+            "联动",
+            "联动",
+            "约束",
+            "联动",
+            "联动",
+            "约束"
+          ],
+          "dof": 2
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "inclined-hinge",
+    "measurements": {
+      "axes": [
+        "约束",
+        "约束",
+        "约束",
+        "联动",
+        "联动",
+        "约束"
+      ],
+      "v": [
+        -4.735190646705523e-13,
+        4.735318582561876e-13,
+        -4.209438908553409e-10
+      ],
+      "w": [
+        0.30855557322502136,
+        0.308555543422699,
+        4.130912945043974e-09
+      ],
+      "sources": [
+        {
+          "id": "frame-a",
+          "type": "hinge",
+          "other": "frame",
+          "axis": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0
+          ],
+          "source": "试验夹具的两个局部接点",
+          "offset": 2.3841857932360677e-08,
+          "angle": 4.840610286330062e-08,
+          "axes": [
+            "约束",
+            "约束",
+            "约束",
+            "联动",
+            "联动",
+            "约束"
+          ],
+          "dof": 1
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "joints",
+    "name": "preload-release",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "T5-five-parts",
+    "measurements": {
+      "first": 61,
+      "second": 62,
+      "landed": true
+    },
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "T5-return-panel",
+    "measurements": {
+      "reloadedTick": 391
+    },
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "T5-free-pair",
+    "measurements": {
+      "before": [
+        2,
+        0,
+        0.1999998278915882,
+        -0.029999568090324443
+      ],
+      "after": [
+        2,
+        0,
+        0.1999998278915882,
+        -0.029999572269459422
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "seat-fixed",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "seat-hinge",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "seat-slider",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "seat-cylinder",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "assembly",
+    "name": "seat-ball",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "grab--1-0",
+    "measurements": {
+      "first": {
+        "id": "a",
+        "p": [
+          -0.0014881627866998315,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          -0.0014881618553772569,
+          -4.547473231308885e-10,
+          0
+        ],
+        "v": [
+          -0.6349494457244873,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          4.7378940370599795e-15,
+          6.929796114718556e-08
+        ],
+        "mass": 1,
+        "kinetic": 0.20158039931291682,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "grab--1-0.05",
+    "measurements": {
+      "first": {
+        "id": "a",
+        "p": [
+          -0.0010573511244729161,
+          -1.1368683772161603e-11,
+          8.131516293641283e-19
+        ],
+        "q": [
+          5.421011508662376e-20,
+          4.337429304612783e-10,
+          0.006344064138829708,
+          0.9999799132347107
+        ],
+        "com": [
+          -0.0010573501931503415,
+          -4.545398502031617e-10,
+          2.169110550418976e-20
+        ],
+        "v": [
+          -0.45113641023635864,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          3.7012972597949556e-07,
+          5.413636207580566
+        ],
+        "mass": 1,
+        "kinetic": 0.16281921509222302,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "grab-0-0",
+    "measurements": {
+      "first": {
+        "id": "a",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          9.09494646261777e-10,
+          -4.547473231308885e-10,
+          0
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "grab-0-0.05",
+    "measurements": {
+      "first": {
+        "id": "a",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          9.09494646261777e-10,
+          -4.547473231308885e-10,
+          0
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "mass": 1,
+        "kinetic": 0,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "grab-1-0",
+    "measurements": {
+      "first": {
+        "id": "a",
+        "p": [
+          0.0014881627866998315,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "com": [
+          0.001488163718022406,
+          -4.547473231308885e-10,
+          0
+        ],
+        "v": [
+          0.6349494457244873,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          -4.7378940370599795e-15,
+          -6.929796114718556e-08
+        ],
+        "mass": 1,
+        "kinetic": 0.20158039931291682,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "grab-1-0.05",
+    "measurements": {
+      "first": {
+        "id": "a",
+        "p": [
+          0.0010573511244729161,
+          1.1823431123048067e-11,
+          -7.860465750519907e-19
+        ],
+        "q": [
+          5.421011508662376e-20,
+          -4.337429304612783e-10,
+          -0.006344064138829708,
+          0.9999799132347107
+        ],
+        "com": [
+          0.0010573520557954907,
+          -4.5442682949925484e-10,
+          4.0867892138948024e-22
+        ],
+        "v": [
+          0.45113641023635864,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          -3.7012972597949556e-07,
+          -5.413636207580566
+        ],
+        "mass": 1,
+        "kinetic": 0.16281921509222302,
+        "surface": {
+          "heat": 0,
+          "wear": 0,
+          "friction": 0,
+          "temperatureRise": null
+        }
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "grip-gravity",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "continuous-control",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "drag-blocked",
+    "measurements": {
+      "firstStop": 7
+    },
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "independent-sources",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "hands",
+    "name": "symmetric-couple",
+    "measurements": {
+      "both": [
+        {
+          "id": "a",
+          "p": [
+            -6.236714270024812e-12,
+            1.1730405709287073e-11,
+            -8.020079555493905e-19
+          ],
+          "q": [
+            5.421010862427522e-20,
+            -4.42348768725509e-10,
+            -0.0064699361100792885,
+            0.9999790787696838
+          ],
+          "com": [
+            8.972975140686401e-10,
+            -4.547473508864641e-10,
+            -5.169878828456423e-26
+          ],
+          "v": [
+            -5.204082942356081e-09,
+            0,
+            0
+          ],
+          "w": [
+            0,
+            -3.774735830575082e-07,
+            -5.521050453186035
+          ],
+          "mass": 1,
+          "kinetic": 0.06350415893699363,
+          "surface": {
+            "heat": 0,
+            "wear": 0,
+            "friction": 0,
+            "temperatureRise": null
+          }
+        },
+        {
+          "id": "a",
+          "p": [
+            -6.236714270024812e-12,
+            1.1730405709287073e-11,
+            -8.020079555493905e-19
+          ],
+          "q": [
+            5.421010862427522e-20,
+            -4.42348768725509e-10,
+            -0.0064699361100792885,
+            0.9999790787696838
+          ],
+          "com": [
+            8.972975140686401e-10,
+            -4.547473508864641e-10,
+            -5.169878828456423e-26
+          ],
+          "v": [
+            -5.204082942356081e-09,
+            0,
+            0
+          ],
+          "w": [
+            0,
+            -3.774735830575082e-07,
+            -5.521050453186035
+          ],
+          "mass": 1,
+          "kinetic": 0.06350415893699363,
+          "surface": {
+            "heat": 0,
+            "wear": 0,
+            "friction": 0,
+            "temperatureRise": null
+          }
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "replay",
+    "name": "T5-rotated-hinge",
+    "measurements": {
+      "anchors": [
+        [
+          0.2499998703202234,
+          0.07999992314964535,
+          8.829974833280354e-17
+        ],
+        [
+          0.2499999136129393,
+          0.07999994847685096,
+          -8.829612011184172e-17
+        ]
+      ],
+      "firstRead": [
+        {
+          "id": "a",
+          "p": [
+            0.11628001928329468,
+            0.01495959609746933,
+            6.124827311992931e-10
+          ],
+          "q": [
+            -1.5482407023093003e-16,
+            2.0955230883856757e-09,
+            0.22537745535373688,
+            0.9742715358734131
+          ],
+          "com": [
+            0.11628001928329468,
+            0.01495959609746933,
+            6.124827311992931e-10
+          ],
+          "v": [
+            0.3240106403827667,
+            0.04836683347821236,
+            1.4097520928402218e-09
+          ],
+          "w": [
+            1.971756091734278e-13,
+            1.0458192534201771e-08,
+            1.124871850013733
+          ],
+          "mass": 1,
+          "kinetic": 0.056297240755007714,
+          "surface": {
+            "heat": 0,
+            "wear": 0,
+            "friction": 0,
+            "temperatureRise": null
+          },
+          "displacement": [
+            0.11628001837380003,
+            0.014959596552216653,
+            6.124827311992931e-10
+          ],
+          "deltaP": [
+            0.0007114410400390625,
+            0.00034536421298980713,
+            -3.212763388660278e-12
+          ],
+          "contacts": [],
+          "normalImpulse": 0,
+          "penetration": 0,
+          "reaction": [
+            0.0007114410400390625,
+            0.00034536421298980713,
+            -3.212763388660278e-12
+          ],
+          "links": [
+            "a-b"
+          ],
+          "axes": [
+            "约束",
+            "约束",
+            "约束",
+            "约束",
+            "约束",
+            "自由"
+          ],
+          "sources": [
+            {
+              "id": "a-b",
+              "type": "hinge",
+              "other": "b",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "source": "试验夹具的两个局部接点",
+              "offset": 6.557398425051446e-08,
+              "angle": 1.0842030448726235e-19,
+              "axes": [
+                "约束",
+                "约束",
+                "约束",
+                "约束",
+                "约束",
+                "自由"
+              ],
+              "dof": 1
+            }
+          ],
+          "supported": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "reference": "b",
+          "dof": 1
+        },
+        {
+          "id": "b",
+          "p": [
+            0.38580307364463806,
+            0.1467069387435913,
+            -6.124827311992931e-10
+          ],
+          "q": [
+            -1.548782803395543e-16,
+            2.0955230883856757e-09,
+            0.22537745535373688,
+            0.9742715358734131
+          ],
+          "com": [
+            0.38580307364463806,
+            0.1467069387435913,
+            -6.124827311992931e-10
+          ],
+          "v": [
+            0.17598944902420044,
+            0.35163241624832153,
+            -1.4097520928402218e-09
+          ],
+          "w": [
+            1.971756091734278e-13,
+            1.0458192534201771e-08,
+            1.124871850013733
+          ],
+          "mass": 1,
+          "kinetic": 0.07994493908626511,
+          "surface": {
+            "heat": 0,
+            "wear": 0,
+            "friction": 0,
+            "temperatureRise": null
+          },
+          "displacement": [
+            0.0858030617237091,
+            0.14670693919833863,
+            -6.124827311992931e-10
+          ],
+          "deltaP": [
+            -0.0007113814353942871,
+            -0.00034543871879577637,
+            3.212763388660278e-12
+          ],
+          "contacts": [],
+          "normalImpulse": 0,
+          "penetration": 0,
+          "reaction": [
+            -0.0007113814353942871,
+            -0.00034543871879577637,
+            3.212763388660278e-12
+          ],
+          "links": [
+            "a-b"
+          ],
+          "axes": [
+            "约束",
+            "约束",
+            "约束",
+            "约束",
+            "约束",
+            "自由"
+          ],
+          "sources": [
+            {
+              "id": "a-b",
+              "type": "hinge",
+              "other": "a",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "source": "试验夹具的两个局部接点",
+              "offset": 6.557398425051446e-08,
+              "angle": 1.0842030448726235e-19,
+              "axes": [
+                "约束",
+                "约束",
+                "约束",
+                "约束",
+                "约束",
+                "自由"
+              ],
+              "dof": 1
+            }
+          ],
+          "supported": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "reference": "a",
+          "dof": 1
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "replay",
+    "name": "T5-turn-release-reconnect",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "replay",
+    "name": "reimport-metric",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "replay",
+    "name": "T7-pending-commands",
+    "measurements": {},
+    "pass": true
+  },
+  {
+    "group": "replay",
+    "name": "T7-T8-observe-cadence-and-skin",
+    "measurements": {
+      "matches": {
+        "30": 30,
+        "60": 60,
+        "120": 120,
+        "off": 240,
+        "on": 240,
+        "toggle": 240,
+        "reskin": 240
+      },
+      "firstImpact": 115
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T2-T3-T6-equal-240",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "firstLoad": 1,
+      "lastLoad": 1,
+      "afterOneSecond": {
+        "K": 1,
+        "store": {
+          "id": "unit",
+          "energy": 1,
+          "remaining": 0,
+          "spent": 1,
+          "measured": 1,
+          "status": "spent",
+          "releases": 1,
+          "event": 1,
+          "elapsed": 0.004166666666666667,
+          "impulse": 1,
+          "scheduled": 1,
+          "unused": 0
+        }
+      },
+      "expected": [
+        -1,
+        1
+      ],
+      "actual": [
+        -1,
+        1
+      ],
+      "end": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 2,
+        "h": 0,
+        "energies": [
+          0.5,
+          0.5
+        ],
+        "K": 1
+      },
+      "peak": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T2-T3-T6-unequal-240",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1.5,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1.5,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "firstLoad": 1,
+      "lastLoad": 1,
+      "afterOneSecond": {
+        "K": 1.5000002086162638,
+        "store": {
+          "id": "unit",
+          "energy": 1.5,
+          "remaining": 0,
+          "spent": 1.5,
+          "measured": 1.5000001005828387,
+          "status": "spent",
+          "releases": 1,
+          "event": 1,
+          "elapsed": 0.004166666666666667,
+          "impulse": 1.500000011175871,
+          "scheduled": 1.5,
+          "unused": 0
+        }
+      },
+      "expected": [
+        -1.5,
+        0.5
+      ],
+      "actual": [
+        -1.5000001192092896,
+        0.5
+      ],
+      "end": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 3.000000238418579,
+        "h": -1.578309136335788e-16,
+        "energies": [
+          1.1250001788139414,
+          0.3750000298023224
+        ],
+        "K": 1.5000002086162638
+      },
+      "peak": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T2-T3-T6-low-240",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 0.0025,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 0.0025,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "firstLoad": 1,
+      "lastLoad": 1,
+      "afterOneSecond": {
+        "K": 0.002500000819563933,
+        "store": {
+          "id": "unit",
+          "energy": 0.0025,
+          "remaining": 0,
+          "spent": 0.0025,
+          "measured": 0.002500000409781933,
+          "status": "spent",
+          "releases": 1,
+          "event": 1,
+          "elapsed": 0.004166666666666667,
+          "impulse": 0.049999999999999996,
+          "scheduled": 0.0025,
+          "unused": 0
+        }
+      },
+      "expected": [
+        -0.05,
+        0.05
+      ],
+      "actual": [
+        -0.05000000819563866,
+        0.05000000819563866
+      ],
+      "end": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 0.10000001639127731,
+        "h": 0,
+        "energies": [
+          0.0012500004097819664,
+          0.0012500004097819664
+        ],
+        "K": 0.002500000819563933
+      },
+      "peak": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T2-T3-T6-equal-480",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "firstLoad": 1,
+      "lastLoad": 1,
+      "afterOneSecond": {
+        "K": 1,
+        "store": {
+          "id": "unit",
+          "energy": 1,
+          "remaining": 0,
+          "spent": 1,
+          "measured": 1,
+          "status": "spent",
+          "releases": 1,
+          "event": 1,
+          "elapsed": 0.0020833333333333333,
+          "impulse": 1,
+          "scheduled": 1,
+          "unused": 0
+        }
+      },
+      "expected": [
+        -1,
+        1
+      ],
+      "actual": [
+        -1,
+        1
+      ],
+      "end": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 2,
+        "h": 0,
+        "energies": [
+          0.5,
+          0.5
+        ],
+        "K": 1
+      },
+      "peak": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T2-T3-T6-unequal-480",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1.5,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1.5,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "firstLoad": 1,
+      "lastLoad": 1,
+      "afterOneSecond": {
+        "K": 1.5000002086162638,
+        "store": {
+          "id": "unit",
+          "energy": 1.5,
+          "remaining": 0,
+          "spent": 1.5,
+          "measured": 1.5000001005828387,
+          "status": "spent",
+          "releases": 1,
+          "event": 1,
+          "elapsed": 0.0020833333333333333,
+          "impulse": 1.500000011175871,
+          "scheduled": 1.5,
+          "unused": 0
+        }
+      },
+      "expected": [
+        -1.5,
+        0.5
+      ],
+      "actual": [
+        -1.5000001192092896,
+        0.5
+      ],
+      "end": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 3.000000238418579,
+        "h": -1.578309136335788e-16,
+        "energies": [
+          1.1250001788139414,
+          0.3750000298023224
+        ],
+        "K": 1.5000002086162638
+      },
+      "peak": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T2-T3-T6-low-480",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 0.0025,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 0.0025,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "firstLoad": 1,
+      "lastLoad": 1,
+      "afterOneSecond": {
+        "K": 0.002500000819563933,
+        "store": {
+          "id": "unit",
+          "energy": 0.0025,
+          "remaining": 0,
+          "spent": 0.0025,
+          "measured": 0.002500000409781933,
+          "status": "spent",
+          "releases": 1,
+          "event": 1,
+          "elapsed": 0.0020833333333333333,
+          "impulse": 0.049999999999999996,
+          "scheduled": 0.0025,
+          "unused": 0
+        }
+      },
+      "expected": [
+        -0.05,
+        0.05
+      ],
+      "actual": [
+        -0.05000000819563866,
+        0.05000000819563866
+      ],
+      "end": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 0.10000001639127731,
+        "h": 0,
+        "energies": [
+          0.0012500004097819664,
+          0.0012500004097819664
+        ],
+        "K": 0.002500000819563933
+      },
+      "peak": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T4-zero-240",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": [
+            {
+              "type": "unused",
+              "id": "unit"
+            },
+            {
+              "type": "unused",
+              "id": "unit"
+            }
+          ]
+        },
+        {
+          "tick": 241,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": [
+            {
+              "type": "unused",
+              "id": "unit"
+            }
+          ]
+        }
+      ],
+      "maxNoise": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T4-zero-480",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": [
+            {
+              "type": "unused",
+              "id": "unit"
+            },
+            {
+              "type": "unused",
+              "id": "unit"
+            }
+          ]
+        },
+        {
+          "tick": 481,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": [
+            {
+              "type": "unused",
+              "id": "unit"
+            }
+          ]
+        }
+      ],
+      "maxNoise": 0
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "inactive",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "disconnected",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 1,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": [
+            {
+              "type": "detach",
+              "id": "left-right",
+              "reason": "手动解除"
+            }
+          ]
+        },
+        {
+          "tick": 2,
+          "status": "interrupted",
+          "releases": 1,
+          "spent": 0,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "interrupted",
+              "id": "unit",
+              "event": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "restrained",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 7.450580596923828e-09,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 7.450580596923828e-09,
+              "remaining": 0.9999999925494194
+            }
+          ]
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "off-center",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "before": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 0,
+        "h": 0,
+        "energies": [
+          0,
+          0
+        ],
+        "K": 0
+      },
+      "after": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 1.700051188468933,
+        "h": -8.700661580096636e-10,
+        "energies": [
+          0.5000007969407286,
+          0.5000007969407286
+        ],
+        "K": 1.0000015938814573
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "already-separating",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 2,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "before": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 1,
+        "h": 0,
+        "energies": [
+          0.125,
+          0.125
+        ],
+        "K": 0.25
+      },
+      "after": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 2.2360680103302,
+        "h": 0,
+        "energies": [
+          0.6250000183527575,
+          0.6250000183527575
+        ],
+        "K": 1.250000036705515
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "already-closing",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 2,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "before": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 1,
+        "h": 0,
+        "energies": [
+          0.125,
+          0.125
+        ],
+        "K": 0.25
+      },
+      "after": {
+        "P": [
+          0,
+          0,
+          0
+        ],
+        "sumP": 2.2360684871673584,
+        "h": 0,
+        "energies": [
+          0.625000284912865,
+          0.625000284912865
+        ],
+        "K": 1.25000056982573
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "T7-single-use",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 1,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            },
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "release-boundaries-240",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "active",
+          "releases": 1,
+          "spent": 0.008333333333333333,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            }
+          ]
+        },
+        {
+          "tick": 120,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "interruption": {
+        "tick": 61,
+        "time": 0.25416666666666665,
+        "parts": [
+          {
+            "id": "left",
+            "p": [
+              -0.4209047257900238,
+              0,
+              -2.494550770602295e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              -0.4209047257900238,
+              -4.547473231308885e-10,
+              -2.494550770602295e-34
+            ],
+            "v": [
+              -0.7071065306663513,
+              -3.578014221097984e-27,
+              -8.185036225068699e-33
+            ],
+            "w": [
+              -8.688050478813866e-44,
+              4.593468025772745e-25,
+              6.718554495419028e-18
+            ],
+            "mass": 1,
+            "kinetic": 0.24999982285550182,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            }
+          },
+          {
+            "id": "right",
+            "p": [
+              0.4209047257900238,
+              0,
+              2.494550770602295e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              0.4209047257900238,
+              -4.547473231308885e-10,
+              2.494550770602295e-34
+            ],
+            "v": [
+              0.7071065306663513,
+              3.578014221097984e-27,
+              8.185036225068699e-33
+            ],
+            "w": [
+              8.688050478813866e-44,
+              -4.593467039696613e-25,
+              -6.718554495419028e-18
+            ],
+            "mass": 1,
+            "kinetic": 0.24999982285550182,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            }
+          }
+        ],
+        "contacts": [],
+        "links": [],
+        "changes": [
+          {
+            "type": "detach",
+            "id": "left-right",
+            "reason": "手动解除"
+          },
+          {
+            "type": "interrupted",
+            "id": "unit",
+            "event": 1
+          }
+        ],
+        "stores": [
+          {
+            "id": "unit",
+            "energy": 1,
+            "remaining": 0.49999999999999933,
+            "spent": 0.5000000000000007,
+            "measured": 0.49999999850631527,
+            "status": "interrupted",
+            "releases": 1,
+            "event": 1,
+            "elapsed": 0.25000000000000033,
+            "impulse": 0.7071068372142862,
+            "scheduled": 0.5000000000000007,
+            "unused": 0
+          }
+        ],
+        "energy": {
+          "initial": 1,
+          "work": 0,
+          "kinetic": 0.49999964571100364,
+          "potential": 0,
+          "elastic": 0,
+          "remaining": 0.49999999999999933,
+          "total": 0.999999645711003,
+          "lost": 0,
+          "numerical": 1.746262847126787e-26,
+          "unbalanced": 3.5428899702871774e-07,
+          "residual": 3.5428899702871774e-07
+        },
+        "read": [
+          {
+            "id": "left",
+            "p": [
+              -0.4209047257900238,
+              0,
+              -2.494550770602295e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              -0.4209047257900238,
+              -4.547473231308885e-10,
+              -2.494550770602295e-34
+            ],
+            "v": [
+              -0.7071065306663513,
+              -3.578014221097984e-27,
+              -8.185036225068699e-33
+            ],
+            "w": [
+              -8.688050478813866e-44,
+              4.593468025772745e-25,
+              6.718554495419028e-18
+            ],
+            "mass": 1,
+            "kinetic": 0.24999982285550182,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            },
+            "displacement": [
+              -0.12090471386909485,
+              0,
+              -2.494550770602295e-34
+            ],
+            "deltaP": [
+              0,
+              0,
+              0
+            ],
+            "contacts": [],
+            "normalImpulse": 0,
+            "penetration": 0,
+            "reaction": [
+              0,
+              0,
+              0
+            ],
+            "links": [],
+            "axes": [
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由"
+            ],
+            "sources": [],
+            "supported": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "reference": null,
+            "dof": 6
+          },
+          {
+            "id": "right",
+            "p": [
+              0.4209047257900238,
+              0,
+              2.494550770602295e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              0.4209047257900238,
+              -4.547473231308885e-10,
+              2.494550770602295e-34
+            ],
+            "v": [
+              0.7071065306663513,
+              3.578014221097984e-27,
+              8.185036225068699e-33
+            ],
+            "w": [
+              8.688050478813866e-44,
+              -4.593467039696613e-25,
+              -6.718554495419028e-18
+            ],
+            "mass": 1,
+            "kinetic": 0.24999982285550182,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            },
+            "displacement": [
+              0.12090471386909485,
+              0,
+              2.494550770602295e-34
+            ],
+            "deltaP": [
+              0,
+              0,
+              0
+            ],
+            "contacts": [],
+            "normalImpulse": 0,
+            "penetration": 0,
+            "reaction": [
+              0,
+              0,
+              0
+            ],
+            "links": [],
+            "axes": [
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由"
+            ],
+            "sources": [],
+            "supported": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "reference": null,
+            "dof": 6
+          }
+        ]
+      }
+    },
+    "pass": true
+  },
+  {
+    "group": "energy",
+    "name": "release-boundaries-480",
+    "measurements": {
+      "boundaries": [
+        {
+          "tick": 0,
+          "status": "ready",
+          "releases": 0,
+          "spent": 0,
+          "changes": []
+        },
+        {
+          "tick": 1,
+          "status": "active",
+          "releases": 1,
+          "spent": 0.004166666666666667,
+          "changes": [
+            {
+              "type": "activate",
+              "id": "unit",
+              "event": 1
+            }
+          ]
+        },
+        {
+          "tick": 240,
+          "status": "spent",
+          "releases": 1,
+          "spent": 1,
+          "changes": [
+            {
+              "type": "spent",
+              "id": "unit",
+              "event": 1,
+              "spent": 1,
+              "remaining": 0
+            }
+          ]
+        }
+      ],
+      "interruption": {
+        "tick": 121,
+        "time": 0.2520833333333333,
+        "parts": [
+          {
+            "id": "left",
+            "p": [
+              -0.4193885326385498,
+              0,
+              -3.0058956345735385e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              -0.4193885326385498,
+              -4.547473231308885e-10,
+              -3.0058956345735385e-34
+            ],
+            "v": [
+              -0.7071070671081543,
+              -1.8356438893383177e-26,
+              -2.0225501433634553e-32
+            ],
+            "w": [
+              3.040817667584853e-43,
+              9.114003888705544e-25,
+              1.333043660622383e-17
+            ],
+            "mass": 1,
+            "kinetic": 0.2500002021771479,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            }
+          },
+          {
+            "id": "right",
+            "p": [
+              0.4193885326385498,
+              0,
+              3.0058956345735385e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              0.4193885326385498,
+              -4.547473231308885e-10,
+              3.0058956345735385e-34
+            ],
+            "v": [
+              0.7071070671081543,
+              1.8356438893383177e-26,
+              2.0225501433634553e-32
+            ],
+            "w": [
+              -3.040817667584853e-43,
+              -9.114003888705544e-25,
+              -1.3330438260585056e-17
+            ],
+            "mass": 1,
+            "kinetic": 0.2500002021771479,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            }
+          }
+        ],
+        "contacts": [],
+        "links": [],
+        "changes": [
+          {
+            "type": "detach",
+            "id": "left-right",
+            "reason": "手动解除"
+          },
+          {
+            "type": "interrupted",
+            "id": "unit",
+            "event": 1
+          }
+        ],
+        "stores": [
+          {
+            "id": "unit",
+            "energy": 1,
+            "remaining": 0.5000000000000006,
+            "spent": 0.49999999999999944,
+            "measured": 0.5000000035888595,
+            "status": "interrupted",
+            "releases": 1,
+            "event": 1,
+            "elapsed": 0.24999999999999972,
+            "impulse": 0.7071066337888213,
+            "scheduled": 0.49999999999999944,
+            "unused": 0
+          }
+        ],
+        "energy": {
+          "initial": 1,
+          "work": 0,
+          "kinetic": 0.5000004043542958,
+          "potential": 0,
+          "elastic": 0,
+          "remaining": 0.5000000000000006,
+          "total": 1.0000004043542963,
+          "lost": 0,
+          "numerical": 3.757168762497316e-26,
+          "unbalanced": -4.0435429626839436e-07,
+          "residual": -4.0435429626839436e-07
+        },
+        "read": [
+          {
+            "id": "left",
+            "p": [
+              -0.4193885326385498,
+              0,
+              -3.0058956345735385e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              -0.4193885326385498,
+              -4.547473231308885e-10,
+              -3.0058956345735385e-34
+            ],
+            "v": [
+              -0.7071070671081543,
+              -1.8356438893383177e-26,
+              -2.0225501433634553e-32
+            ],
+            "w": [
+              3.040817667584853e-43,
+              9.114003888705544e-25,
+              1.333043660622383e-17
+            ],
+            "mass": 1,
+            "kinetic": 0.2500002021771479,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            },
+            "displacement": [
+              -0.11938852071762085,
+              0,
+              -3.0058956345735385e-34
+            ],
+            "deltaP": [
+              0,
+              0,
+              0
+            ],
+            "contacts": [],
+            "normalImpulse": 0,
+            "penetration": 0,
+            "reaction": [
+              0,
+              0,
+              0
+            ],
+            "links": [],
+            "axes": [
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由"
+            ],
+            "sources": [],
+            "supported": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "reference": null,
+            "dof": 6
+          },
+          {
+            "id": "right",
+            "p": [
+              0.4193885326385498,
+              0,
+              3.0058956345735385e-34
+            ],
+            "q": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "com": [
+              0.4193885326385498,
+              -4.547473231308885e-10,
+              3.0058956345735385e-34
+            ],
+            "v": [
+              0.7071070671081543,
+              1.8356438893383177e-26,
+              2.0225501433634553e-32
+            ],
+            "w": [
+              -3.040817667584853e-43,
+              -9.114003888705544e-25,
+              -1.3330438260585056e-17
+            ],
+            "mass": 1,
+            "kinetic": 0.2500002021771479,
+            "surface": {
+              "heat": 0,
+              "wear": 0,
+              "friction": 0,
+              "temperatureRise": null
+            },
+            "displacement": [
+              0.11938852071762085,
+              0,
+              3.0058956345735385e-34
+            ],
+            "deltaP": [
+              0,
+              0,
+              0
+            ],
+            "contacts": [],
+            "normalImpulse": 0,
+            "penetration": 0,
+            "reaction": [
+              0,
+              0,
+              0
+            ],
+            "links": [],
+            "axes": [
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由",
+              "自由"
+            ],
+            "sources": [],
+            "supported": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "reference": null,
+            "dof": 6
+          }
+        ]
+      }
+    },
+    "pass": true
+  }
+]

@@ -1,0 +1,10 @@
+* -text
+*.tgz binary
+*.zip binary
+*.wasm binary
+*.pdf binary
+*.png binary
+*.webp binary
+*.html -diff
+work/mechanics/migration/blueprints/*.json -diff
+work/mechanics/migration/raw/*.json -diff

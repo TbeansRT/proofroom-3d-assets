@@ -1,0 +1,28 @@
+2026-12-30T06:13:14.597Z .\work\range-checks-1230\offline-qa\run-JxhvKu 0e118217eaeb961bb486f3f68f09544394e81b1b7375fa8ddf3fb97d95fb0f0c
+2026-12-30T06:13:17.064Z touch FAIL AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    external: [],
+    extraGlobals: [],
+    hook: false,
++   online: true,
+-   online: false,
+    protocol: 'file:'
+  }
+
+    at ready (.\work\range-checks-1230\offline-qa\offline.cjs:43:11)
+    at async run (.\work\range-checks-1230\offline-qa\offline.cjs:79:67)
+    at async Promise.all (index 1)
+    at async .\work\range-checks-1230\offline-qa\offline.cjs:157:33
+2026-12-30T06:13:17.606Z desk cards OK
+2026-12-30T06:13:23.346Z desk STEN Mk II C1 OK 已装回 · T 形托与三角托耳
+2026-12-30T06:13:27.844Z desk M3 C2 OK 已装回 · 钢丝托
+2026-12-30T06:13:32.170Z desk Kar98k C3 OK 已装回 · 托底板
+2026-12-30T06:13:37.185Z desk M1911 C1 OK 已装回 · 左木握片
+2026-12-30T06:13:41.358Z desk SMLE Mk III C5 OK 已装回 · 托底板
+2026-12-30T06:13:45.907Z desk GLOCK 17 C1 OK 已装回 · 匣底板
+2026-12-30T06:13:50.237Z desk P320 C1 OK 已装回 · 匣底板
+2026-12-30T06:13:57.293Z desk PDP C1 OK 已装回 · 弧形握背片
+2026-12-30T06:13:59.204Z desk complete
+2026-12-30T06:14:00.090Z done 1 errors small counts 

@@ -1,0 +1,86 @@
+{"stage":"read","ms":115.5359,"data":"B055"}
+{"stage":"state","ms":399.214,"data":{"tick":0,"changes":[],"parts":65,"links":62}}
+{"stage":"release","ms":405.1365,"data":["joint-A1-A2","joint-A2-A3","joint-A2-A4","joint-A6-B1","joint-E3-E1","joint-A5-E1"]}
+{"stage":"state","ms":558.1276,"data":{"tick":1,"changes":[{"type":"detach","id":"joint-A1-A2","reason":"手动解除"},{"type":"detach","id":"joint-A2-A3","reason":"手动解除"},{"type":"detach","id":"joint-A2-A4","reason":"手动解除"},{"type":"detach","id":"joint-A6-B1","reason":"手动解除"},{"type":"detach","id":"joint-E3-E1","reason":"手动解除"},{"type":"detach","id":"joint-A5-E1","reason":"手动解除"}],"parts":65,"links":56}}
+{"stage":"replayed","ms":806.5451,"data":1}
+{"stage":"refit","ms":806.6415,"data":["joint-A1-A2","joint-A2-A3","joint-A2-A4","joint-A6-B1","joint-E3-E1","joint-A5-E1"]}
+{"stage":"state","ms":902.5926,"data":{"tick":2,"changes":[{"type":"attach","id":"joint-A1-A2"},{"type":"attach","id":"joint-A2-A3"},{"type":"attach","id":"joint-A2-A4"},{"type":"misaligned","id":"joint-A6-B1","offset":0.00005946880059406797,"angle":0.0034458183559026045},{"type":"attach","id":"joint-E3-E1"},{"type":"attach","id":"joint-A5-E1"},{"type":"detach","id":"pad-1","reason":"接头拉断"},{"type":"fracture","id":"pad-1","energy":0.0006109318518568338,"parts":["A3","shell-01"]},{"type":"detach","id":"pad-2","reason":"接头拉断"},{"type":"fracture","id":"pad-2","energy":0.0006216853230930359,"parts":["A3","shell-01"]}],"parts":65,"links":59}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    'bond-01',
+    'bond-02',
+    'bond-03',
+    'bond-04',
+...
+    'joint-A5-E1',
+-   'joint-A6-B1',
+    'joint-A7-E13',
+    'joint-B1-E12',
+    'joint-B3-B9',
+    'joint-B3-E16',
+    'joint-B5-B6',
+...
+    'joint-E8-E7',
+-   'pad-1',
+-   'pad-2',
+    'pad-3',
+    'pad-4'
+  ]
+
+    at check (work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:20:10)
+    at work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:58:14 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'bond-01',       'bond-02',       'bond-03',
+    'bond-04',       'bond-05',       'bond-06',
+    'bond-07',       'joint-A1-A2',   'joint-A1-A6',
+    'joint-A1-A7',   'joint-A1-A8',   'joint-A1-A9',
+    'joint-A1-B2',   'joint-A1-B3',   'joint-A1-B4',
+    'joint-A1-B7',   'joint-A1-C10',  'joint-A1-C11',
+    'joint-A1-C12',  'joint-A1-C3',   'joint-A1-C9',
+    'joint-A1-E14',  'joint-A1-E15',  'joint-A1-E16',
+    'joint-A1-E3',   'joint-A1-E9',   'joint-A2-A3',
+    'joint-A2-A4',   'joint-A2-A5',   'joint-A2-D1',
+    'joint-A2-D2',   'joint-A2-E5',   'joint-A2-E6',
+    'joint-A2-E8',   'joint-A3-E18',  'joint-A5-E1',
+    'joint-A7-E13',  'joint-B1-E12',  'joint-B3-B9',
+    'joint-B3-E16',  'joint-B5-B6',   'joint-B5-E2',
+    'joint-B6-E4',   'joint-C10-C5',  'joint-C11-C6',
+    'joint-C12-C7',  'joint-C3-C8',   'joint-C3-E10',
+    'joint-C9-C4',   'joint-E11-E10', 'joint-E12-E11',
+    'joint-E13-E15', 'joint-E18-E17', 'joint-E2-E4',
+    'joint-E3-E1',   'joint-E6-E7',   'joint-E8-E7',
+    'pad-3',         'pad-4'
+  ],
+  expected: [
+    'bond-01',       'bond-02',       'bond-03',       'bond-04',
+    'bond-05',       'bond-06',       'bond-07',       'joint-A1-A2',
+    'joint-A1-A6',   'joint-A1-A7',   'joint-A1-A8',   'joint-A1-A9',
+    'joint-A1-B2',   'joint-A1-B3',   'joint-A1-B4',   'joint-A1-B7',
+    'joint-A1-C10',  'joint-A1-C11',  'joint-A1-C12',  'joint-A1-C3',
+    'joint-A1-C9',   'joint-A1-E14',  'joint-A1-E15',  'joint-A1-E16',
+    'joint-A1-E3',   'joint-A1-E9',   'joint-A2-A3',   'joint-A2-A4',
+    'joint-A2-A5',   'joint-A2-D1',   'joint-A2-D2',   'joint-A2-E5',
+    'joint-A2-E6',   'joint-A2-E8',   'joint-A3-E18',  'joint-A5-E1',
+    'joint-A6-B1',   'joint-A7-E13',  'joint-B1-E12',  'joint-B3-B9',
+    'joint-B3-E16',  'joint-B5-B6',   'joint-B5-E2',   'joint-B6-E4',
+    'joint-C10-C5',  'joint-C11-C6',  'joint-C12-C7',  'joint-C3-C8',
+    'joint-C3-E10',  'joint-C9-C4',   'joint-E11-E10', 'joint-E12-E11',
+    'joint-E13-E15', 'joint-E18-E17', 'joint-E2-E4',   'joint-E3-E1',
+    'joint-E6-E7',   'joint-E8-E7',   'pad-1',         'pad-2',
+    'pad-3',         'pad-4'
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3
+

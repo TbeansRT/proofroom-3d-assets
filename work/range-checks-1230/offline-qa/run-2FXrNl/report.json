@@ -1,0 +1,936 @@
+{
+  "file": ".\\work\\range-checks-1230\\offline-qa\\lab\\outputs\\样枪试制室-斯登与M3.html",
+  "sha256": "d11995682b627c1769618bf57af8744cdcdde79e0b9a7a52d3757ac3e248e6ae",
+  "bytes": 3454641,
+  "started": "2026-12-30T06:25:11.193Z",
+  "executablePath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "hooks": [],
+  "addresses": [
+    "http://www.w3.org/2000/svg",
+    "http://www.w3.org/1999/xhtml",
+    "http://www.apache.org/licenses/",
+    "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "localStorageKey": true,
+  "errors": [],
+  "sessions": {
+    "desk": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "requests": [
+        "work/range-checks-1230/offline-qa/lab/outputs/%E6%A0%B7%E6%9E%AA%E8%AF%95%E5%88%B6%E5%AE%A4-%E6%96%AF%E7%99%BB%E4%B8%8EM3.html",
+        "work/range-checks-1230/offline-qa/lab/outputs/%E6%A0%B7%E6%9E%AA%E8%AF%95%E5%88%B6%E5%AE%A4-%E6%96%AF%E7%99%BB%E4%B8%8EM3.html",
+        "work/range-checks-1230/offline-qa/lab/outputs/%E6%A0%B7%E6%9E%AA%E8%AF%95%E5%88%B6%E5%AE%A4-%E6%96%AF%E7%99%BB%E4%B8%8EM3.html"
+      ],
+      "console": [
+        "using deprecated parameters for the initialization function; pass a single object instead",
+        "using deprecated parameters for the initialization function; pass a single object instead",
+        "using deprecated parameters for the initialization function; pass a single object instead"
+      ],
+      "rows": [
+        {
+          "name": "STEN Mk II",
+          "n": 35,
+          "id": "C1",
+          "before": {
+            "model": "STEN Mk II",
+            "partCount": "35 / 35 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 35,
+          "overflow": 0,
+          "piece": "T 形托与三角托耳",
+          "loose": {
+            "model": "STEN Mk II",
+            "partCount": "34 / 35 在位",
+            "partSelected": "T 形托与三角托耳",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "STEN Mk II",
+            "partCount": "35 / 35 在位",
+            "partSelected": "T 形托与三角托耳",
+            "partStatus": "在位",
+            "benchHint": "已装回T 形托与三角托耳",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "M3",
+          "n": 40,
+          "id": "C2",
+          "before": {
+            "model": "M3",
+            "partCount": "40 / 40 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 40,
+          "overflow": 0,
+          "piece": "钢丝托",
+          "loose": {
+            "model": "M3",
+            "partCount": "39 / 40 在位",
+            "partSelected": "钢丝托",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "M3",
+            "partCount": "40 / 40 在位",
+            "partSelected": "钢丝托",
+            "partStatus": "在位",
+            "benchHint": "已装回钢丝托",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "Kar98k",
+          "n": 51,
+          "id": "C3",
+          "before": {
+            "model": "Kar98k",
+            "partCount": "51 / 51 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 51,
+          "overflow": 0,
+          "piece": "托底板",
+          "loose": {
+            "model": "Kar98k",
+            "partCount": "50 / 51 在位",
+            "partSelected": "托底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "Kar98k",
+            "partCount": "51 / 51 在位",
+            "partSelected": "托底板",
+            "partStatus": "在位",
+            "benchHint": "已装回托底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "M1911",
+          "n": 50,
+          "id": "C1",
+          "before": {
+            "model": "M1911",
+            "partCount": "50 / 50 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 50,
+          "overflow": 0,
+          "piece": "左木握片",
+          "loose": {
+            "model": "M1911",
+            "partCount": "49 / 50 在位",
+            "partSelected": "左木握片",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "M1911",
+            "partCount": "50 / 50 在位",
+            "partSelected": "左木握片",
+            "partStatus": "在位",
+            "benchHint": "已装回左木握片",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "SMLE Mk III",
+          "n": 58,
+          "id": "C5",
+          "before": {
+            "model": "SMLE Mk III",
+            "partCount": "58 / 58 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 58,
+          "overflow": 0,
+          "piece": "托底板",
+          "loose": {
+            "model": "SMLE Mk III",
+            "partCount": "57 / 58 在位",
+            "partSelected": "托底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "SMLE Mk III",
+            "partCount": "58 / 58 在位",
+            "partSelected": "托底板",
+            "partStatus": "在位",
+            "benchHint": "已装回托底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "GLOCK 17",
+          "n": 30,
+          "id": "C1",
+          "before": {
+            "model": "GLOCK 17",
+            "partCount": "30 / 30 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 30,
+          "overflow": 0,
+          "piece": "匣底板",
+          "loose": {
+            "model": "GLOCK 17",
+            "partCount": "29 / 30 在位",
+            "partSelected": "匣底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "GLOCK 17",
+            "partCount": "30 / 30 在位",
+            "partSelected": "匣底板",
+            "partStatus": "在位",
+            "benchHint": "已装回匣底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "P320",
+          "n": 28,
+          "id": "C1",
+          "before": {
+            "model": "P320",
+            "partCount": "28 / 28 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 28,
+          "overflow": 0,
+          "piece": "匣底板",
+          "loose": {
+            "model": "P320",
+            "partCount": "27 / 28 在位",
+            "partSelected": "匣底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "P320",
+            "partCount": "28 / 28 在位",
+            "partSelected": "匣底板",
+            "partStatus": "在位",
+            "benchHint": "已装回匣底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "PDP",
+          "n": 39,
+          "id": "C1",
+          "before": {
+            "model": "PDP",
+            "partCount": "39 / 39 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 39,
+          "overflow": 0,
+          "piece": "弧形握背片",
+          "loose": {
+            "model": "PDP",
+            "partCount": "38 / 39 在位",
+            "partSelected": "弧形握背片",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "other": {
+            "model": "STEN Mk II",
+            "partCount": "35 / 35 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "restored": {
+            "model": "PDP",
+            "partCount": "38 / 39 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "reloadModel": "PDP",
+          "reloadBench": false,
+          "reload": {
+            "model": "PDP",
+            "partCount": "38 / 39 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "after": {
+            "model": "PDP",
+            "partCount": "39 / 39 在位",
+            "partSelected": "弧形握背片",
+            "partStatus": "在位",
+            "benchHint": "已装回弧形握背片",
+            "partAction": "取下"
+          },
+          "pass": true
+        }
+      ],
+      "scroll": [
+        {
+          "sel": "#partRows",
+          "dir": 1,
+          "start": {
+            "top": 0,
+            "max": 797
+          },
+          "end": {
+            "top": 797,
+            "max": 797
+          }
+        },
+        {
+          "sel": "#partRows",
+          "dir": -1,
+          "start": {
+            "top": 797,
+            "max": 797
+          },
+          "end": {
+            "top": 0,
+            "max": 797
+          }
+        }
+      ],
+      "env": {
+        "online": false,
+        "protocol": "file:",
+        "hook": false,
+        "extraGlobals": [],
+        "external": []
+      },
+      "cards": [
+        {
+          "name": "STEN Mk II",
+          "count": "35 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        },
+        {
+          "name": "M3",
+          "count": "40 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        },
+        {
+          "name": "Kar98k",
+          "count": "51 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        },
+        {
+          "name": "M1911",
+          "count": "50 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        },
+        {
+          "name": "SMLE Mk III",
+          "count": "58 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        },
+        {
+          "name": "GLOCK 17",
+          "count": "30 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        },
+        {
+          "name": "P320",
+          "count": "28 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        },
+        {
+          "name": "PDP",
+          "count": "39 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 233
+        }
+      ],
+      "final": {
+        "model": "PDP",
+        "partCount": "39 / 39 在位",
+        "partSelected": "选取零件",
+        "partStatus": "",
+        "benchHint": "直接拖出部件，或在清册点选后取下。",
+        "partAction": "取下"
+      },
+      "selection": "PDP"
+    },
+    "touch": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "requests": [
+        "work/range-checks-1230/offline-qa/lab/outputs/%E6%A0%B7%E6%9E%AA%E8%AF%95%E5%88%B6%E5%AE%A4-%E6%96%AF%E7%99%BB%E4%B8%8EM3.html",
+        "work/range-checks-1230/offline-qa/lab/outputs/%E6%A0%B7%E6%9E%AA%E8%AF%95%E5%88%B6%E5%AE%A4-%E6%96%AF%E7%99%BB%E4%B8%8EM3.html",
+        "work/range-checks-1230/offline-qa/lab/outputs/%E6%A0%B7%E6%9E%AA%E8%AF%95%E5%88%B6%E5%AE%A4-%E6%96%AF%E7%99%BB%E4%B8%8EM3.html"
+      ],
+      "console": [
+        "using deprecated parameters for the initialization function; pass a single object instead",
+        "using deprecated parameters for the initialization function; pass a single object instead",
+        "using deprecated parameters for the initialization function; pass a single object instead"
+      ],
+      "rows": [
+        {
+          "name": "STEN Mk II",
+          "n": 35,
+          "id": "C1",
+          "before": {
+            "model": "STEN Mk II",
+            "partCount": "35 / 35 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 35,
+          "overflow": 0,
+          "piece": "T 形托与三角托耳",
+          "loose": {
+            "model": "STEN Mk II",
+            "partCount": "34 / 35 在位",
+            "partSelected": "T 形托与三角托耳",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "STEN Mk II",
+            "partCount": "35 / 35 在位",
+            "partSelected": "T 形托与三角托耳",
+            "partStatus": "在位",
+            "benchHint": "已装回T 形托与三角托耳",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "M3",
+          "n": 40,
+          "id": "C2",
+          "before": {
+            "model": "M3",
+            "partCount": "40 / 40 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 40,
+          "overflow": 0,
+          "piece": "钢丝托",
+          "loose": {
+            "model": "M3",
+            "partCount": "39 / 40 在位",
+            "partSelected": "钢丝托",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "M3",
+            "partCount": "40 / 40 在位",
+            "partSelected": "钢丝托",
+            "partStatus": "在位",
+            "benchHint": "已装回钢丝托",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "Kar98k",
+          "n": 51,
+          "id": "C3",
+          "before": {
+            "model": "Kar98k",
+            "partCount": "51 / 51 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 51,
+          "overflow": 0,
+          "piece": "托底板",
+          "loose": {
+            "model": "Kar98k",
+            "partCount": "50 / 51 在位",
+            "partSelected": "托底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "Kar98k",
+            "partCount": "51 / 51 在位",
+            "partSelected": "托底板",
+            "partStatus": "在位",
+            "benchHint": "已装回托底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "M1911",
+          "n": 50,
+          "id": "C1",
+          "before": {
+            "model": "M1911",
+            "partCount": "50 / 50 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 50,
+          "overflow": 0,
+          "piece": "左木握片",
+          "loose": {
+            "model": "M1911",
+            "partCount": "49 / 50 在位",
+            "partSelected": "左木握片",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "M1911",
+            "partCount": "50 / 50 在位",
+            "partSelected": "左木握片",
+            "partStatus": "在位",
+            "benchHint": "已装回左木握片",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "SMLE Mk III",
+          "n": 58,
+          "id": "C5",
+          "before": {
+            "model": "SMLE Mk III",
+            "partCount": "58 / 58 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 58,
+          "overflow": 0,
+          "piece": "托底板",
+          "loose": {
+            "model": "SMLE Mk III",
+            "partCount": "57 / 58 在位",
+            "partSelected": "托底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "SMLE Mk III",
+            "partCount": "58 / 58 在位",
+            "partSelected": "托底板",
+            "partStatus": "在位",
+            "benchHint": "已装回托底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "GLOCK 17",
+          "n": 30,
+          "id": "C1",
+          "before": {
+            "model": "GLOCK 17",
+            "partCount": "30 / 30 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 30,
+          "overflow": 0,
+          "piece": "匣底板",
+          "loose": {
+            "model": "GLOCK 17",
+            "partCount": "29 / 30 在位",
+            "partSelected": "匣底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "GLOCK 17",
+            "partCount": "30 / 30 在位",
+            "partSelected": "匣底板",
+            "partStatus": "在位",
+            "benchHint": "已装回匣底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "P320",
+          "n": 28,
+          "id": "C1",
+          "before": {
+            "model": "P320",
+            "partCount": "28 / 28 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 28,
+          "overflow": 0,
+          "piece": "匣底板",
+          "loose": {
+            "model": "P320",
+            "partCount": "27 / 28 在位",
+            "partSelected": "匣底板",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "after": {
+            "model": "P320",
+            "partCount": "28 / 28 在位",
+            "partSelected": "匣底板",
+            "partStatus": "在位",
+            "benchHint": "已装回匣底板",
+            "partAction": "取下"
+          },
+          "pass": true
+        },
+        {
+          "name": "PDP",
+          "n": 39,
+          "id": "C1",
+          "before": {
+            "model": "PDP",
+            "partCount": "39 / 39 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "list": 39,
+          "overflow": 0,
+          "piece": "弧形握背片",
+          "loose": {
+            "model": "PDP",
+            "partCount": "38 / 39 在位",
+            "partSelected": "弧形握背片",
+            "partStatus": "已取下",
+            "benchHint": "金色是选中件，绿色是原位。拖动拿起，松手放下。",
+            "partAction": "装回"
+          },
+          "other": {
+            "model": "STEN Mk II",
+            "partCount": "35 / 35 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "restored": {
+            "model": "PDP",
+            "partCount": "38 / 39 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "reloadModel": "PDP",
+          "reloadBench": false,
+          "reload": {
+            "model": "PDP",
+            "partCount": "38 / 39 在位",
+            "partSelected": "选取零件",
+            "partStatus": "",
+            "benchHint": "直接拖出部件，或在清册点选后取下。",
+            "partAction": "取下"
+          },
+          "after": {
+            "model": "PDP",
+            "partCount": "39 / 39 在位",
+            "partSelected": "弧形握背片",
+            "partStatus": "在位",
+            "benchHint": "已装回弧形握背片",
+            "partAction": "取下"
+          },
+          "pass": true
+        }
+      ],
+      "scroll": [
+        {
+          "sel": "#libraryDialog",
+          "dir": 1,
+          "start": {
+            "top": 0,
+            "max": 98
+          },
+          "end": {
+            "top": 98,
+            "max": 98
+          }
+        },
+        {
+          "sel": "#partRows",
+          "dir": 1,
+          "start": {
+            "top": 0,
+            "max": 702
+          },
+          "end": {
+            "top": 257,
+            "max": 702
+          }
+        },
+        {
+          "sel": "#partRows",
+          "dir": -1,
+          "start": {
+            "top": 257,
+            "max": 702
+          },
+          "end": {
+            "top": 0,
+            "max": 702
+          }
+        }
+      ],
+      "env": {
+        "online": false,
+        "protocol": "file:",
+        "hook": false,
+        "extraGlobals": [],
+        "external": []
+      },
+      "cards": [
+        {
+          "name": "STEN Mk II",
+          "count": "35 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        },
+        {
+          "name": "M3",
+          "count": "40 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        },
+        {
+          "name": "Kar98k",
+          "count": "51 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        },
+        {
+          "name": "M1911",
+          "count": "50 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        },
+        {
+          "name": "SMLE Mk III",
+          "count": "58 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        },
+        {
+          "name": "GLOCK 17",
+          "count": "30 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        },
+        {
+          "name": "P320",
+          "count": "28 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        },
+        {
+          "name": "PDP",
+          "count": "39 件",
+          "visible": true,
+          "thumb": [
+            656,
+            270
+          ],
+          "inline": true,
+          "width": 162
+        }
+      ],
+      "narrow": [
+        {
+          "width": 320,
+          "counts": 8,
+          "overflow": 0
+        },
+        {
+          "width": 375,
+          "counts": 8,
+          "overflow": 0
+        },
+        {
+          "width": 376,
+          "counts": 8,
+          "overflow": 0
+        },
+        {
+          "width": 360,
+          "counts": 8,
+          "overflow": 0
+        }
+      ],
+      "smallCounts": 8,
+      "final": {
+        "model": "PDP",
+        "partCount": "39 / 39 在位",
+        "partSelected": "选取零件",
+        "partStatus": "",
+        "benchHint": "直接拖出部件，或在清册点选后取下。",
+        "partAction": "取下"
+      },
+      "selection": "PDP"
+    }
+  },
+  "browser": "159.0.8154.113",
+  "stable": true,
+  "ended": "2026-12-30T06:26:01.052Z"
+}

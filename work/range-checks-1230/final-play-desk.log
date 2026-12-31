@@ -1,0 +1,10 @@
+SHA 4a4d4fc7bbdd2c99ea7e2e89c0e409ce1c0ccf4517343fcf9dc2850194cbc175 mode mouse
+PASS sten D1 35 -> 34 -> 35 ammo 32 32 30
+PASS m3 C5 40 -> 39 -> 40 ammo 30 30 29
+PASS kar98k C3 51 -> 50 -> 51 ammo 5 5 4
+PASS m1911 C1 50 -> 49 -> 50 ammo 7 7 6
+PASS smle C5 58 -> 57 -> 58 ammo 10 10 9
+PASS glock17 D1 30 -> 29 -> 30 ammo 17 17 16
+PASS p320 D1 28 -> 27 -> 28 ammo 17 17 16
+PASS pdp D1 39 -> 38 -> 39 ammo 18 18 17
+PASS 8 errors 0 same SHA 4a4d4fc7bbdd2c99ea7e2e89c0e409ce1c0ccf4517343fcf9dc2850194cbc175

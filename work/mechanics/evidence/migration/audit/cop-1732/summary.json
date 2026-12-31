@@ -1,0 +1,136 @@
+{
+  "snapshot": "frozen-NscYBX",
+  "hashes": {
+    "blueprint.mjs": "15697a59f2c92352f9ad04f4581e02df02aaa4ca0b4a290099ace8178a9bff1d",
+    "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+    "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+    "energy.mjs": "ccac7b45063ebebd25678f992087a77c9258d63bb7ae544eb5292b2f0e259070",
+    "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+    "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+    "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+    "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+    "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+    "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+    "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+    "record.mjs": "802820d956de14e460ee1c92325789fdcd3432693638d38a0f356e3eb2e340c9",
+    "stores.mjs": "16c5d3097c2345eb1a2a6288a67d7687ff0e1b8ccc64922594ba423c7abd6e92",
+    "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+    "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+    "turned.mjs": "9bf6b7adaad5ccf8480a8bbe7e5d7e30ed50daa6a683a09a08bb4564bb951772",
+    "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+    "migration/blueprints/C049.json": "8e9be77f20a28b5f1be2b4023683879f036e0ecc7d73cc739174c4aeac530911",
+    "migration/raw/C049.json": "3a770160d153e940e26d8525ddc8745e90d2fb02e80a20d5a6d31304f0f1a333",
+    "migration/constraints.md": "3af384c2ee021122bf086ee080ab0681a81ac83f9095b05401ba9b30d1bbe8a0"
+  },
+  "sensors": 32,
+  "support": 32,
+  "checks": {
+    "fast": {
+      "completed": 142,
+      "commands": 2,
+      "sameLog": true,
+      "origin": "hand-palm-feVNGG",
+      "sha": "d656e202536ec1e56f7a6430a0ff2a96a330b36babbc995fdbfe61bb408fae5d",
+      "oldCount": 8,
+      "oldFirst": 15,
+      "oldLast": 142,
+      "activations": [],
+      "firstUsed": null,
+      "usedAtEnd": [],
+      "otherChanges": [],
+      "priorEventNow": [],
+      "firstBeyond": 71,
+      "firstTable": null,
+      "firstHalfSecond": null,
+      "longSteps": 0,
+      "maxMs": 195.57979999999998,
+      "totalMs": 11748.917,
+      "work": {
+        "drive": 0.0792212438347724,
+        "action": 0.1857431927474334,
+        "relay": 0.0000693928873179922,
+        "rest": -0.10659134179997899,
+        "external": 0.07922123970306269,
+        "other": -4.131709710475384e-9,
+        "ambiguous": false
+      }
+    },
+    "natural": {
+      "completed": 229,
+      "commands": 74,
+      "sameLog": true,
+      "origin": "hand-natural-iViCba",
+      "sha": "596a9529443b20474f22c4010de123166478d2e81e8b1eecd1d8a58c07f913ed",
+      "oldCount": 15,
+      "oldFirst": 110,
+      "oldLast": 229,
+      "activations": [],
+      "firstUsed": null,
+      "usedAtEnd": [],
+      "otherChanges": [],
+      "priorEventNow": [],
+      "firstBeyond": 62,
+      "firstTable": 210,
+      "firstHalfSecond": 211,
+      "longSteps": 19,
+      "maxMs": 4612.322199999999,
+      "totalMs": 76492.19780000001,
+      "work": {
+        "drive": 0.011008799832843287,
+        "action": 0.01602166132254144,
+        "relay": 0.000014182219744767063,
+        "rest": -0.005027043709442921,
+        "external": 0.011008799258689665,
+        "other": -5.741536222153565e-10,
+        "ambiguous": false
+      }
+    },
+    "slow": {
+      "completed": 245,
+      "commands": 98,
+      "sameLog": true,
+      "origin": "hand-slow-oAdpdW",
+      "sha": "b3c4e0c5d84ed5308e3c38b345f104695bdd0690037d64de8779b604f5aa833d",
+      "oldCount": 12,
+      "oldFirst": 233,
+      "oldLast": 245,
+      "activations": [],
+      "firstUsed": null,
+      "usedAtEnd": [],
+      "otherChanges": [
+        {
+          "tick": 235,
+          "type": "detach",
+          "id": "bond-10",
+          "reason": "接头拉断"
+        },
+        {
+          "tick": 235,
+          "type": "fracture",
+          "id": "bond-10",
+          "energy": 0.00004177096685153879,
+          "parts": [
+            "shell-10",
+            "tip-10"
+          ]
+        }
+      ],
+      "priorEventNow": [],
+      "firstBeyond": 75,
+      "firstTable": 232,
+      "firstHalfSecond": 239,
+      "longSteps": 7,
+      "maxMs": 5173.126400000001,
+      "totalMs": 44273.1593,
+      "work": {
+        "drive": 0.0035978515435664167,
+        "action": 0.005448006449579039,
+        "relay": 5.600365285319266e-7,
+        "rest": -0.0018507149425411541,
+        "external": 0.003597851355923843,
+        "other": -1.8764257378803273e-10,
+        "ambiguous": false
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+desk scroll {"selected":"E11","visible":true,"inViewport":true,"active":1,"filter":"*","keys":58,"top":1556,"item":"枪栓头","state":"在位","hint":"拖出金色部件或点「取下」。可切换透视观察内层。","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+desk selected remains in view after filter PASS
+desk other {"visible":false,"inViewport":false,"active":0,"filter":"A","keys":8,"top":0,"item":"选取零件","state":"","hint":"直接拖出部件，或在清册点选后取下。","action":"取下","disabled":true,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob scroll {"selected":"E11","visible":true,"inViewport":true,"active":1,"filter":"*","keys":58,"top":1290,"item":"枪栓头","state":"在位","hint":"拖出金色部件或点「取下」。可切换透视观察内层。","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob selected remains in view after filter PASS
+desk no actions for invisible selection PASS
+mob other {"visible":false,"inViewport":false,"active":0,"filter":"A","keys":8,"top":0,"item":"选取零件","state":"","hint":"直接拖出部件，或在清册点选后取下。","action":"取下","disabled":true,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob no actions for invisible selection PASS
+desk locator.waitFor: Timeout 7000ms exceeded.
+Call log:
+[2m  - waiting for locator('#contactPart') to be visible[22m
+[2m    17 × locator resolved to hidden <button hidden="" id="contactPart"></button>[22m
+
+    at test (.\work\range-checks-1230\offline-qa\panel.cjs:36:76)
+mob locator.waitFor: Timeout 7000ms exceeded.
+Call log:
+[2m  - waiting for locator('#contactPart') to be visible[22m
+[2m    17 × locator resolved to hidden <button hidden="" id="contactPart"></button>[22m
+
+    at test (.\work\range-checks-1230\offline-qa\panel.cjs:36:76)
+Failures 2

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "C049",
+    "name": "STEN Mk II",
+    "classic": 35,
+    "studio": 35,
+    "releaseSha256": "8e9be77f20a28b5f1be2b4023683879f036e0ecc7d73cc739174c4aeac530911",
+    "textures": [
+      {
+        "source": "blueprints/C049.json",
+        "key": "tex0",
+        "file": "assets/textures/C049/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "blueprints/C049.json",
+        "key": "tex1",
+        "file": "assets/textures/C049/studio-tex1.png",
+        "sha256": "ab210416ca435ffb318f760e427b7846db23868b62e92a9ee0ee2c1a0181c2f0"
+      },
+      {
+        "source": "blueprints/C049.json",
+        "key": "tex2",
+        "file": "assets/textures/C049/studio-tex2.png",
+        "sha256": "bbe17862ba777ab23f0a95aad681a320d109634e7c9aabc20fe695025b73b5c0"
+      },
+      {
+        "source": "blueprints/C049.json",
+        "key": "tex3",
+        "file": "assets/textures/C049/studio-tex3.png",
+        "sha256": "21c403dcd744236f483fbe9e365cd3c71d177315437fd4f66495715c25334790"
+      },
+      {
+        "source": "blueprints/C049.json",
+        "key": "tex4",
+        "file": "assets/textures/C049/studio-tex4.png",
+        "sha256": "660f0d808fe166637bbdb008447bf4ca342535dace98d08c20f60da15727c2e1"
+      },
+      {
+        "source": "raw/C049.json",
+        "key": "tex0",
+        "file": "assets/textures/C049/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/C049.json",
+        "key": "tex1",
+        "file": "assets/textures/C049/studio-tex1.png",
+        "sha256": "ab210416ca435ffb318f760e427b7846db23868b62e92a9ee0ee2c1a0181c2f0"
+      },
+      {
+        "source": "raw/C049.json",
+        "key": "tex2",
+        "file": "assets/textures/C049/studio-tex2.png",
+        "sha256": "bbe17862ba777ab23f0a95aad681a320d109634e7c9aabc20fe695025b73b5c0"
+      },
+      {
+        "source": "raw/C049.json",
+        "key": "tex3",
+        "file": "assets/textures/C049/studio-tex3.png",
+        "sha256": "21c403dcd744236f483fbe9e365cd3c71d177315437fd4f66495715c25334790"
+      },
+      {
+        "source": "raw/C049.json",
+        "key": "tex4",
+        "file": "assets/textures/C049/studio-tex4.png",
+        "sha256": "660f0d808fe166637bbdb008447bf4ca342535dace98d08c20f60da15727c2e1"
+      },
+      {
+        "source": "raw/C049-stock.json",
+        "key": "tex0",
+        "file": "assets/textures/C049/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  },
+  {
+    "id": "C065",
+    "name": "M3",
+    "classic": 40,
+    "studio": 40,
+    "releaseSha256": "90bb0bdf81aa83acf2c98535bfec6329225e88d9e7816079119225883515122b",
+    "textures": [
+      {
+        "source": "blueprints/C065.json",
+        "key": "tex0",
+        "file": "assets/textures/C065/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "blueprints/C065.json",
+        "key": "tex1",
+        "file": "assets/textures/C065/studio-tex1.png",
+        "sha256": "432119ef9ba5bf1f57cab6bd90b43826cc67c3ec46bc8c8e5790a7309a1bc883"
+      },
+      {
+        "source": "blueprints/C065.json",
+        "key": "tex2",
+        "file": "assets/textures/C065/studio-tex2.png",
+        "sha256": "42d77f282e3b2ef566ad51062605f22b258019e93b7815e0dfdf007ebd726dca"
+      },
+      {
+        "source": "blueprints/C065.json",
+        "key": "tex3",
+        "file": "assets/textures/C065/studio-tex3.png",
+        "sha256": "b760c45820c666d17ff6726846a16b763869c3534af9513c2aae280d14be1f96"
+      },
+      {
+        "source": "blueprints/C065.json",
+        "key": "tex4",
+        "file": "assets/textures/C065/studio-tex4.png",
+        "sha256": "660f0d808fe166637bbdb008447bf4ca342535dace98d08c20f60da15727c2e1"
+      },
+      {
+        "source": "raw/C065.json",
+        "key": "tex0",
+        "file": "assets/textures/C065/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/C065.json",
+        "key": "tex1",
+        "file": "assets/textures/C065/studio-tex1.png",
+        "sha256": "432119ef9ba5bf1f57cab6bd90b43826cc67c3ec46bc8c8e5790a7309a1bc883"
+      },
+      {
+        "source": "raw/C065.json",
+        "key": "tex2",
+        "file": "assets/textures/C065/studio-tex2.png",
+        "sha256": "42d77f282e3b2ef566ad51062605f22b258019e93b7815e0dfdf007ebd726dca"
+      },
+      {
+        "source": "raw/C065.json",
+        "key": "tex3",
+        "file": "assets/textures/C065/studio-tex3.png",
+        "sha256": "b760c45820c666d17ff6726846a16b763869c3534af9513c2aae280d14be1f96"
+      },
+      {
+        "source": "raw/C065.json",
+        "key": "tex4",
+        "file": "assets/textures/C065/studio-tex4.png",
+        "sha256": "660f0d808fe166637bbdb008447bf4ca342535dace98d08c20f60da15727c2e1"
+      },
+      {
+        "source": "raw/C065-stock.json",
+        "key": "tex0",
+        "file": "assets/textures/C065/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  },
+  {
+    "id": "C027",
+    "name": "Kar98k",
+    "classic": 51,
+    "studio": 53,
+    "releaseSha256": "bda46da965778be839decd664cf8cc693a07bdd71f386911389f1dd850ebaeb6",
+    "textures": [
+      {
+        "source": "blueprints/C027.json",
+        "key": "tex0",
+        "file": "assets/textures/C027/studio-tex0.png",
+        "sha256": "f9590863a70321440130e3197aa5a95e5b918a3ea42b9a289d3de266eb88b1db"
+      },
+      {
+        "source": "blueprints/C027.json",
+        "key": "tex1",
+        "file": "assets/textures/C027/studio-tex1.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/C027.json",
+        "key": "tex0",
+        "file": "assets/textures/C027/studio-tex0.png",
+        "sha256": "f9590863a70321440130e3197aa5a95e5b918a3ea42b9a289d3de266eb88b1db"
+      },
+      {
+        "source": "raw/C027.json",
+        "key": "tex1",
+        "file": "assets/textures/C027/studio-tex1.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/C027-stock.json",
+        "key": "tex1",
+        "file": "assets/textures/C027/studio-tex1.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  },
+  {
+    "id": "B055",
+    "name": "M1911",
+    "classic": 50,
+    "studio": 50,
+    "releaseSha256": "b959cbea83ce87742fa86996493a4afe1c3828f42e190b2e8d2a1d9841818733",
+    "textures": [
+      {
+        "source": "blueprints/B055.json",
+        "key": "tex0",
+        "file": "assets/textures/B055/studio-tex0.png",
+        "sha256": "334ae0f53a4a932cfa6664cb32ac77e50850723b27c9b9c24ff7df88019517ba"
+      },
+      {
+        "source": "blueprints/B055.json",
+        "key": "tex1",
+        "file": "assets/textures/B055/studio-tex1.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "blueprints/B055.json",
+        "key": "tex2",
+        "file": "assets/textures/B055/studio-tex2.png",
+        "sha256": "a38d2c1bb171fe4fdb133cfa96fe11e90e576d15536e09fe927ea691b72309cb"
+      },
+      {
+        "source": "blueprints/B055.json",
+        "key": "tex3",
+        "file": "assets/textures/B055/studio-tex3.png",
+        "sha256": "b4fa779f522df448f53ca0a291f8a9648921391b6190cf6d4e00678d2f81a6ca"
+      },
+      {
+        "source": "blueprints/B055.json",
+        "key": "tex4",
+        "file": "assets/textures/B055/studio-tex4.png",
+        "sha256": "3b3c1c8f5fc36fd472019ab428cdb7e1d10941ca386383eb432f3c5ff21bd4dd"
+      },
+      {
+        "source": "raw/B055.json",
+        "key": "tex0",
+        "file": "assets/textures/B055/studio-tex0.png",
+        "sha256": "334ae0f53a4a932cfa6664cb32ac77e50850723b27c9b9c24ff7df88019517ba"
+      },
+      {
+        "source": "raw/B055.json",
+        "key": "tex1",
+        "file": "assets/textures/B055/studio-tex1.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/B055.json",
+        "key": "tex2",
+        "file": "assets/textures/B055/studio-tex2.png",
+        "sha256": "a38d2c1bb171fe4fdb133cfa96fe11e90e576d15536e09fe927ea691b72309cb"
+      },
+      {
+        "source": "raw/B055.json",
+        "key": "tex3",
+        "file": "assets/textures/B055/studio-tex3.png",
+        "sha256": "b4fa779f522df448f53ca0a291f8a9648921391b6190cf6d4e00678d2f81a6ca"
+      },
+      {
+        "source": "raw/B055.json",
+        "key": "tex4",
+        "file": "assets/textures/B055/studio-tex4.png",
+        "sha256": "3b3c1c8f5fc36fd472019ab428cdb7e1d10941ca386383eb432f3c5ff21bd4dd"
+      },
+      {
+        "source": "raw/B055-stock.json",
+        "key": "tex1",
+        "file": "assets/textures/B055/studio-tex1.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  },
+  {
+    "id": "B047",
+    "name": "SMLE Mk III",
+    "classic": 58,
+    "studio": 58,
+    "releaseSha256": "efbc2ae64aac572803cc2ee3020f8e853f1dbdb55c2b03f216ce6b5d815942f2",
+    "textures": [
+      {
+        "source": "blueprints/B047.json",
+        "key": "tex0",
+        "file": "assets/textures/B047/studio-tex0.png",
+        "sha256": "816a188d9803a1fb8869f0aa56df877a6bfa7cf343b4ea62c0950e659fc0356a"
+      },
+      {
+        "source": "blueprints/B047.json",
+        "key": "tex1",
+        "file": "assets/textures/B047/studio-tex1.png",
+        "sha256": "f5470c3b8b1fb94fed271f2e22103e9bfd171024a748597d3014781f76a866af"
+      },
+      {
+        "source": "blueprints/B047.json",
+        "key": "tex2",
+        "file": "assets/textures/B047/studio-tex2.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "blueprints/B047.json",
+        "key": "tex3",
+        "file": "assets/textures/B047/studio-tex3.png",
+        "sha256": "23e840f5bfd56c511919635e58763437817db752c3c9cd6c49e4458340c55fef"
+      },
+      {
+        "source": "raw/B047.json",
+        "key": "tex0",
+        "file": "assets/textures/B047/studio-tex0.png",
+        "sha256": "816a188d9803a1fb8869f0aa56df877a6bfa7cf343b4ea62c0950e659fc0356a"
+      },
+      {
+        "source": "raw/B047.json",
+        "key": "tex1",
+        "file": "assets/textures/B047/studio-tex1.png",
+        "sha256": "f5470c3b8b1fb94fed271f2e22103e9bfd171024a748597d3014781f76a866af"
+      },
+      {
+        "source": "raw/B047.json",
+        "key": "tex2",
+        "file": "assets/textures/B047/studio-tex2.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/B047.json",
+        "key": "tex3",
+        "file": "assets/textures/B047/studio-tex3.png",
+        "sha256": "23e840f5bfd56c511919635e58763437817db752c3c9cd6c49e4458340c55fef"
+      },
+      {
+        "source": "raw/B047-stock.json",
+        "key": "tex2",
+        "file": "assets/textures/B047/studio-tex2.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  },
+  {
+    "id": "D074",
+    "name": "GLOCK 17",
+    "classic": 30,
+    "studio": 30,
+    "releaseSha256": "8bcbfccd399a52ba520039543973945b36c5e7fb002ba96e668d9d9b1dcc98fe",
+    "textures": [
+      {
+        "source": "blueprints/D074.json",
+        "key": "tex0",
+        "file": "assets/textures/D074/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "blueprints/D074.json",
+        "key": "tex1",
+        "file": "assets/textures/D074/studio-tex1.png",
+        "sha256": "fbb2a423a1318633ac607583e448826218d1b6d068ae89c273623eb9d1a11423"
+      },
+      {
+        "source": "raw/D074.json",
+        "key": "tex0",
+        "file": "assets/textures/D074/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/D074.json",
+        "key": "tex1",
+        "file": "assets/textures/D074/studio-tex1.png",
+        "sha256": "fbb2a423a1318633ac607583e448826218d1b6d068ae89c273623eb9d1a11423"
+      },
+      {
+        "source": "raw/D074-stock.json",
+        "key": "tex0",
+        "file": "assets/textures/D074/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  },
+  {
+    "id": "D164",
+    "name": "P320",
+    "classic": 28,
+    "studio": 28,
+    "releaseSha256": "90a0ac985acf8f4b3f2151823bdae3955db294aabc8e8474822f60f7e8768582",
+    "textures": [
+      {
+        "source": "blueprints/D164.json",
+        "key": "tex0",
+        "file": "assets/textures/D164/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "blueprints/D164.json",
+        "key": "tex1",
+        "file": "assets/textures/D164/studio-tex1.png",
+        "sha256": "5cb673d056d960b75aeb26a460cc60ba36da4fa402501088074c1f2f798f69c9"
+      },
+      {
+        "source": "blueprints/D164.json",
+        "key": "tex2",
+        "file": "assets/textures/D164/studio-tex2.png",
+        "sha256": "d4407d4ddf4ffb9d5e0578e6dfbe8a8bbc13296b5428ddc8cb69e166affe70ce"
+      },
+      {
+        "source": "blueprints/D164.json",
+        "key": "tex3",
+        "file": "assets/textures/D164/studio-tex2.png",
+        "sha256": "d4407d4ddf4ffb9d5e0578e6dfbe8a8bbc13296b5428ddc8cb69e166affe70ce"
+      },
+      {
+        "source": "raw/D164.json",
+        "key": "tex0",
+        "file": "assets/textures/D164/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/D164.json",
+        "key": "tex1",
+        "file": "assets/textures/D164/studio-tex1.png",
+        "sha256": "5cb673d056d960b75aeb26a460cc60ba36da4fa402501088074c1f2f798f69c9"
+      },
+      {
+        "source": "raw/D164.json",
+        "key": "tex2",
+        "file": "assets/textures/D164/studio-tex2.png",
+        "sha256": "d4407d4ddf4ffb9d5e0578e6dfbe8a8bbc13296b5428ddc8cb69e166affe70ce"
+      },
+      {
+        "source": "raw/D164.json",
+        "key": "tex3",
+        "file": "assets/textures/D164/studio-tex2.png",
+        "sha256": "d4407d4ddf4ffb9d5e0578e6dfbe8a8bbc13296b5428ddc8cb69e166affe70ce"
+      },
+      {
+        "source": "raw/D164-stock.json",
+        "key": "tex0",
+        "file": "assets/textures/D164/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  },
+  {
+    "id": "D181",
+    "name": "PDP",
+    "classic": 39,
+    "studio": 39,
+    "releaseSha256": "adc5b54d30c33ea5438032b2fa2b393c822e2f8226ca8af58b9410953a56d11b",
+    "textures": [
+      {
+        "source": "blueprints/D181.json",
+        "key": "tex0",
+        "file": "assets/textures/D181/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "blueprints/D181.json",
+        "key": "tex1",
+        "file": "assets/textures/D181/studio-tex1.png",
+        "sha256": "8e82497160bf65a72e7d07f4cb142473aa7e8bf75a19bf1efc7ab03cb1b18e47"
+      },
+      {
+        "source": "raw/D181.json",
+        "key": "tex0",
+        "file": "assets/textures/D181/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      },
+      {
+        "source": "raw/D181.json",
+        "key": "tex1",
+        "file": "assets/textures/D181/studio-tex1.png",
+        "sha256": "8e82497160bf65a72e7d07f4cb142473aa7e8bf75a19bf1efc7ab03cb1b18e47"
+      },
+      {
+        "source": "raw/D181-stock.json",
+        "key": "tex0",
+        "file": "assets/textures/D181/studio-tex0.png",
+        "sha256": "ea99def7f265cdc7024566c5f9004e61b15ba1c6cedc416cd80a775d8b1c11e8"
+      }
+    ]
+  }
+]

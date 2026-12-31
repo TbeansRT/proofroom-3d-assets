@@ -1,0 +1,9 @@
+sten {"n":35,"stock":32,"initial":{"residual":[],"bodies":35,"unassigned":[],"ammo":0,"bag":32,"broken":[]},"reloaded":{"residual":[],"bodies":35,"unassigned":[],"ammo":0,"bag":32,"broken":[]},"failed":[],"missing":[],"ms":604}
+m3 {"n":40,"stock":30,"initial":{"residual":[],"bodies":40,"unassigned":[],"ammo":0,"bag":30,"broken":[]},"reloaded":{"residual":[],"bodies":40,"unassigned":[],"ammo":0,"bag":30,"broken":[]},"failed":[],"missing":[],"ms":645}
+kar98k {"n":51,"stock":5,"initial":{"residual":[],"bodies":51,"unassigned":[],"ammo":0,"bag":5,"broken":[]},"reloaded":{"residual":[],"bodies":51,"unassigned":[],"ammo":0,"bag":5,"broken":[]},"failed":[],"missing":[],"ms":653}
+m1911 {"n":50,"stock":7,"initial":{"residual":[],"bodies":50,"unassigned":[],"ammo":0,"bag":7,"broken":[]},"reloaded":{"residual":[],"bodies":50,"unassigned":[],"ammo":0,"bag":7,"broken":[]},"failed":[],"missing":[],"ms":486}
+smle {"n":58,"stock":10,"initial":{"residual":[],"bodies":58,"unassigned":[],"ammo":0,"bag":10,"broken":[]},"reloaded":{"residual":[],"bodies":58,"unassigned":[],"ammo":0,"bag":10,"broken":[]},"failed":[],"missing":[],"ms":491}
+glock17 {"n":30,"stock":17,"initial":{"residual":[],"bodies":30,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"reloaded":{"residual":[],"bodies":30,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"failed":[],"missing":[],"ms":243}
+p320 {"n":28,"stock":17,"initial":{"residual":[],"bodies":28,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"reloaded":{"residual":[],"bodies":28,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"failed":[],"missing":[],"ms":222}
+pdp {"n":39,"stock":18,"initial":{"residual":[],"bodies":39,"unassigned":[],"ammo":0,"bag":18,"broken":[]},"reloaded":{"residual":[],"bodies":39,"unassigned":[],"ammo":0,"bag":18,"broken":[]},"failed":[],"missing":[],"ms":462}
+PASS 331 parts stripped, zero residual meshes or sources, full desk reload

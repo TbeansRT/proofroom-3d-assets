@@ -1,0 +1,74 @@
+diff --git a/src/query/ray/ray_support_map.rs b/src/query/ray/ray_support_map.rs
+--- a/src/query/ray/ray_support_map.rs
++++ b/src/query/ray/ray_support_map.rs
+@@ -127,19 +127,62 @@
+ #[cfg(feature = "alloc")]
+ impl RayCast for ConvexPolyhedron {
+     fn cast_local_ray_and_get_normal(
+         &self,
+         ray: &Ray,
+         max_time_of_impact: Real,
+         solid: bool,
+     ) -> Option<RayIntersection> {
+-        local_ray_intersection_with_support_map_with_params(
+-            self,
+-            &mut VoronoiSimplex::new(),
+-            ray,
+-            max_time_of_impact,
+-            solid,
+-        )
+-    }
++        // The convex mesh supplies the complete set of supporting planes.
++        // Clip the local ray parameter directly, avoiding GJK's distance
++        // tolerance near long, flat faces. Plane equations use f64 so
++        // broad faces and grazing directions keep their own scale.
++        let mut enter = f64::NEG_INFINITY;
++        let mut leave = f64::INFINITY;
++        let mut front = 0;
++        let mut back = 0;
++        let origin = ray.origin.coords.cast::<f64>();
++        let dir = ray.dir.cast::<f64>();
++        for (i, face) in self.faces().iter().enumerate() {
++            let n = face.normal.as_ref().cast::<f64>();
++            // A face normal stored in f32 and a single anchor can put
++            // other vertices of the same face outside the solid. Support
++            // every vertex of that face so adjacent cells share the edge.
++            let start = face.first_vertex_or_edge as usize;
++            let end = start + face.num_vertices_or_edges as usize;
++            let mut gap = f64::NEG_INFINITY;
++            for &id in &self.vertices_adj_to_face()[start..end] {
++                let p = self.points()[id as usize].coords.cast::<f64>();
++                gap = gap.max(n.dot(&(p - origin)));
++            }
++            let along = n.dot(&dir);
++            if along == 0.0 {
++                if gap < 0.0 { return None; }
++                continue;
++            }
++            let t = gap / along;
++            if along < 0.0 && t > enter {
++                enter = t;
++                front = i;
++            } else if along > 0.0 && t < leave {
++                leave = t;
++                back = i;
++            }
++            if enter > leave || leave < 0.0 { return None; }
++        }
++        let (t, id, flip) = if enter > 0.0 {
++            (enter, front, false)
++        } else if solid {
++            return (max_time_of_impact >= 0.0).then(||
++                RayIntersection::new(0.0, na::Vector3::zeros(), FeatureId::Unknown)
++            );
++        } else {
++            (leave, back, true)
++        };
++        if !t.is_finite() || t as Real > max_time_of_impact { return None; }
++        let normal = self.faces()[id].normal.into_inner();
++        Some(RayIntersection::new(t as Real, if flip { -normal } else { normal },
++                                  FeatureId::Face(id as u32)))
++    }
+ }
+ 
+ #[cfg(feature = "dim2")]

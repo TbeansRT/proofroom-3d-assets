@@ -1,0 +1,12 @@
+table center x px C3 40.74192359458013 width 390 span 13.1
+PASS focused camera unchanged through selection and drag C3 3.352957060868647
+released camera span 3.352957060868647
+PASS kar98k C3 table, pick and drop 1 colliders
+PASS kar98k refitted touchTrigger events 0 -> 1 ammo 5 -> 4
+PASS kar98k detached touchTrigger events 1 -> 2 ammo 4 -> 3
+table center x px C5 42.55998740237055 width 390 span 13.1
+PASS focused camera unchanged through selection and drag C5 3.136039662002791
+released camera span 3.136039662002791
+PASS smle C5 table, pick and drop 1 colliders
+PASS smle refitted touchTrigger events 0 -> 1 ammo 10 -> 9
+PASS smle detached touchTrigger events 1 -> 2 ammo 9 -> 8

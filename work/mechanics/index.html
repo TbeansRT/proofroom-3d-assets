@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>样枪试制室 机械试验台</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><path fill="#14736e" fill-rule="evenodd" d="M18 0 34 9v18L18 36 2 27V9Zm0 6L7 12v12l11 6 11-6V12Z"/><path fill="#14736e" d="m8 12 10 6 10-6v6l-7 4v7l-3 2-3-2v-7l-7-4Z"/><circle cx="18" cy="11" r="3.6" fill="#d57836"/></svg>样枪试制室<small>物理工作台</small></div>
+  <div class="scenes">
+    <button data-icon="prev" id="prev" title="上一台" aria-label="上一台"></button>
+    <button id="picker" aria-haspopup="dialog"><span id="sceneTitle">装载中</span><i data-icon="down"></i></button>
+    <button data-icon="next" id="next" title="下一台" aria-label="下一台"></button>
+  </div>
+  <nav>
+    <button id="save" title="保存本机进度"><i data-icon="save"></i><span>保存</span></button>
+    <button id="files" title="存档与蓝图"><i data-icon="folder"></i><span>打开</span></button>
+    <button data-icon="help" id="help" title="操作说明" aria-label="操作说明"></button>
+  </nav>
+</header>
+<div id="layout">
+  <section id="scene">
+    <div id="surface">
+      <div class="toolbar toolset" aria-label="工作台工具">
+        <button id="grab" class="active" title="鼠标抓取"><i data-icon="hand"></i>抓取</button>
+        <button id="draw" title="在平面上画板"><i data-icon="pencil"></i>画板</button>
+        <button id="drill" title="在手绘板上开孔"><i data-icon="hole"></i>打孔</button>
+      </div>
+      <div class="toolbar camera" aria-label="视角">
+        <button id="front" title="正视图">正视</button>
+        <button id="top" title="俯视图">俯视</button>
+        <button id="angle" title="立体视角">立体</button>
+        <button id="home" title="回到初始视角" aria-label="回到初始视角" data-icon="focus"></button>
+      </div>
+      <div id="sizebar"><div></div><span>0.2 m</span></div>
+      <button id="panelToggle" data-icon="sliders" title="查看零件与数据" aria-label="查看零件与数据"></button>
+      <button id="storeReadout" hidden title="查看接触和储能记录" aria-haspopup="dialog"></button>
+      <div id="actionDock"></div>
+      <div id="status" role="status"></div>
+      <svg id="sketch" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div id="drawBar" hidden>
+        <span id="drawText"></span>
+        <button id="undoDot">撤回</button><button id="cancelDraw">取消</button><button id="commit" class="primary">提交</button>
+      </div>
+      <div id="boot">正在加载物理世界</div>
+    </div>
+    <div id="transport">
+      <div class="controls">
+        <button id="play" class="primary" title="开始或暂停"></button>
+        <button id="step" aria-label="推进一个物理步" data-icon="step" title="推进一个物理步"></button>
+        <button id="reset" aria-label="新开一次试验" data-icon="reset" title="回到本次蓝图的初态"></button>
+        <select id="speed" title="播放倍率" aria-label="播放倍率"><option value="1">1 倍</option><option value="0.5">1/2 倍</option><option value="0.25">1/4 倍</option><option value="0.1">1/10 倍</option></select>
+      </div>
+      <div class="track">
+        <output id="now">0.000 s</output>
+        <input type="range" id="time" min="0" max="1" step="1" value="0" aria-label="记录时间轴">
+        <button id="live" title="回到当前时刻">当前</button>
+      </div>
+      <div class="smallnote"><span id="rate">240 Hz</span><span id="quality">已暂停</span></div>
+    </div>
+  </section>
+  <aside id="panel">
+    <div class="asideTop">
+      <h2>零件检查</h2>
+      <button data-icon="x" id="closePanel" title="关闭" aria-label="关闭"></button>
+      <button id="parts" class="subtle"><i data-icon="list"></i>清单 <span id="count"></span></button>
+    </div>
+    <div class="scroll">
+      <button id="picked" class="picked"><span id="swatch"></span><strong id="partName"></strong><i data-icon="down"></i></button>
+      <p id="desc"></p>
+      <section id="physical">
+        <div class="bar"><h3>物理属性</h3><button id="revise" class="textBtn" title="新建设计版本"><i data-icon="edit"></i>编辑</button></div>
+        <dl id="props"></dl>
+        <div id="surfaceReadout"></div>
+      </section>
+      <section>
+        <div class="bar"><h3>装配连接</h3><span id="linkCount"></span></div>
+        <div id="joints"></div>
+      </section>
+      <section>
+        <div class="bar"><h3>实时读数</h3><label class="switch"><input id="debug" type="checkbox"><span></span>诊断</label></div>
+        <div id="values"></div>
+        <canvas id="plot" height="80" aria-label="速度历史折线"></canvas>
+        <div id="detail" hidden></div>
+        <div id="contact"></div>
+      </section>
+      <section id="work">
+        <div class="bar"><h3>能量核对</h3><button id="report" class="textBtn">查看记录</button></div>
+        <div id="balance"></div>
+      </section>
+    </div>
+    <div id="settings">
+      <label class="switch"><input id="wear" type="checkbox" checked><span></span>磨损</label>
+      <button id="reportTop" class="textBtn">试验记录</button>
+      <button id="info" class="textBtn">试验说明<i data-icon="help"></i></button>
+    </div>
+  </aside>
+</div>
+<dialog id="modal"><div class="modalHead"><h2></h2><button data-icon="x" aria-label="关闭对话框" title="关闭"></button></div><div id="modalBody"></div></dialog>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script>/*ENTRY*/</script>
+</body>
+</html>

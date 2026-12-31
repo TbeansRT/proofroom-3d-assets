@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#172c30">
+<title>样枪试制室</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 1 33 9.5v17L18 35 3 26.5v-17Z" stroke="#ebb45c" stroke-width="2.4" fill="none"/><circle cx="18" cy="18" r="8" stroke="#ebb45c" stroke-width="1.8" fill="none"/><path d="M18 6v7m0 10v7M6 18h7m10 0h7" stroke="#ebb45c" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#f7d896"/></svg><span>样枪试制室</span></div>
+  <button id="library" aria-haspopup="dialog"><i data-icon="cabinet"></i>枪库<i data-icon="down"></i></button>
+  <div class="spacer"></div>
+  <button id="wear" aria-pressed="false">磨损<span class="toggle"></span></button>
+  <button id="save" title="保存进度" aria-label="保存进度"><i data-icon="save"></i><span class="wide">保存</span></button>
+  <button id="files" title="打开存档" aria-label="打开存档" aria-haspopup="dialog"><i data-icon="folder"></i><span class="wide">存档</span></button>
+  <button id="help" title="操作说明" aria-label="操作说明" aria-haspopup="dialog"><i data-icon="help"></i><span class="wide">操作说明</span></button>
+</header>
+<main>
+  <section id="surface" aria-label="三维工作台">
+    <canvas id="scene" aria-label="三维模型"></canvas>
+    <div class="hud">
+      <h1 id="model"></h1>
+      <div id="counts">
+        <span>存量 <b id="stock"></b><small id="capacity"></small></span>
+        <span>已用 <b id="used"></b></span>
+        <span>激活 <b id="activations"></b></span>
+      </div>
+      <div id="status"></div>
+    </div>
+    <div class="tools">
+      <button id="view" aria-label="切换视角" aria-haspopup="dialog"><i data-icon="camera"></i><span class="wide">视角</span></button>
+      <button id="xray" aria-pressed="false"><i data-icon="layers"></i>透视</button>
+      <button id="hold" aria-pressed="true" title="握持或松开柔性支承"><i data-icon="hand"></i>握持</button>
+      <button id="parts" aria-controls="inspector" aria-expanded="false"><i data-icon="parts"></i>拆装</button>
+    </div>
+    <div class="traction" hidden><span id="tractionName"></span><button id="stop"><i data-icon="stop"></i>停止牵引</button></div>
+    <div class="guide">点选零件，拖动空白处旋转<span class="wide">，滚轮缩放</span></div>
+    <button id="fire"><i data-icon="fire"></i><span id="pressLabel">按住施力</span><kbd>空格</kbd></button>
+    <div id="steps" class="controls" hidden>
+      <button id="previous" title="前一步" aria-label="前一步"><i data-icon="step"></i><span class="wide">前一步</span></button>
+      <button id="next" title="后一步" aria-label="后一步"><i data-icon="step"></i><span class="wide">后一步</span></button>
+    </div>
+    <div id="notice" role="status" hidden></div>
+  </section>
+  <div id="shade" hidden></div>
+  <aside id="inspector" aria-label="拆装清册">
+    <div class="caption"><h2>拆装</h2><span id="assembled"></span><button id="closeParts" aria-label="收起清册"><i data-icon="close"></i></button></div>
+    <div class="filters">
+      <label><i data-icon="find"></i><input id="search" type="search" autocomplete="off" placeholder="编号或名称" aria-label="搜索零件"></label>
+      <select id="filter" aria-label="筛选零件"></select>
+    </div>
+    <div id="list"></div>
+    <div id="selection">
+      <div class="caption"><h3 id="partName"></h3><button id="readings"><i data-icon="chart"></i>读数</button></div>
+      <div id="hint"></div>
+      <div class="pair">
+        <button id="focus"><i data-icon="focus"></i>聚焦</button>
+        <button id="isolate" aria-pressed="false"><i data-icon="eye"></i>仅看此件</button>
+        <button id="remove" class="primary"><i data-icon="out"></i>取下</button>
+        <button id="fit" class="primary"><i data-icon="in"></i>装回</button>
+        <button id="stopPart"><i data-icon="stop"></i>停止牵引</button>
+      </div>
+    </div>
+    <div id="pickHint">选择零件后可聚焦、取下或装回</div>
+  </aside>
+  <footer>
+    <div class="transport">
+      <div class="controls">
+        <button id="pause" aria-label="运行"></button>
+        <button id="step" title="单步" aria-label="单步"><i data-icon="step"></i><span class="wide">单步</span></button>
+        <button id="reset" title="重开" aria-label="重开"><i data-icon="reset"></i><span class="wide">重开</span></button>
+        <select id="speed" aria-label="运行速度"><option value=".25">0.25 倍</option><option value=".5">0.5 倍</option><option value="1" selected>1 倍</option></select>
+      </div>
+      <div class="history controls">
+        <button id="live" hidden>回到当前</button>
+        <button id="branch" class="primary" hidden>从本帧继续</button>
+      </div>
+    </div>
+    <div class="timeline">
+      <output id="time"></output>
+      <input id="scrub" type="range" min="0" max="0" value="0" aria-label="回看记录">
+      <span id="frame"></span>
+    </div>
+    <button id="record" aria-haspopup="dialog"><i data-icon="log"></i>记录</button>
+  </footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div class="caption"><h2 id="dialogTitle"></h2><button id="close" aria-label="关闭"><i data-icon="close"></i></button></div>
+  <div id="body"></div>
+</dialog>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<div id="boot" role="status">正在装入工作台</div>
+<script>/*ENTRY*/</script>
+</body>
+</html>

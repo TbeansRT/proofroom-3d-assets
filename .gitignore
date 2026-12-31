@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+target/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+/work/build/esbuild.exe
+/work/range/compiled.js
+/work/range/entry.mjs
+/work/range/debug.html
+/work/mechanics/evidence/migration/studio.html

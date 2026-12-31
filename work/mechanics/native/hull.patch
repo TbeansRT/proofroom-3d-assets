@@ -1,0 +1,61 @@
+diff --git a/src/shape/convex_polyhedron.rs b/src/shape/convex_polyhedron.rs
+--- a/src/shape/convex_polyhedron.rs
++++ b/src/shape/convex_polyhedron.rs
+@@ -208,6 +208,17 @@
+                 &points[idx[1] as usize],
+                 &points[idx[2] as usize],
+             ]);
++            // A cross product scales with area. A finite, noncollinear
++            // triangle can fall below the absolute f32 normalization guard.
++            // Recompute only those normals, from the same input vertices.
++            #[cfg(feature = "f32")]
++            let normal = normal.or_else(|| {
++                let a = points[idx[0] as usize].cast::<f64>();
++                let ab = points[idx[1] as usize].cast::<f64>() - a;
++                let ac = points[idx[2] as usize].cast::<f64>() - a;
++                Unit::try_new(ab.cross(&ac), 0.0)
++                    .map(|n| Unit::new_unchecked(n.into_inner().cast::<Real>()))
++            });
+             let triangle = Triangle {
+                 vertices: *idx,
+                 edges: edges_id,
+@@ -224,7 +235,18 @@
+         for e in &mut edges {
+             let tri1 = triangles.get(e.faces[0] as usize)?;
+             let tri2 = triangles.get(e.faces[1] as usize)?;
+-            if tri1.normal.dot(&tri2.normal) > 1.0 - eps {
++            // An angular dot threshold alone transitively merges a whole
++            // shallow, faceted curve into a single false support plane.
++            // Require both finite triangles to agree within roundoff.
++            let coplanar = |a: &Triangle, b: &Triangle| {
++                let origin = points[a.vertices[0] as usize];
++                b.vertices.iter().all(|&j| {
++                    let edge = points[j as usize] - origin;
++                    edge.dot(&a.normal).abs() <= 8.0 * Real::EPSILON * edge.amax()
++                })
++            };
++            if tri1.normal.dot(&tri2.normal) > 1.0 - eps
++                && coplanar(tri1,tri2) && coplanar(tri2,tri1) {
+                 e.deleted = true;
+             }
+         }
+@@ -437,6 +459,19 @@
+         &self.faces_adj_to_vertex[..]
+     }
+ 
++    // The outgoing edge in each incident face was stored when the
++    // hull was built, in the same order as faces_adj_to_vertex.
++    #[inline]
++    pub(crate) fn neighbors(&self, index: usize) -> impl Iterator<Item = usize> + '_ {
++        let v = &self.vertices[index];
++        let start = v.first_adj_face_or_edge as usize;
++        self.edges_adj_to_vertex[start..start + v.num_adj_faces_or_edge as usize]
++            .iter().map(move |&e| {
++                let ends = self.edges[e as usize].vertices;
++                if ends[0] as usize == index { ends[1] as usize } else { ends[0] as usize }
++            })
++    }
++
+     /// Computes a scaled version of this convex polygon.
+     ///
+     /// Returns `None` if the result had degenerate normals (for example if

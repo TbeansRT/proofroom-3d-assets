@@ -1,0 +1,524 @@
+{
+  "R1": {
+    "trajectory": "eceaa7446d8d109f0cfae8a7358d04de5ef1d1c80fa0b0c42f2da1a11368f0b9",
+    "trialsPerBuild": 27,
+    "catalogPerBuild": 9,
+    "fixed": {
+      "30-off": {
+        "maxDebtMs": 183.33333333333331,
+        "submitP95ms": 202.80166665712994,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-one": {
+        "maxDebtMs": 183.33333333333331,
+        "submitP95ms": 201.7766665617625,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-all": {
+        "maxDebtMs": 225,
+        "submitP95ms": 238.52333339055383,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-off": {
+        "maxDebtMs": 8.333333333333334,
+        "submitP95ms": 31.09500002861023,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-one": {
+        "maxDebtMs": 20.833333333333332,
+        "submitP95ms": 41.74499988555908,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-all": {
+        "maxDebtMs": 37.5,
+        "submitP95ms": 62.24833329518637,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "120-off": {
+        "maxDebtMs": 8.333333333333334,
+        "submitP95ms": 23.704999923706055,
+        "callbacks": [
+          110,
+          103,
+          106
+        ],
+        "missed": [
+          10,
+          17,
+          14
+        ]
+      },
+      "120-one": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 23.671666781107575,
+        "callbacks": [
+          102,
+          109,
+          106
+        ],
+        "missed": [
+          18,
+          11,
+          14
+        ]
+      },
+      "120-all": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 21.271666447321593,
+        "callbacks": [
+          105,
+          108,
+          109
+        ],
+        "missed": [
+          15,
+          12,
+          11
+        ]
+      }
+    },
+    "adaptive": {
+      "30-off": {
+        "maxDebtMs": 0,
+        "submitP95ms": 52.980000019073486,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-one": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 57.076666752497346,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-all": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 54.95166651407878,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-off": {
+        "maxDebtMs": 0,
+        "submitP95ms": 31.65333326657614,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-one": {
+        "maxDebtMs": 0,
+        "submitP95ms": 35.00500011444092,
+        "callbacks": [
+          59,
+          60,
+          60
+        ],
+        "missed": [
+          1,
+          0,
+          0
+        ]
+      },
+      "60-all": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 37.47499990463257,
+        "callbacks": [
+          60,
+          59,
+          60
+        ],
+        "missed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "120-off": {
+        "maxDebtMs": 0,
+        "submitP95ms": 22.426666657129914,
+        "callbacks": [
+          106,
+          102,
+          110
+        ],
+        "missed": [
+          14,
+          18,
+          10
+        ]
+      },
+      "120-one": {
+        "maxDebtMs": 0,
+        "submitP95ms": 28.00666658083597,
+        "callbacks": [
+          109,
+          102,
+          102
+        ],
+        "missed": [
+          11,
+          18,
+          18
+        ]
+      },
+      "120-all": {
+        "maxDebtMs": 0,
+        "submitP95ms": 26.806666771570832,
+        "callbacks": [
+          94,
+          106,
+          103
+        ],
+        "missed": [
+          26,
+          14,
+          17
+        ]
+      }
+    }
+  },
+  "R4": {
+    "trajectory": "3ba463136b7df41f790f0254aeb8827206bd576a6a7cb582f75e6d6b5ceb2f79",
+    "trialsPerBuild": 27,
+    "catalogPerBuild": 9,
+    "fixed": {
+      "30-off": {
+        "maxDebtMs": 170.83333333333334,
+        "submitP95ms": 195.17333324750268,
+        "callbacks": [
+          34,
+          36,
+          36
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-one": {
+        "maxDebtMs": 208.33333333333334,
+        "submitP95ms": 220.5533333619436,
+        "callbacks": [
+          38,
+          35,
+          35
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-all": {
+        "maxDebtMs": 254.16666666666666,
+        "submitP95ms": 292.0133334000906,
+        "callbacks": [
+          40,
+          38,
+          39
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-off": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 35.96500015258789,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-one": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 32.41499996185303,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-all": {
+        "maxDebtMs": 0,
+        "submitP95ms": 32.50333340962729,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "120-off": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 26.12999987602234,
+        "callbacks": [
+          100,
+          94,
+          103
+        ],
+        "missed": [
+          20,
+          26,
+          17
+        ]
+      },
+      "120-one": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 25.833333333333343,
+        "callbacks": [
+          96,
+          105,
+          101
+        ],
+        "missed": [
+          24,
+          16,
+          19
+        ]
+      },
+      "120-all": {
+        "maxDebtMs": 4.166666666666667,
+        "submitP95ms": 25.163333257039397,
+        "callbacks": [
+          104,
+          102,
+          100
+        ],
+        "missed": [
+          16,
+          18,
+          20
+        ]
+      }
+    },
+    "adaptive": {
+      "30-off": {
+        "maxDebtMs": 0,
+        "submitP95ms": 57.22999978065491,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-one": {
+        "maxDebtMs": 0,
+        "submitP95ms": 56.69000005722046,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "30-all": {
+        "maxDebtMs": 0,
+        "submitP95ms": 55.30999994277954,
+        "callbacks": [
+          30,
+          30,
+          30
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-off": {
+        "maxDebtMs": 8.333333333333334,
+        "submitP95ms": 29.06333311398825,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-one": {
+        "maxDebtMs": 0,
+        "submitP95ms": 31.875,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "60-all": {
+        "maxDebtMs": 0,
+        "submitP95ms": 32.625,
+        "callbacks": [
+          60,
+          60,
+          60
+        ],
+        "missed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "120-off": {
+        "maxDebtMs": 0,
+        "submitP95ms": 20.221666733423888,
+        "callbacks": [
+          100,
+          101,
+          105
+        ],
+        "missed": [
+          20,
+          19,
+          15
+        ]
+      },
+      "120-one": {
+        "maxDebtMs": 0,
+        "submitP95ms": 23.288333257039312,
+        "callbacks": [
+          99,
+          98,
+          94
+        ],
+        "missed": [
+          21,
+          23,
+          26
+        ]
+      },
+      "120-all": {
+        "maxDebtMs": 0,
+        "submitP95ms": 24.643333276112912,
+        "callbacks": [
+          100,
+          102,
+          101
+        ],
+        "missed": [
+          20,
+          18,
+          20
+        ]
+      }
+    }
+  }
+}

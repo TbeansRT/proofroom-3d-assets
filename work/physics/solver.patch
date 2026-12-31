@@ -1,0 +1,799 @@
+--- a/parry3d-0.21.1/src/query/contact_manifolds/contact_manifolds_composite_shape_composite_shape.rs
++++ b/parry3d-0.21.1/src/query/contact_manifolds/contact_manifolds_composite_shape_composite_shape.rs
+@@ -111,6 +111,10 @@
+                         *leaf2,
+                         &mut |part_pos2, part_shape2, normal_constraints2| {
+                             let pos2211 = part_pos2.inv_mul(&pos211);
++                            #[cfg(feature = "dim3")]
++                            if let (Some(a), Some(b)) = (part_shape1.as_triangle(), part_shape2.as_triangle()) {
++                                if triangle_gap(&a.transformed(&pos2211), b, prediction) { return; }
++                            }
+                             let entry_key = if flipped {
+                                 (*leaf2, *leaf1)
+                             } else {
+@@ -207,3 +211,30 @@
+         Box::new(self.clone())
+     }
+ }
++
++// Round-off margin covers subtraction at the two vertices' local scale.
++// A separating projection is a proof of empty swept distance, not a
++// collision mask. Keep uncertain, touching, and predicted witnesses.
++#[cfg(feature = "dim3")]
++fn triangle_gap(a: &crate::shape::Triangle, b: &crate::shape::Triangle, prediction: Real) -> bool {
++    use crate::math::Vector;
++    let eps = 16.0 * Real::EPSILON * (1.0 + a.a.coords.amax() + b.a.coords.amax());
++    let margin = prediction + eps;
++    let separate = |n: Vector<Real>| {
++        let v = n.dot(&(b.a - a.a));
++        let x = n.dot(&(b.b - a.a));
++        let y = n.dot(&(b.c - a.a));
++        let s = n.dot(&(a.b - a.a));
++        let t = n.dot(&(a.c - a.a));
++        let gap = (v.min(x).min(y) - s.max(t).max(0.0)).max(s.min(t).min(0.0) - v.max(x).max(y));
++        gap > 0.0 && gap * gap > margin * margin * n.norm_squared()
++    };
++    let na = a.scaled_normal();
++    let nb = b.scaled_normal();
++    if separate(na) || separate(nb) { return true; }
++    let ea = [a.b-a.a, a.c-a.b, a.a-a.c];
++    let eb = [b.b-b.a, b.c-b.b, b.a-b.c];
++    // These in-plane axes also separate coplanar triangles with disjoint outlines.
++    if ea.iter().any(|u| separate(na.cross(u))) || eb.iter().any(|u| separate(nb.cross(u))) { return true; }
++    ea.iter().any(|u| eb.iter().any(|v| separate(u.cross(v))))
++}
+--- a/parry3d-0.21.1/src/query/default_query_dispatcher.rs
++++ b/parry3d-0.21.1/src/query/default_query_dispatcher.rs
+@@ -668,7 +668,9 @@
+                 ) {
+                     contact_manifold_pfm_pfm(
+                         pos12, pfm1.0, pfm1.1, normal_constraints1, pfm2.0, pfm2.1, normal_constraints2, prediction, manifold,
+-                    )
++                    );
++                    #[cfg(feature = "dim3")]
++                    check_face_axis(pos12,shape1,shape2,normal_constraints1,normal_constraints2,prediction,manifold);
+                 } else {
+                     return Err(Unsupported);
+                 }
+@@ -678,3 +680,114 @@
+         Ok(())
+     }
+ }
++
++// A face is a certified support plane of a triangle. Both of its normal
++// orientations are candidates. If the deepest witness is below the
++// separation of two actual parallel support planes, it is not a minimum
++// translation. Reclip the support features in that frame, keeping the same
++// contact prediction range, geometry and normal constraints.
++#[cfg(all(feature = "dim3", feature = "alloc"))]
++fn check_face_axis<M: Default, D: Copy + Default>(
++    pos: &Isometry<Real>, a: &dyn Shape, b: &dyn Shape,
++    ca: Option<&dyn NormalConstraints>, cb: Option<&dyn NormalConstraints>,
++    prediction: Real, hits: &mut ContactManifold<M, D>,
++) {
++    use crate::query::contact_manifolds::NormalConstraintsPair;
++    use crate::shape::{PolygonalFeature, SupportMap};
++    use na::Unit;
++    if hits.points.is_empty() || !(a.as_triangle().is_some() || b.as_triangle().is_some()) { return; }
++    let eps = Real::EPSILON * 32.0 * (1.0 + pos.translation.vector.amax());
++    let Some(worst) = hits.points.iter().map(|p|p.dist).reduce(Real::min) else {return};
++    if worst >= -eps {return;}
++    let (Some((pa,0.0)),Some((pb,0.0))) = (a.as_polygonal_feature_map(), b.as_polygonal_feature_map()) else {return};
++    let mut best = worst + eps;
++    let mut axis = None;
++    let mut test = |n: Unit<Vector<Real>>| {
++        let v = pos.inverse_transform_unit_vector(&-n);
++        let d = n.dot(&(pos * pb.local_support_point_toward(&v) - pa.local_support_point_toward(&n)));
++        if d > best {
++            best = d;
++            axis = Some((n,v));
++        }
++    };
++    if let Some(n) = a.as_triangle().and_then(|s|s.normal()) {
++        test(n);test(-n);
++    }
++    if let Some(n) = b.as_triangle().and_then(|s|s.normal()) {
++        let n = Unit::new_unchecked(pos.rotation * *n);
++        test(n);test(-n);
++    }
++    if let (Some(left),Some(right))=(a.as_triangle(),b.as_triangle()){
++        let right=right.transformed(pos);
++        let l=[left.b-left.a,left.c-left.b,left.a-left.c];
++        let r=[right.b-right.a,right.c-right.b,right.a-right.c];
++        for u in l {
++            for v in r {
++                if let Some(n)=Unit::try_new(u.cross(&v),Real::EPSILON*u.norm()*v.norm()){
++                    test(n);test(-n);
++                }
++            }
++        }
++    }
++    // A convex face already stores an outward normal and an incident
++    // vertex. The other interval only needs the three triangle points.
++    if let (Some(poly),Some(tri)) = (a.as_convex_polyhedron(), b.as_triangle()){
++        for f in poly.faces() {
++            let v=pos.inverse_transform_unit_vector(&-f.normal);
++            let i=poly.vertices_adj_to_face()[f.first_vertex_or_edge as usize];
++            let p=poly.points()[i as usize];
++            let d=f.normal.dot(&(pos * tri.local_support_point_toward(&v) - p));
++            if d>best {best=d;axis=Some((f.normal,v));}
++        }
++    }
++    if let (Some(tri),Some(poly)) = (a.as_triangle(),b.as_convex_polyhedron()){
++        for f in poly.faces(){
++            let n=Unit::new_unchecked(pos.rotation * -*f.normal);
++            let i=poly.vertices_adj_to_face()[f.first_vertex_or_edge as usize];
++            let p=poly.points()[i as usize];
++            let d=n.dot(&(pos * p - tri.local_support_point_toward(&n)));
++            if d>best {best=d;axis=Some((n,f.normal));}
++        }
++    }
++    let Some((mut n,mut v)) = axis else {return};
++    if best > prediction + eps {
++        hits.clear();
++        return;
++    }
++    // Original points are retained only where they agree with the
++    // separating plane. Edge-normal correction cannot extend a face.
++    hits.points.retain(|p|p.dist >= best-eps);
++    if !(ca,cb).project_local_normals(pos,n.as_mut_unchecked(),v.as_mut_unchecked()) {return;}
++    let mut fa=PolygonalFeature::default();
++    let mut fb=PolygonalFeature::default();
++    pa.local_support_feature(&n,&mut fa);
++    pb.local_support_feature(&v,&mut fb);
++    let mut projected = ContactManifold::<M,D>::default();
++    PolygonalFeature::contacts(pos,&pos.inverse(),&n,&v,&fa,&fb,&mut projected,false);
++    projected.points.retain(|p| p.dist>=best-eps && p.dist<=prediction+eps);
++    if projected.points.is_empty() && hits.points.is_empty() {
++        // At an edge/vertex tangency clipping two flat features can be
++        // empty. Translate the query parallel to the certified normal,
++        // recover the closest witnesses, then map them back to the bodies.
++        use crate::query::gjk::{GJKResult,VoronoiSimplex};
++        let mut clear=*pos;
++        clear.translation.vector+=*n*(eps*8.0-best);
++        let query=query::details::contact_support_map_support_map_with_params(
++            &clear,pa,pb,prediction+eps*16.0,&mut VoronoiSimplex::new(),Some(n));
++        if let GJKResult::ClosestPoints(p1,p2,_) = query {
++            let local2=clear.inverse_transform_point(&p2);
++            let sep=pos*local2-p1;
++            let d=sep.dot(&n);
++            if d>=best-eps && d<=prediction+eps && (sep-*n*d).norm_squared()<=(prediction+eps).powi(2) {
++                projected.points.push(query::TrackedContact::new(p1,local2,
++                    crate::shape::PackedFeatureId::UNKNOWN,crate::shape::PackedFeatureId::UNKNOWN,d));
++            }
++        }
++    }
++    if !projected.points.is_empty() {
++        if hits.local_n1.dot(&n) >= crate::utils::COS_1_DEGREES {projected.match_contacts(&hits.points);}
++        hits.points=projected.points;
++        hits.local_n1=*n;
++        hits.local_n2=*v;
++    }
++}
+--- a/rapier3d-0.26.1/src/geometry/contact_pair.rs
++++ b/rapier3d-0.26.1/src/geometry/contact_pair.rs
+@@ -128,6 +128,8 @@
+     /// Was a `CollisionEvent::Started` emitted for this collider?
+     pub(crate) start_event_emitted: bool,
+     pub(crate) workspace: Option<ContactManifoldsWorkspace>,
++    #[cfg_attr(feature = "serde-serialize", serde(skip))]
++    pub(crate) witness_frame: Option<(crate::math::Isometry<Real>,Point<Real>,Real,Real)>,
+ }
+ 
+ impl ContactPair {
+@@ -139,6 +141,7 @@
+             manifolds: Vec::new(),
+             start_event_emitted: false,
+             workspace: None,
++            witness_frame: None,
+         }
+     }
+ 
+@@ -147,6 +150,7 @@
+         self.manifolds.clear();
+         self.has_any_active_contact = false;
+         self.workspace = None;
++        self.witness_frame = None;
+     }
+ 
+     /// The sum of all the impulses applied by contacts on this contact pair.
+--- a/rapier3d-0.26.1/src/geometry/narrow_phase.rs
++++ b/rapier3d-0.26.1/src/geometry/narrow_phase.rs
+@@ -932,6 +932,35 @@
+ 
+                 let pos12 = co1.pos.inv_mul(&co2.pos);
+ 
++                // Keep the scene broad phase. Use a swept margin only for
++                // speculative separation of two meshes under the same gravity.
++                // Each dynamic patch can enter contact over this dt through
++                // relative drift, spin, external force or angular acceleration.
++                #[cfg(feature = "dim3")]
++                let prediction_distance = if let (Some(a),Some(b))=(rb1,rb2) {
++                    if a.is_dynamic() && b.is_dynamic() && a.gravity_scale()==b.gravity_scale()
++                       && (co1.shape.as_trimesh().is_some()||co2.shape.as_trimesh().is_some()) {
++                        let x=co1.compute_collision_aabb(0.0);
++                        let y=co2.compute_collision_aabb(0.0);
++                        let p=na::center(&x.center(),&y.center());
++                        let xa=a.mass_properties();
++                        let xb=b.mass_properties();
++                        let wa=xa.effective_world_inv_inertia_sqrt;
++                        let wb=xb.effective_world_inv_inertia_sqrt;
++                        let ra=na::distance(&p,a.center_of_mass()) + (x.center()-p).norm()+x.half_extents().norm();
++                        let rb=na::distance(&p,b.center_of_mass()) + (y.center()-p).norm()+y.half_extents().norm();
++                        let r=((x.center()-p).norm()+x.half_extents().norm())
++                            .min((y.center()-p).norm()+y.half_extents().norm())+prediction_distance;
++                        let v=(a.velocity_at_point(&p)-b.velocity_at_point(&p)).norm();
++                        let w=(a.angvel()-b.angvel()).norm()*r;
++                        let accel=(a.user_force().component_mul(&xa.effective_inv_mass)
++                                 - b.user_force().component_mul(&xb.effective_inv_mass)).norm()
++                                 + ra * ((wa*(wa*a.user_torque())).norm()+a.angvel().norm_squared())
++                                 + rb * ((wb*(wb*b.user_torque())).norm()+b.angvel().norm_squared());
++                        let sweep=dt*(v+w+dt*accel);
++                        prediction_distance.min(2.0*sweep+prediction_distance/16.0)
++                    } else { prediction_distance }
++                } else { prediction_distance };
+                 let contact_skin_sum = co1.contact_skin() + co2.contact_skin();
+                 let soft_ccd_prediction1 = rb1.map(|rb| rb.soft_ccd_prediction()).unwrap_or(0.0);
+                 let soft_ccd_prediction2 = rb2.map(|rb| rb.soft_ccd_prediction()).unwrap_or(0.0);
+@@ -957,14 +986,38 @@
+                     prediction_distance + contact_skin_sum
+                 };
+ 
+-                let _ = query_dispatcher.contact_manifolds(
+-                    &pos12,
+-                    &*co1.shape,
+-                    &*co2.shape,
+-                    effective_prediction_distance,
+-                    &mut pair.manifolds,
+-                    &mut pair.workspace,
+-                );
++                // A relative support point cannot move farther than the frame
++                // translation plus the chord swept at its enclosing radius.
++                // Keep the original local witnesses until that bound spends
++                // the excess query margin. Reproject their signed gaps every
++                // step. Changing a shape invalidates the whole set.
++                let margin = prediction_distance*0.5;
++                let repeat = pair.witness_frame.as_ref().is_some_and(|(prev,center,radius,range)| {
++                    let travel=(prev * center-pos12 * *center).norm()
++                        + radius * (prev.rotation.inverse()*pos12.rotation).angle();
++                    pair.workspace.is_some() && effective_prediction_distance+travel<=*range
++                        && travel<=margin
++                });
++                if repeat {
++                    for m in &mut pair.manifolds {
++                        for p in &mut m.points {
++                            p.dist=(pos12*p.local_p2-p.local_p1).dot(&m.local_n1);
++                        }
++                    }
++                } else {
++                    let dense=(co1.shape.as_trimesh().is_some() || co2.shape.as_trimesh().is_some())
++                        && (co1.shape.as_trimesh().is_some() || co1.shape.as_convex_polyhedron().is_some())
++                        && (co2.shape.as_trimesh().is_some() || co2.shape.as_convex_polyhedron().is_some())
++                        && !active_hooks.contains(ActiveHooks::MODIFY_SOLVER_CONTACTS);
++                    let range=effective_prediction_distance+if dense {margin} else {0.0};
++                    let _ = query_dispatcher.contact_manifolds(
++                        &pos12,&*co1.shape,&*co2.shape,range,&mut pair.manifolds,&mut pair.workspace,
++                    );
++                    pair.witness_frame=if dense && pair.manifolds.len()>=32 {
++                        let bb=co2.shape.compute_local_aabb();
++                        Some((pos12,bb.center(),bb.half_extents().norm(),range))
++                    } else {None};
++                }
+ 
+                 let friction = CoefficientCombineRule::combine(
+                     co1.material.friction,
+@@ -986,6 +1039,10 @@
+                 pair.has_any_active_contact = false;
+ 
+                 for manifold in &mut pair.manifolds {
++                    if manifold.points.is_empty() && !active_hooks.contains(ActiveHooks::MODIFY_SOLVER_CONTACTS) {
++                        manifold.data.solver_contacts.clear();
++                        continue;
++                    }
+                     let world_pos1 = manifold.subshape_pos1.prepend_to(&co1.pos);
+                     let world_pos2 = manifold.subshape_pos2.prepend_to(&co2.pos);
+                     manifold.data.solver_contacts.clear();
+@@ -997,7 +1054,7 @@
+                     manifold.data.normal = world_pos1 * manifold.local_n1;
+ 
+                     // Generate solver contacts.
+-                    for (contact_id, contact) in manifold.points.iter().enumerate() {
++                    for (contact_id, contact) in manifold.points.iter_mut().enumerate() {
+                         if contact_id > u8::MAX as usize {
+                             log::warn!("A contact manifold cannot contain more than 255 contacts currently, dropping contact in excess.");
+                             break;
+@@ -1033,6 +1090,9 @@
+ 
+                             manifold.data.solver_contacts.push(solver_contact);
+                             pair.has_any_active_contact = true;
++                        } else {
++                            // A cached separation has no solver reaction on this step.
++                            contact.data = ContactData::default();
+                         }
+                     }
+ 
+@@ -1091,6 +1151,11 @@
+ 
+                     sort_solver_contacts(&mut manifold.data.solver_contacts);
+                     */
++                }
++                #[cfg(feature = "dim3")]
++                if (co1.shape.as_trimesh().is_some() || co2.shape.as_trimesh().is_some())
++                    && !active_hooks.contains(ActiveHooks::MODIFY_SOLVER_CONTACTS) {
++                    planar_contacts(pair, prediction_distance);
+                 }
+             }
+ 
+@@ -1477,3 +1542,64 @@
+         );
+     }
+ }
++
++// Numerical contact reduction for a planar rigid contact patch. Relative
++// normal velocity is affine on the plane. Its extrema lie on the convex
++// hull; a shared Coulomb load at an interior point can be split between
++// the hull vertices with identical resultant and moment. Do not combine
++// materials, collider pairs, opposed normals or distinct depth layers.
++// Preserve all geometric witnesses for the contact inspector.
++#[cfg(feature = "dim3")]
++fn planar_contacts(pair: &mut ContactPair, prediction: Real) {
++    if pair.manifolds.len() < 8 || prediction <= 0.0 { return; }
++    let count: usize = pair.manifolds.iter().map(|m|m.data.solver_contacts.len()).sum();
++    if count < 16 { return; }
++    #[derive(Clone, Copy)]
++    struct Point { x: Real, y: Real, d: Real, i: usize, j: usize }
++    let mut patches: HashMap<[i32;5],Vec<Point>> = HashMap::new();
++    let mut offsets = Vec::with_capacity(pair.manifolds.len());
++    let mut total = 0;
++    let mut keep = vec![true;count];
++    let eps = (32.0 * Real::EPSILON).min(prediction / 32.0);
++    for (i,m) in pair.manifolds.iter().enumerate() {
++        offsets.push(total);
++        total += m.data.solver_contacts.len();
++        if m.data.solver_contacts.is_empty() { continue; }
++        let n = m.data.normal;
++        let k = n.iamax();
++        let norm = n / (32.0 * Real::EPSILON);
++        for (j,c) in m.data.solver_contacts.iter().enumerate() {
++            let p = c.point;
++            let key = [norm.x.round() as i32,norm.y.round() as i32,norm.z.round() as i32,
++                (n.dot(&p.coords)/eps).round() as i32,(c.dist/eps).round() as i32];
++            patches.entry(key).or_default().push(Point{x:p[(k+1)%3],y:p[(k+2)%3],d:c.dist,i,j});
++        }
++    }
++    let mut chain: Vec<Point> = Vec::new();
++    let left = |a:Point,b:Point,c:Point| (b.x-a.x)*(c.y-a.y) > (b.y-a.y)*(c.x-a.x);
++    for ps in patches.values_mut() {
++        if ps.len() < 3 {continue}
++        ps.sort_unstable_by(|a,b|a.x.total_cmp(&b.x).then(a.y.total_cmp(&b.y)).then(a.d.total_cmp(&b.d)));
++        for p in ps.iter(){keep[offsets[p.i]+p.j]=false;}
++        let deep=ps.iter().min_by(|a,b|a.d.total_cmp(&b.d)).unwrap();
++        keep[offsets[deep.i]+deep.j]=true;
++        for reverse in [false,true]{
++            chain.clear();
++            for idx in 0..ps.len(){
++                let p=ps[if reverse{ps.len()-1-idx}else{idx}];
++                while chain.len()>=2&&!left(chain[chain.len()-2],chain[chain.len()-1],p){chain.pop();}
++                chain.push(p);
++            }
++            for p in chain.iter(){keep[offsets[p.i]+p.j]=true;}
++        }
++    }
++    let mut idx=0;
++    for m in &mut pair.manifolds{
++        let points=&mut m.points;
++        m.data.solver_contacts.retain(|c|{
++            let active=keep[idx];idx+=1;
++            if !active{points[c.contact_id as usize].data=ContactData::default();}
++            active
++        });
++    }
++}
+--- a/rapierjs/Cargo.lock
++++ b/rapierjs/Cargo.lock
+@@ -96,9 +96,6 @@
+ version = "0.7.6"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "7c02d123df017efcdfbd739ef81735b36c5ba83ec3c59c80a9d7ecc718f92e50"
+-dependencies = [
+- "serde",
+-]
+ 
+ [[package]]
+ name = "autocfg"
+@@ -368,50 +365,8 @@
+ ]
+ 
+ [[package]]
+-name = "dimforge_rapier2d"
+-version = "0.17.0"
+-dependencies = [
+- "bincode",
+- "js-sys",
+- "nalgebra",
+- "palette",
+- "rapier2d",
+- "ref-cast",
+- "serde",
+- "wasm-bindgen",
+-]
+-
+-[[package]]
+-name = "dimforge_rapier2d-deterministic"
+-version = "0.17.0"
+-dependencies = [
+- "bincode",
+- "js-sys",
+- "nalgebra",
+- "palette",
+- "rapier2d",
+- "ref-cast",
+- "serde",
+- "wasm-bindgen",
+-]
+-
+-[[package]]
+-name = "dimforge_rapier2d-simd"
+-version = "0.17.0"
+-dependencies = [
+- "bincode",
+- "js-sys",
+- "nalgebra",
+- "palette",
+- "rapier2d",
+- "ref-cast",
+- "serde",
+- "wasm-bindgen",
+-]
+-
+-[[package]]
+ name = "dimforge_rapier3d"
+-version = "0.17.0"
++version = "0.17.3"
+ dependencies = [
+  "bincode",
+  "js-sys",
+@@ -424,34 +379,6 @@
+ ]
+ 
+ [[package]]
+-name = "dimforge_rapier3d-deterministic"
+-version = "0.17.0"
+-dependencies = [
+- "bincode",
+- "js-sys",
+- "nalgebra",
+- "palette",
+- "rapier3d",
+- "ref-cast",
+- "serde",
+- "wasm-bindgen",
+-]
+-
+-[[package]]
+-name = "dimforge_rapier3d-simd"
+-version = "0.17.0"
+-dependencies = [
+- "bincode",
+- "js-sys",
+- "nalgebra",
+- "palette",
+- "rapier3d",
+- "ref-cast",
+- "serde",
+- "wasm-bindgen",
+-]
+-
+-[[package]]
+ name = "downcast-rs"
+ version = "2.0.1"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -619,17 +546,6 @@
+  "same-file",
+  "walkdir",
+  "winapi-util",
+-]
+-
+-[[package]]
+-name = "indexmap"
+-version = "2.9.0"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "cea70ddb795996207ad57735b50c5982d8844f38ba9ee5f1aedcfb708a2aa11e"
+-dependencies = [
+- "equivalent",
+- "hashbrown",
+- "serde",
+ ]
+ 
+ [[package]]
+@@ -823,10 +739,8 @@
+ ]
+ 
+ [[package]]
+-name = "parry2d"
++name = "parry3d"
+ version = "0.21.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "fcc75102c1fac2294401262c78e5a42abe7168244c9436df2fec8fe0c27395c7"
+ dependencies = [
+  "approx",
+  "arrayvec",
+@@ -835,33 +749,6 @@
+  "either",
+  "ena",
+  "hashbrown",
+- "indexmap",
+- "log",
+- "nalgebra",
+- "num-derive",
+- "num-traits",
+- "ordered-float",
+- "serde",
+- "simba",
+- "slab",
+- "spade",
+- "thiserror",
+-]
+-
+-[[package]]
+-name = "parry3d"
+-version = "0.21.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "e7f8d0a3b2f4c0e250d4599b69e490535521c3497e2b88b0b5d2ada251bc83a8"
+-dependencies = [
+- "approx",
+- "arrayvec",
+- "bitflags",
+- "downcast-rs",
+- "either",
+- "ena",
+- "hashbrown",
+- "indexmap",
+  "log",
+  "nalgebra",
+  "num-derive",
+@@ -1079,36 +966,8 @@
+ ]
+ 
+ [[package]]
+-name = "rapier2d"
+-version = "0.26.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "b70793351467e663d06f52ffdf6138a1d7920b305ee4b7751e1adb90d56a797f"
+-dependencies = [
+- "approx",
+- "arrayvec",
+- "bit-vec",
+- "bitflags",
+- "crossbeam",
+- "downcast-rs",
+- "log",
+- "nalgebra",
+- "num-derive",
+- "num-traits",
+- "ordered-float",
+- "parry2d",
+- "profiling",
+- "rustc-hash",
+- "serde",
+- "simba",
+- "thiserror",
+- "vec_map",
+-]
+-
+-[[package]]
+ name = "rapier3d"
+ version = "0.26.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "7f1015500058823ba9c479c908d7069adcf3f0f51a3e49dca7efc5575df7e574"
+ dependencies = [
+  "approx",
+  "arrayvec",
+@@ -1127,7 +986,6 @@
+  "serde",
+  "simba",
+  "thiserror",
+- "vec_map",
+ ]
+ 
+ [[package]]
+@@ -1294,7 +1152,6 @@
+ checksum = "b3a386a501cd104797982c15ae17aafe8b9261315b5d07e3ec803f2ea26be0fa"
+ dependencies = [
+  "approx",
+- "libm",
+  "num-complex",
+  "num-traits",
+  "paste",
+@@ -1485,12 +1342,6 @@
+ checksum = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
+ 
+ [[package]]
+-name = "vec_map"
+-version = "0.8.2"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "f1bddf1187be692e79c5ffeab891132dfb0f236ed36a43c7ed39f1165ee20191"
+-
+-[[package]]
+ name = "version_check"
+ version = "0.9.5"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+--- a/rapierjs/Cargo.toml
++++ b/rapierjs/Cargo.toml
+@@ -10,9 +10,9 @@
+ 
+ [patch.crates-io]
+ #rapier2d = { path = "../rapier/crates/rapier2d" }
+-#rapier3d = { path = "../rapier/crates/rapier3d" }
++rapier3d = { path = "../rapier3d-0.26.1" }
+ #parry2d = { path = "../parry/crates/parry2d" }
+-#parry3d = { path = "../parry/crates/parry3d" }
++parry3d = { path = "../parry3d-0.21.1" }
+ #nalgebra = { path = "../nalgebra" }
+ #simba = { path = "../simba" }
+ 
+--- a/rapierjs/src/geometry/narrow_phase.rs
++++ b/rapierjs/src/geometry/narrow_phase.rs
+@@ -72,19 +72,19 @@
+ #[wasm_bindgen]
+ impl RawContactPair {
+     pub fn collider1(&self) -> FlatHandle {
+-        unsafe { utils::flat_handle((*self.0).collider1.0) }
++        unsafe { utils::flat_handle((&*self.0).collider1.0) }
+     }
+ 
+     pub fn collider2(&self) -> FlatHandle {
+-        unsafe { utils::flat_handle((*self.0).collider2.0) }
++        unsafe { utils::flat_handle((&*self.0).collider2.0) }
+     }
+ 
+     pub fn numContactManifolds(&self) -> usize {
+-        unsafe { (*self.0).manifolds.len() }
++        unsafe { (&*self.0).manifolds.len() }
+     }
+     pub fn contactManifold(&self, i: usize) -> Option<RawContactManifold> {
+         unsafe {
+-            (*self.0)
++            (&*self.0)
+                 .manifolds
+                 .get(i)
+                 .map(|m| RawContactManifold(m as *const ContactManifold))
+@@ -95,56 +95,56 @@
+ #[wasm_bindgen]
+ impl RawContactManifold {
+     pub fn normal(&self) -> RawVector {
+-        unsafe { RawVector((*self.0).data.normal) }
++        unsafe { RawVector((&*self.0).data.normal) }
+     }
+ 
+     // pub fn user_data(&self) -> u32 {
+-    //     unsafe { (*self.0).data.user_data }
++    //     unsafe { (&*self.0).data.user_data }
+     // }
+ 
+     pub fn local_n1(&self) -> RawVector {
+-        unsafe { (*self.0).local_n1.into() }
++        unsafe { (&*self.0).local_n1.into() }
+     }
+ 
+     pub fn local_n2(&self) -> RawVector {
+-        unsafe { (*self.0).local_n2.into() }
++        unsafe { (&*self.0).local_n2.into() }
+     }
+ 
+     pub fn subshape1(&self) -> u32 {
+-        unsafe { (*self.0).subshape1 }
++        unsafe { (&*self.0).subshape1 }
+     }
+ 
+     pub fn subshape2(&self) -> u32 {
+-        unsafe { (*self.0).subshape2 }
++        unsafe { (&*self.0).subshape2 }
+     }
+ 
+     pub fn num_contacts(&self) -> usize {
+-        unsafe { (*self.0).points.len() }
++        unsafe { (&*self.0).points.len() }
+     }
+ 
+     pub fn contact_local_p1(&self, i: usize) -> Option<RawVector> {
+-        unsafe { (*self.0).points.get(i).map(|c| c.local_p1.coords.into()) }
++        unsafe { (&*self.0).points.get(i).map(|c| c.local_p1.coords.into()) }
+     }
+ 
+     pub fn contact_local_p2(&self, i: usize) -> Option<RawVector> {
+-        unsafe { (*self.0).points.get(i).map(|c| c.local_p2.coords.into()) }
++        unsafe { (&*self.0).points.get(i).map(|c| c.local_p2.coords.into()) }
+     }
+ 
+     pub fn contact_dist(&self, i: usize) -> Real {
+-        unsafe { (*self.0).points.get(i).map(|c| c.dist).unwrap_or(0.0) }
++        unsafe { (&*self.0).points.get(i).map(|c| c.dist).unwrap_or(0.0) }
+     }
+ 
+     pub fn contact_fid1(&self, i: usize) -> u32 {
+-        unsafe { (*self.0).points.get(i).map(|c| c.fid1.0).unwrap_or(0) }
++        unsafe { (&*self.0).points.get(i).map(|c| c.fid1.0).unwrap_or(0) }
+     }
+ 
+     pub fn contact_fid2(&self, i: usize) -> u32 {
+-        unsafe { (*self.0).points.get(i).map(|c| c.fid2.0).unwrap_or(0) }
++        unsafe { (&*self.0).points.get(i).map(|c| c.fid2.0).unwrap_or(0) }
+     }
+ 
+     pub fn contact_impulse(&self, i: usize) -> Real {
+         unsafe {
+-            (*self.0)
++            (&*self.0)
+                 .points
+                 .get(i)
+                 .map(|c| c.data.impulse)
+@@ -155,7 +155,7 @@
+     #[cfg(feature = "dim2")]
+     pub fn contact_tangent_impulse(&self, i: usize) -> Real {
+         unsafe {
+-            (*self.0)
++            (&*self.0)
+                 .points
+                 .get(i)
+                 .map(|c| c.data.tangent_impulse.x)
+@@ -166,7 +166,7 @@
+     #[cfg(feature = "dim3")]
+     pub fn contact_tangent_impulse_x(&self, i: usize) -> Real {
+         unsafe {
+-            (*self.0)
++            (&*self.0)
+                 .points
+                 .get(i)
+                 .map(|c| c.data.tangent_impulse.x)
+@@ -177,7 +177,7 @@
+     #[cfg(feature = "dim3")]
+     pub fn contact_tangent_impulse_y(&self, i: usize) -> Real {
+         unsafe {
+-            (*self.0)
++            (&*self.0)
+                 .points
+                 .get(i)
+                 .map(|c| c.data.tangent_impulse.y)
+@@ -186,12 +186,12 @@
+     }
+ 
+     pub fn num_solver_contacts(&self) -> usize {
+-        unsafe { (*self.0).data.solver_contacts.len() }
++        unsafe { (&*self.0).data.solver_contacts.len() }
+     }
+ 
+     pub fn solver_contact_point(&self, i: usize) -> Option<RawVector> {
+         unsafe {
+-            (*self.0)
++            (&*self.0)
+                 .data
+                 .solver_contacts
+                 .get(i)
+@@ -201,7 +201,7 @@
+ 
+     pub fn solver_contact_dist(&self, i: usize) -> Real {
+         unsafe {
+-            (*self.0)
++            (&*self.0)
+                 .data
+                 .solver_contacts
+                 .get(i)
+@@ -211,14 +211,14 @@
+     }
+ 
+     pub fn solver_contact_friction(&self, i: usize) -> Real {
+-        unsafe { (*self.0).data.solver_contacts[i].friction }
++        unsafe { (&*self.0).data.solver_contacts[i].friction }
+     }
+ 
+     pub fn solver_contact_restitution(&self, i: usize) -> Real {
+-        unsafe { (*self.0).data.solver_contacts[i].restitution }
++        unsafe { (&*self.0).data.solver_contacts[i].restitution }
+     }
+ 
+     pub fn solver_contact_tangent_velocity(&self, i: usize) -> RawVector {
+-        unsafe { (*self.0).data.solver_contacts[i].tangent_velocity.into() }
++        unsafe { (&*self.0).data.solver_contacts[i].tangent_velocity.into() }
+     }
+ }

@@ -1,0 +1,1416 @@
+[
+  {
+    "name": "rest",
+    "hz": 240,
+    "steps": 240,
+    "log": [],
+    "pass": true,
+    "peak": 0,
+    "peakK": 1.2108324810328453e-13,
+    "contact": 0,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "ready",
+        "releases": 0,
+        "event": null,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "bond"
+    ],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 0,
+      "kinetic": 1.2108324810328453e-13,
+      "potential": 0,
+      "elastic": 8.53006551511675e-15,
+      "remaining": 1.5,
+      "total": 1.5000000000001297,
+      "lost": 0,
+      "numerical": 0,
+      "unbalanced": -1.212363542890671e-13,
+      "residual": -1.212363542890671e-13
+    }
+  },
+  {
+    "name": "weak-contact",
+    "hz": 240,
+    "steps": 720,
+    "log": [],
+    "pass": true,
+    "peak": 5.870652444173174e-07,
+    "peakK": 0.004102564059333018,
+    "contact": 0.07449311777327239,
+    "firstHit": {
+      "tick": 497,
+      "speed": 0.1025637495213485
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "ready",
+        "releases": 0,
+        "event": null,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "bond"
+    ],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 0.004102564059065641,
+      "kinetic": 0.0011258444905189254,
+      "potential": 0,
+      "elastic": 5.835825750138097e-06,
+      "remaining": 1.5,
+      "total": 1.501131680316269,
+      "lost": 0.0029534446024804804,
+      "numerical": -5.2939613637281724e-08,
+      "unbalanced": 1.7439140324594562e-05,
+      "residual": 1.7492079938231844e-05
+    }
+  },
+  {
+    "name": "off-site",
+    "hz": 240,
+    "steps": 120,
+    "log": [],
+    "pass": true,
+    "peak": 2.7765972845372744e-05,
+    "peakK": 1.3470565332672102,
+    "contact": 2.727977127302438,
+    "firstHit": {
+      "tick": 59,
+      "speed": 1.7428985078529202
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "ready",
+        "releases": 0,
+        "event": null,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "bond"
+    ],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 2.2191831562298763,
+      "kinetic": 1.3470565332672102,
+      "potential": 0,
+      "elastic": 0.0003546214641384802,
+      "remaining": 1.5,
+      "total": 2.8474111547313488,
+      "lost": 0.8708895557839462,
+      "numerical": -4.762364643598818e-05,
+      "unbalanced": 0.0008824457145897302,
+      "residual": 0.0009300693610257184
+    }
+  },
+  {
+    "name": "held-trigger",
+    "hz": 240,
+    "steps": 480,
+    "log": [
+      {
+        "tick": 59,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.7428985078529202,
+          "impulse": 0.9502589702606201
+        }
+      },
+      {
+        "tick": 61,
+        "type": "spent",
+        "id": "charge",
+        "event": 1,
+        "spent": 1.4257657234244632,
+        "remaining": 0.07423427657553672
+      },
+      {
+        "tick": 63,
+        "type": "detach",
+        "id": "bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 63,
+        "type": "fracture",
+        "id": "bond",
+        "energy": 0.06255211722805967,
+        "parts": [
+          "shell",
+          "payload"
+        ]
+      }
+    ],
+    "pass": true,
+    "peak": 0.00020044003031216562,
+    "peakK": 1.9047207604190417,
+    "contact": 29.431684049183836,
+    "firstHit": {
+      "tick": 59,
+      "speed": 1.7428985078529202
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 0.07423427657553672,
+        "spent": 1.4257657234244632,
+        "measured": 1.4257657234244632,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.008,
+        "impulse": 1.625970239224793,
+        "scheduled": 1.5,
+        "unused": 0.07423427657553672
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 4.4675766374477766,
+      "kinetic": 0.8024212374654013,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.07423427657553672,
+      "total": 0.876655514040938,
+      "lost": 4.683944760547327,
+      "numerical": 0.4208730939653457,
+      "unbalanced": 0.40697636285951955,
+      "residual": -0.013896731105826177
+    }
+  },
+  {
+    "name": "impact-without-key",
+    "hz": 240,
+    "steps": 240,
+    "log": [
+      {
+        "tick": 29,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.7948717685846058,
+          "impulse": 0.9770813584327698
+        }
+      },
+      {
+        "tick": 31,
+        "type": "spent",
+        "id": "charge",
+        "event": 1,
+        "spent": 1.425204687952638,
+        "remaining": 0.07479531204736195
+      },
+      {
+        "tick": 33,
+        "type": "detach",
+        "id": "bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 33,
+        "type": "fracture",
+        "id": "bond",
+        "energy": 0.06135563460700573,
+        "parts": [
+          "shell",
+          "payload"
+        ]
+      }
+    ],
+    "pass": true,
+    "peak": 2.662451697688084e-05,
+    "peakK": 1.8611942125721512,
+    "contact": 3.1743198074400425,
+    "firstHit": {
+      "tick": 29,
+      "speed": 1.7948717685846058
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 0.07479531204736195,
+        "spent": 1.425204687952638,
+        "measured": 1.425204687952638,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.008,
+        "impulse": 1.6344491135949815,
+        "scheduled": 1.5,
+        "unused": 0.07479531204736195
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 1.2564102274426336,
+      "kinetic": 0.02387148884354423,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.07479531204736195,
+      "total": 0.09866680089090618,
+      "lost": 2.6697988761681146,
+      "numerical": 0.006985297194092244,
+      "unbalanced": -0.0120554496163785,
+      "residual": -0.019040746810470743
+    }
+  },
+  {
+    "name": "unplugged",
+    "hz": 240,
+    "steps": 240,
+    "log": [
+      {
+        "tick": 1,
+        "type": "detach",
+        "id": "bond",
+        "reason": "手动解除"
+      },
+      {
+        "tick": 59,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.7428985834121704,
+          "impulse": 0.9502453804016113
+        }
+      },
+      {
+        "tick": 59,
+        "type": "interrupted",
+        "id": "charge",
+        "event": 1
+      }
+    ],
+    "pass": true,
+    "peak": 6.890702206874266e-05,
+    "peakK": 2.5161077087946255,
+    "contact": 15.684339846084185,
+    "firstHit": {
+      "tick": 59,
+      "speed": 1.7428985834121704
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "interrupted",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 3.174740725125894,
+      "kinetic": 0.055013257608991374,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 1.5,
+      "total": 1.5550132576089915,
+      "lost": 3.1179738676856292,
+      "numerical": -0.0013350833970493248,
+      "unbalanced": 0.0017535998312814272,
+      "residual": 0.003088683228330752
+    }
+  },
+  {
+    "name": "two-independent-events",
+    "hz": 240,
+    "steps": 240,
+    "log": [
+      {
+        "tick": 29,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.7948717685846058,
+          "impulse": 0.9770813584327698
+        }
+      },
+      {
+        "tick": 31,
+        "type": "spent",
+        "id": "charge",
+        "event": 1,
+        "spent": 1.425204687952638,
+        "remaining": 0.07479531204736195
+      },
+      {
+        "tick": 33,
+        "type": "detach",
+        "id": "bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 33,
+        "type": "fracture",
+        "id": "bond",
+        "energy": 0.06135563460700573,
+        "parts": [
+          "shell",
+          "payload"
+        ]
+      },
+      {
+        "tick": 149,
+        "type": "activate",
+        "id": "second-charge",
+        "event": 2,
+        "hit": {
+          "on": "second-shell",
+          "other": "second-driver",
+          "local": [
+            -0.42099996097385883,
+            0.10500001704663275,
+            -0.11749999970197678
+          ],
+          "speed": 1.794871639059763,
+          "impulse": 0.9771252870559692
+        }
+      },
+      {
+        "tick": 151,
+        "type": "spent",
+        "id": "second-charge",
+        "event": 2,
+        "spent": 1.425213309537934,
+        "remaining": 0.07478669046206607
+      },
+      {
+        "tick": 153,
+        "type": "detach",
+        "id": "second-bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 153,
+        "type": "fracture",
+        "id": "second-bond",
+        "energy": 0.0613568999292636,
+        "parts": [
+          "second-shell",
+          "second-payload"
+        ]
+      }
+    ],
+    "pass": true,
+    "peak": 2.6708525183494203e-05,
+    "peakK": 1.8850869314292207,
+    "contact": 6.360960585996509,
+    "firstHit": {
+      "tick": 29,
+      "speed": 1.7948717685846058
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 0.07479531204736195,
+        "spent": 1.425204687952638,
+        "measured": 1.425204687952638,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.008,
+        "impulse": 1.6344491135949815,
+        "scheduled": 1.5,
+        "unused": 0.07479531204736195
+      },
+      {
+        "id": "second-charge",
+        "energy": 1.5,
+        "remaining": 0.07478669046206607,
+        "spent": 1.425213309537934,
+        "measured": 1.4252133095379338,
+        "status": "spent",
+        "releases": 1,
+        "event": 2,
+        "elapsed": 0.008,
+        "impulse": 1.6344574324919658,
+        "scheduled": 1.5,
+        "unused": 0.07478669046206607
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 3.000000000000017,
+      "work": 2.5128204548852673,
+      "kinetic": 0.04950892613150839,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.14958200250942802,
+      "total": 0.19909092864093642,
+      "lost": 5.337846865932723,
+      "numerical": 0.013959850239137428,
+      "unbalanced": -0.024117339688374706,
+      "residual": -0.038077189927512134
+    }
+  },
+  {
+    "name": "rated-free",
+    "hz": 240,
+    "steps": 240,
+    "log": [
+      {
+        "tick": 1,
+        "type": "activate",
+        "id": "pair",
+        "event": 1
+      },
+      {
+        "tick": 77,
+        "type": "spent",
+        "id": "pair",
+        "event": 1,
+        "spent": 1.4946469926120092,
+        "remaining": 0.005353007387990752
+      },
+      {
+        "tick": 121,
+        "type": "unused",
+        "id": "pair"
+      }
+    ],
+    "pass": true,
+    "peak": 4.18905710830586e-06,
+    "peakK": 1.494649927589867,
+    "contact": 1.6353389024734497,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "pair",
+        "energy": 1.5,
+        "remaining": 0.005353007387990752,
+        "spent": 1.4946469926120092,
+        "measured": 1.494647005414965,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.32,
+        "impulse": 1.4973210449846839,
+        "scheduled": 1.5,
+        "unused": 0.005353007387990752
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5,
+      "work": 0,
+      "kinetic": 0.38323579734435875,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.005353007387990752,
+      "total": 0.3885888047323495,
+      "lost": 1.111414070448518,
+      "numerical": 0,
+      "unbalanced": -2.8751808676119595e-06,
+      "residual": -2.8751808676119595e-06
+    }
+  },
+  {
+    "name": "rated-stall",
+    "hz": 240,
+    "steps": 240,
+    "log": [
+      {
+        "tick": 1,
+        "type": "activate",
+        "id": "pair",
+        "event": 1
+      },
+      {
+        "tick": 77,
+        "type": "spent",
+        "id": "pair",
+        "event": 1,
+        "spent": 6.671863181928472e-07,
+        "remaining": 1.4999993328136818
+      },
+      {
+        "tick": 121,
+        "type": "unused",
+        "id": "pair"
+      }
+    ],
+    "pass": true,
+    "peak": 4.351831375970505e-05,
+    "peakK": 2.928933919227422e-07,
+    "contact": 22.401199977553915,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "pair",
+        "energy": 1.5,
+        "remaining": 1.4999993328136818,
+        "spent": 6.671863181928472e-07,
+        "measured": -1.387022913856289e-05,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.32,
+        "impulse": 11.199999999999994,
+        "scheduled": 1.5,
+        "unused": 1.4999993328136818
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5,
+      "work": 0,
+      "kinetic": 2.928933919227422e-07,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 1.4999993328136818,
+      "total": 1.4999996257070738,
+      "lost": 1.5012337113155e-05,
+      "numerical": -1.4604728186193294e-05,
+      "unbalanced": -1.4638044186946504e-05,
+      "residual": -3.3316000753209416e-08
+    }
+  },
+  {
+    "name": "independent-machine",
+    "hz": 240,
+    "steps": 480,
+    "log": [
+      {
+        "tick": 1,
+        "type": "activate",
+        "id": "assist",
+        "event": 1
+      },
+      {
+        "tick": 3,
+        "type": "spent",
+        "id": "assist",
+        "event": 1,
+        "spent": 0.003,
+        "remaining": 0
+      },
+      {
+        "tick": 121,
+        "type": "unused",
+        "id": "assist"
+      }
+    ],
+    "pass": true,
+    "peak": 0.00011726841330528259,
+    "peakK": 8.164036220381782,
+    "contact": 45.40593166030516,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "assist",
+        "energy": 0.003,
+        "remaining": 0,
+        "spent": 0.003,
+        "measured": 0.003000000105516077,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.012,
+        "impulse": 0.019225118774005154,
+        "scheduled": 0.003,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "hanger"
+    ],
+    "end": {
+      "initial": 34.707002864874475,
+      "work": 0,
+      "kinetic": 8.164036220381782,
+      "potential": 15.92624562227628,
+      "elastic": 0,
+      "remaining": 0,
+      "total": 24.09028184265806,
+      "lost": 10.57652527568851,
+      "numerical": 0.02782200240516438,
+      "unbalanced": 0.04019574652790325,
+      "residual": 0.012373744122738874
+    }
+  },
+  {
+    "name": "rest",
+    "hz": 480,
+    "steps": 480,
+    "log": [],
+    "pass": true,
+    "peak": 0,
+    "peakK": 1.258681583796979e-13,
+    "contact": 0,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "ready",
+        "releases": 0,
+        "event": null,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "bond"
+    ],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 0,
+      "kinetic": 1.258681583796979e-13,
+      "potential": 0,
+      "elastic": 8.53006551511675e-15,
+      "remaining": 1.5,
+      "total": 1.5000000000001343,
+      "lost": 0,
+      "numerical": 0,
+      "unbalanced": -1.2589929099249275e-13,
+      "residual": -1.2589929099249275e-13
+    }
+  },
+  {
+    "name": "weak-contact",
+    "hz": 480,
+    "steps": 1440,
+    "log": [],
+    "pass": true,
+    "peak": 1.6998476439766819e-06,
+    "peakK": 0.004102564059352019,
+    "contact": 0.07626912143345166,
+    "firstHit": {
+      "tick": 993,
+      "speed": 0.10256373715494893
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "ready",
+        "releases": 0,
+        "event": null,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "bond"
+    ],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 0.004102564059065641,
+      "kinetic": 0.0011310283927552477,
+      "potential": 0,
+      "elastic": 2.337182955424521e-06,
+      "remaining": 1.5,
+      "total": 1.5011333655757106,
+      "lost": 0.002961366487611893,
+      "numerical": -2.3038549581230997e-07,
+      "unbalanced": 7.831995751628965e-06,
+      "residual": 8.062381247441276e-06
+    }
+  },
+  {
+    "name": "off-site",
+    "hz": 480,
+    "steps": 240,
+    "log": [],
+    "pass": true,
+    "peak": 2.7659887564368546e-05,
+    "peakK": 1.3470408638400675,
+    "contact": 2.726325368275866,
+    "firstHit": {
+      "tick": 117,
+      "speed": 1.7438356116448894
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "ready",
+        "releases": 0,
+        "event": null,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "bond"
+    ],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 2.2202875068384165,
+      "kinetic": 1.3470408638400675,
+      "potential": 0,
+      "elastic": 0.0003192893121236974,
+      "remaining": 1.5,
+      "total": 2.8473601531521915,
+      "lost": 0.8718102683596255,
+      "numerical": -3.685564898635161e-05,
+      "unbalanced": 0.001117085326607925,
+      "residual": 0.0011539409755942766
+    }
+  },
+  {
+    "name": "held-trigger",
+    "hz": 480,
+    "steps": 960,
+    "log": [
+      {
+        "tick": 117,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.7438356116448894,
+          "impulse": 0.950769305229187
+        }
+      },
+      {
+        "tick": 121,
+        "type": "spent",
+        "id": "charge",
+        "event": 1,
+        "spent": 1.4248810938286858,
+        "remaining": 0.0751189061713142
+      },
+      {
+        "tick": 125,
+        "type": "detach",
+        "id": "bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 125,
+        "type": "fracture",
+        "id": "bond",
+        "energy": 0.047771557605690074,
+        "parts": [
+          "shell",
+          "payload"
+        ]
+      }
+    ],
+    "pass": true,
+    "peak": 3.25530199916102e-05,
+    "peakK": 9.666837300548506,
+    "contact": 18.7490936594113,
+    "firstHit": {
+      "tick": 117,
+      "speed": 1.7438356116448894
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 0.0751189061713142,
+        "spent": 1.4248810938286858,
+        "measured": 1.4248810938286858,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.008,
+        "impulse": 1.6255230703619357,
+        "scheduled": 1.5,
+        "unused": 0.0751189061713142
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 13.126788861048526,
+      "kinetic": 9.666837300548506,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.0751189061713142,
+      "total": 9.74195620671982,
+      "lost": 4.8983314847154205,
+      "numerical": 0.0008030574544312611,
+      "unbalanced": -0.013498830386705407,
+      "residual": -0.014301887841136668
+    }
+  },
+  {
+    "name": "impact-without-key",
+    "hz": 480,
+    "steps": 480,
+    "log": [
+      {
+        "tick": 57,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.7948717684844264,
+          "impulse": 0.9770813584327698
+        }
+      },
+      {
+        "tick": 61,
+        "type": "spent",
+        "id": "charge",
+        "event": 1,
+        "spent": 1.423789959844117,
+        "remaining": 0.07621004015588301
+      },
+      {
+        "tick": 65,
+        "type": "detach",
+        "id": "bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 65,
+        "type": "fracture",
+        "id": "bond",
+        "energy": 0.04737637685768139,
+        "parts": [
+          "shell",
+          "payload"
+        ]
+      }
+    ],
+    "pass": true,
+    "peak": 3.0909992347005755e-05,
+    "peakK": 1.8701583417635022,
+    "contact": 3.19394434383139,
+    "firstHit": {
+      "tick": 57,
+      "speed": 1.7948717684844264
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 0.07621004015588301,
+        "spent": 1.423789959844117,
+        "measured": 1.423789959844117,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.008,
+        "impulse": 1.6335780872953882,
+        "scheduled": 1.5,
+        "unused": 0.07621004015588301
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 1.2564102274426336,
+      "kinetic": 0.027350837008168552,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.07621004015588301,
+      "total": 0.10356087716405156,
+      "lost": 2.665680169180659,
+      "numerical": 0.006912320437749975,
+      "unbalanced": -0.012830818902068053,
+      "residual": -0.019743139339818028
+    }
+  },
+  {
+    "name": "unplugged",
+    "hz": 480,
+    "steps": 480,
+    "log": [
+      {
+        "tick": 1,
+        "type": "detach",
+        "id": "bond",
+        "reason": "手动解除"
+      },
+      {
+        "tick": 117,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.743835687637329,
+          "impulse": 0.9507557153701782
+        }
+      },
+      {
+        "tick": 117,
+        "type": "interrupted",
+        "id": "charge",
+        "event": 1
+      }
+    ],
+    "pass": true,
+    "peak": 6.05784916842822e-05,
+    "peakK": 2.531544400400887,
+    "contact": 14.991218637413112,
+    "firstHit": {
+      "tick": 117,
+      "speed": 1.743835687637329
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 1.5,
+        "spent": 0,
+        "measured": 0,
+        "status": "interrupted",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0,
+        "impulse": 0,
+        "scheduled": 0,
+        "unused": 0
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5000000000000084,
+      "work": 3.331757624234899,
+      "kinetic": 0.1370544078333503,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 1.5,
+      "total": 1.6370544078333502,
+      "lost": 2.2095013149261438,
+      "numerical": 0.9827727711867177,
+      "unbalanced": 0.985201901475413,
+      "residual": 0.0024291302886952915
+    }
+  },
+  {
+    "name": "two-independent-events",
+    "hz": 480,
+    "steps": 480,
+    "log": [
+      {
+        "tick": 57,
+        "type": "activate",
+        "id": "charge",
+        "event": 1,
+        "hit": {
+          "on": "shell",
+          "other": "driver",
+          "local": [
+            -0.42099996097385883,
+            0.10499999672174454,
+            -0.11749999970197678
+          ],
+          "speed": 1.7948717684844264,
+          "impulse": 0.9770813584327698
+        }
+      },
+      {
+        "tick": 61,
+        "type": "spent",
+        "id": "charge",
+        "event": 1,
+        "spent": 1.423789959844117,
+        "remaining": 0.07621004015588301
+      },
+      {
+        "tick": 65,
+        "type": "detach",
+        "id": "bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 65,
+        "type": "fracture",
+        "id": "bond",
+        "energy": 0.04737637685768139,
+        "parts": [
+          "shell",
+          "payload"
+        ]
+      },
+      {
+        "tick": 297,
+        "type": "activate",
+        "id": "second-charge",
+        "event": 2,
+        "hit": {
+          "on": "second-shell",
+          "other": "second-driver",
+          "local": [
+            -0.42099996097385883,
+            0.10500001704663275,
+            -0.11749999970197678
+          ],
+          "speed": 1.7948716369614734,
+          "impulse": 0.9771252870559692
+        }
+      },
+      {
+        "tick": 301,
+        "type": "spent",
+        "id": "second-charge",
+        "event": 2,
+        "spent": 1.4237989912791096,
+        "remaining": 0.07620100872089053
+      },
+      {
+        "tick": 305,
+        "type": "detach",
+        "id": "second-bond",
+        "reason": "接头拉断"
+      },
+      {
+        "tick": 305,
+        "type": "fracture",
+        "id": "second-bond",
+        "energy": 0.04737767266600712,
+        "parts": [
+          "second-shell",
+          "second-payload"
+        ]
+      }
+    ],
+    "pass": true,
+    "peak": 3.0909992347005755e-05,
+    "peakK": 1.8975298371359477,
+    "contact": 6.389014383312315,
+    "firstHit": {
+      "tick": 57,
+      "speed": 1.7948717684844264
+    },
+    "stores": [
+      {
+        "id": "charge",
+        "energy": 1.5,
+        "remaining": 0.07621004015588301,
+        "spent": 1.423789959844117,
+        "measured": 1.423789959844117,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.008,
+        "impulse": 1.6335780872953882,
+        "scheduled": 1.5,
+        "unused": 0.07621004015588301
+      },
+      {
+        "id": "second-charge",
+        "energy": 1.5,
+        "remaining": 0.07620100872089053,
+        "spent": 1.4237989912791096,
+        "measured": 1.4237989912791094,
+        "status": "spent",
+        "releases": 1,
+        "event": 2,
+        "elapsed": 0.008,
+        "impulse": 1.6335868709820867,
+        "scheduled": 1.5,
+        "unused": 0.07620100872089053
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 3.000000000000017,
+      "work": 2.5128204548852673,
+      "kinetic": 0.05529864344233994,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.15241104887677354,
+      "total": 0.20770969231911346,
+      "lost": 5.3307541918640124,
+      "numerical": 0.013837835014755717,
+      "unbalanced": -0.025643429297841358,
+      "residual": -0.039481264312597075
+    }
+  },
+  {
+    "name": "rated-free",
+    "hz": 480,
+    "steps": 480,
+    "log": [
+      {
+        "tick": 1,
+        "type": "activate",
+        "id": "pair",
+        "event": 1
+      },
+      {
+        "tick": 154,
+        "type": "spent",
+        "id": "pair",
+        "event": 1,
+        "spent": 1.4937789356530022,
+        "remaining": 0.006221064346997688
+      },
+      {
+        "tick": 241,
+        "type": "unused",
+        "id": "pair"
+      }
+    ],
+    "pass": true,
+    "peak": 3.2550944979448104e-06,
+    "peakK": 1.4937763680371545,
+    "contact": 1.6374465227127075,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "pair",
+        "energy": 1.5,
+        "remaining": 0.006221064346997688,
+        "spent": 1.4937789356530022,
+        "measured": 1.4937789318277706,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.32,
+        "impulse": 1.496886265193107,
+        "scheduled": 1.5,
+        "unused": 0.006221064346997688
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5,
+      "work": 0,
+      "kinetic": 0.38336515219880263,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 0.006221064346997688,
+      "total": 0.38958621654580033,
+      "lost": 1.1104112583361712,
+      "numerical": 0,
+      "unbalanced": 2.5251180284513453e-06,
+      "residual": 2.5251180284513453e-06
+    }
+  },
+  {
+    "name": "rated-stall",
+    "hz": 480,
+    "steps": 480,
+    "log": [
+      {
+        "tick": 1,
+        "type": "activate",
+        "id": "pair",
+        "event": 1
+      },
+      {
+        "tick": 154,
+        "type": "spent",
+        "id": "pair",
+        "event": 1,
+        "spent": 1.4720263521450505e-06,
+        "remaining": 1.4999985279736479
+      },
+      {
+        "tick": 241,
+        "type": "unused",
+        "id": "pair"
+      }
+    ],
+    "pass": true,
+    "peak": 4.389197420096025e-05,
+    "peakK": 3.7780194689178644e-08,
+    "contact": 22.400457504527367,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "pair",
+        "energy": 1.5,
+        "remaining": 1.4999985279736479,
+        "spent": 1.4720263521450505e-06,
+        "measured": -1.4555541492975425e-05,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.32,
+        "impulse": 11.199999999999973,
+        "scheduled": 1.5,
+        "unused": 1.4999985279736479
+      }
+    ],
+    "links": [],
+    "end": {
+      "initial": 1.5,
+      "work": 0,
+      "kinetic": 3.7780194689178644e-08,
+      "potential": 0,
+      "elastic": 0,
+      "remaining": 1.4999985279736479,
+      "total": 1.4999985657538426,
+      "lost": 1.618386244566024e-05,
+      "numerical": -1.4927159133077891e-05,
+      "unbalanced": -1.4749616288265616e-05,
+      "residual": 1.7754284481227535e-07
+    }
+  },
+  {
+    "name": "independent-machine",
+    "hz": 480,
+    "steps": 960,
+    "log": [
+      {
+        "tick": 1,
+        "type": "activate",
+        "id": "assist",
+        "event": 1
+      },
+      {
+        "tick": 6,
+        "type": "spent",
+        "id": "assist",
+        "event": 1,
+        "spent": 0.003,
+        "remaining": 0
+      },
+      {
+        "tick": 241,
+        "type": "unused",
+        "id": "assist"
+      }
+    ],
+    "pass": true,
+    "peak": 5.43743371963501e-05,
+    "peakK": 8.228581517833963,
+    "contact": 45.549606410647186,
+    "firstHit": null,
+    "stores": [
+      {
+        "id": "assist",
+        "energy": 0.003,
+        "remaining": 0,
+        "spent": 0.003,
+        "measured": 0.003000000232382538,
+        "status": "spent",
+        "releases": 1,
+        "event": 1,
+        "elapsed": 0.012,
+        "impulse": 0.019225116447599576,
+        "scheduled": 0.003,
+        "unused": 0
+      }
+    ],
+    "links": [
+      "hanger"
+    ],
+    "end": {
+      "initial": 34.707002864874475,
+      "work": 0,
+      "kinetic": 8.228581517833963,
+      "potential": 15.867947244180709,
+      "elastic": 0,
+      "remaining": 0,
+      "total": 24.09652876201467,
+      "lost": 10.562893800197767,
+      "numerical": 0.029089718027253797,
+      "unbalanced": 0.04758030266203761,
+      "residual": 0.018490584634783813
+    }
+  }
+]

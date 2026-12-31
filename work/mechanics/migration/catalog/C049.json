@@ -1,0 +1,16 @@
+{
+  "model":"C049-layer2",
+  "directions": {"A6":[-1,0,0],"B1":[0,0,1],"B2":[0,0,-1],"B9":[0,0,1],"B8":[0,0,-1],"D2":[0,1,0]},
+  "points":{"B2":[0,0,-0.02465]},
+  "terminals":{
+    "B7":{"bounds":2,"reverse":true},
+    "B9":{"rings":13,"reverse":true},
+    "E2":{"span":0},"E5":{"span":1},"E9":{"span":0},"E12":{"span":0}
+  },
+  "controls":[{"id":"press","name":"按压扳机","type":"torque","local":true,"body":"B4","vector":[0,0,-0.030]}],
+  "testPose":{"p":[0.2576,0,0],"q":[0,0,0,1]},
+  "testContact":{"a":"B4","b":"E7","output":"E1","support":"A1","direction":[1,0,0],"pickup":[0,-1,0],"gain":16,"rating":5},
+  "cradle":{"base":"A3","cushion":{"rate":220,"damping":120,"tear":0.09},
+    "probe":{"base":"A5","rate":140,"damping":180},"bend":{"stiffness":0.035,"damping":0.00018}},
+  "source":"试验位置取原剖面图的图形位置，旋转沿虚拟弹原局部轴。台架传感器按游戏接触载荷施加有限外力，全部参数只供游戏使用。"
+}

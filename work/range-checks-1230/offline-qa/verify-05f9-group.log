@@ -1,0 +1,18 @@
+evidence .\work\range-checks-1230\offline-qa\group-8j5hI5
+PASS 320 STEN Mk II B2 E5 35 / 35 在位 31 / 35 在位 rejoined 3
+PASS desktop STEN Mk II B2 E5 35 / 35 在位 31 / 35 在位 rejoined 3
+PASS desktop M3 B3 E8 40 / 40 在位 36 / 40 在位 rejoined 3
+PASS 320 M3 B3 E8 40 / 40 在位 36 / 40 在位 rejoined 3
+PASS desktop Kar98k A5 E4 51 / 51 在位 47 / 51 在位 rejoined 3
+PASS 320 Kar98k A5 E4 51 / 51 在位 47 / 51 在位 rejoined 3
+PASS 320 M1911 B5 E4 50 / 50 在位 46 / 50 在位 rejoined 3
+PASS desktop M1911 B5 E4 50 / 50 在位 46 / 50 在位 rejoined 3
+PASS 320 SMLE Mk III B2 E4 58 / 58 在位 55 / 58 在位 rejoined 2
+PASS desktop SMLE Mk III B2 E4 58 / 58 在位 55 / 58 在位 rejoined 2
+PASS 320 GLOCK 17 B3 E5 30 / 30 在位 26 / 30 在位 rejoined 3
+PASS desktop GLOCK 17 B3 E5 30 / 30 在位 26 / 30 在位 rejoined 3
+PASS 320 P320 B1 E5 28 / 28 在位 24 / 28 在位 rejoined 3
+PASS desktop P320 B1 E5 28 / 28 在位 24 / 28 在位 rejoined 3
+PASS 320 PDP B1 E5 39 / 39 在位 35 / 39 在位 rejoined 3
+PASS desktop PDP B1 E5 39 / 39 在位 35 / 39 在位 rejoined 3
+failures []

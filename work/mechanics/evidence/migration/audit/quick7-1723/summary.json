@@ -1,0 +1,868 @@
+{
+  "expected": {
+    "C065": 40,
+    "C027": 53,
+    "B055": 50,
+    "B047": 58,
+    "D074": 30,
+    "D164": 28,
+    "D181": 39
+  },
+  "limitMs": 50000,
+  "cmd": "node tests/migration/quick-t5.mjs migration/blueprints/<ID>.json",
+  "cases": {
+    "C065": {
+      "blueprint": "1a3577cd002159980ae99a0ec12298f88eed1a301fb60d5a05046054fa7a580c",
+      "raw": "1a76b5a20b8162528d52cc5cfdb19858a5ca7fcbff6e200054a5f429a11dcd66",
+      "hashes": {
+        "tests/migration/quick-t5.mjs": "e4a745fac5456307db0a62059532457b6c5b24124a811d9c49fac9824ed6ff16",
+        "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+        "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+        "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+        "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+        "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+        "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+        "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+        "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+        "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+        "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+        "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+        "stores.mjs": "3e0f67f16d3b73583268fbd8db1eb7e5aa1ea52bda37c3c6469307d3ed5fd63a",
+        "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+        "migration/blueprints/C065.json": "1a3577cd002159980ae99a0ec12298f88eed1a301fb60d5a05046054fa7a580c",
+        "migration/raw/C065.json": "1a76b5a20b8162528d52cc5cfdb19858a5ca7fcbff6e200054a5f429a11dcd66",
+        "migration/raw/C065-stock.json": "35bcde04a1f2f7aa6dfd9d015741453980d4e9ccd815f86abdd44010d780b31f",
+        "migration/catalog/C065.json": "06a50198b5e476ddcbe6a2dd263a739d7e46c0859a452dc906e1e0db52238aa4"
+      },
+      "parts": 101,
+      "mounts": 40,
+      "totalLinks": 77,
+      "original": 42,
+      "stores": 30,
+      "byMount": {
+        "B": 1,
+        "F": 20,
+        "R": 8,
+        "L": 1,
+        "T": 6,
+        "S": 4
+      },
+      "byLink": {
+        "fixed": 20,
+        "hinge": 8,
+        "slider": 6,
+        "spring": 43
+      },
+      "elapsed": 1518,
+      "status": 0,
+      "last": {
+        "stage": "state",
+        "ms": 1121.7264,
+        "data": {
+          "tick": 2,
+          "changes": [
+            {
+              "type": "attach",
+              "id": "joint-A1-A2"
+            },
+            {
+              "type": "attach",
+              "id": "joint-A1-A5"
+            },
+            {
+              "type": "attach",
+              "id": "joint-A4-B4"
+            },
+            {
+              "type": "attach",
+              "id": "joint-E5-E2"
+            },
+            {
+              "type": "attach",
+              "id": "joint-E1-E2"
+            }
+          ],
+          "parts": 101,
+          "links": 77
+        }
+      },
+      "changes": [],
+      "drift": [],
+      "test": {
+        "id": "C065",
+        "parts": 101,
+        "mounts": 40,
+        "links": 77,
+        "restored": {
+          "F": [
+            "joint-A1-A2"
+          ],
+          "R": [
+            "joint-A1-A5"
+          ],
+          "T": [
+            "joint-A4-B4"
+          ],
+          "S": [
+            "joint-E5-E2",
+            "joint-E1-E2"
+          ]
+        },
+        "cold": true,
+        "ticks": 2
+      },
+      "pass": true
+    },
+    "C027": {
+      "blueprint": "be26d29ae196d266727e5ce71a9070245518df052163d84eea157801516913f3",
+      "raw": "c0c1336cd8ccf7acd1a73b39ebe51e0ac37e7e9af2cd223416ea4d56c84f4e61",
+      "hashes": {
+        "tests/migration/quick-t5.mjs": "e4a745fac5456307db0a62059532457b6c5b24124a811d9c49fac9824ed6ff16",
+        "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+        "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+        "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+        "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+        "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+        "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+        "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+        "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+        "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+        "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+        "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+        "stores.mjs": "3e0f67f16d3b73583268fbd8db1eb7e5aa1ea52bda37c3c6469307d3ed5fd63a",
+        "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+        "migration/blueprints/C027.json": "be26d29ae196d266727e5ce71a9070245518df052163d84eea157801516913f3",
+        "migration/raw/C027.json": "c0c1336cd8ccf7acd1a73b39ebe51e0ac37e7e9af2cd223416ea4d56c84f4e61",
+        "migration/raw/C027-stock.json": "cd789ac210e704144421d86e74985b1dbbe55261d6809e2269d6e288fb05f903",
+        "migration/catalog/C027.json": "e1a60cde6181551257cd678673fc0f61b6b1f42153b883a750d65c778347dad9"
+      },
+      "parts": 64,
+      "mounts": 53,
+      "totalLinks": 65,
+      "original": 56,
+      "stores": 5,
+      "byMount": {
+        "B": 1,
+        "F": 30,
+        "L": 2,
+        "S": 6,
+        "R": 8,
+        "C": 1,
+        "T": 5
+      },
+      "byLink": {
+        "fixed": 30,
+        "spring": 21,
+        "hinge": 8,
+        "cylinder": 1,
+        "slider": 5
+      },
+      "elapsed": 998,
+      "status": 1,
+      "last": {
+        "stage": "state",
+        "ms": 642.0371,
+        "data": {
+          "tick": 1,
+          "changes": [
+            {
+              "type": "detach",
+              "id": "joint-A1-A2",
+              "reason": "手动解除"
+            },
+            {
+              "type": "detach",
+              "id": "joint-C1-A7",
+              "reason": "手动解除"
+            },
+            {
+              "type": "detach",
+              "id": "joint-A3-A7",
+              "reason": "手动解除"
+            },
+            {
+              "type": "detach",
+              "id": "joint-A11-A10",
+              "reason": "手动解除"
+            },
+            {
+              "type": "detach",
+              "id": "joint-A1-B1",
+              "reason": "手动解除"
+            },
+            {
+              "type": "detach",
+              "id": "joint-B1-B9",
+              "reason": "手动解除"
+            },
+            {
+              "type": "detach",
+              "id": "pad-1",
+              "reason": "接头拉断"
+            },
+            {
+              "type": "fracture",
+              "id": "pad-1",
+              "energy": 0.00011937255266218328,
+              "parts": [
+                "A2",
+                "shell-01"
+              ]
+            },
+            {
+              "type": "detach",
+              "id": "pad-2",
+              "reason": "接头拉断"
+            },
+            {
+              "type": "fracture",
+              "id": "pad-2",
+              "energy": 0.00013030581815746083,
+              "parts": [
+                "A2",
+                "shell-01"
+              ]
+            }
+          ],
+          "parts": 64,
+          "links": 57
+        }
+      },
+      "changes": [
+        {
+          "type": "fracture",
+          "id": "pad-1",
+          "energy": 0.00011937255266218328,
+          "parts": [
+            "A2",
+            "shell-01"
+          ]
+        },
+        {
+          "type": "fracture",
+          "id": "pad-2",
+          "energy": 0.00013030581815746083,
+          "parts": [
+            "A2",
+            "shell-01"
+          ]
+        }
+      ],
+      "drift": [],
+      "pass": false
+    },
+    "B055": {
+      "blueprint": "ac76e2359df80c6e691c5d2976a05a78583107625e9b345529c2ce0c9f702548",
+      "raw": "d24965a1f7ca229eaff0f958f038fe365f4ec6d7e2cb3053ac81b4135332d228",
+      "hashes": {
+        "tests/migration/quick-t5.mjs": "e4a745fac5456307db0a62059532457b6c5b24124a811d9c49fac9824ed6ff16",
+        "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+        "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+        "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+        "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+        "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+        "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+        "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+        "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+        "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+        "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+        "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+        "stores.mjs": "3e0f67f16d3b73583268fbd8db1eb7e5aa1ea52bda37c3c6469307d3ed5fd63a",
+        "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+        "migration/blueprints/B055.json": "ac76e2359df80c6e691c5d2976a05a78583107625e9b345529c2ce0c9f702548",
+        "migration/raw/B055.json": "d24965a1f7ca229eaff0f958f038fe365f4ec6d7e2cb3053ac81b4135332d228",
+        "migration/raw/B055-stock.json": "db65fcbee0ec890be45e0c05f274b61f6587ca1780fe854ea51145af917d7d16",
+        "migration/catalog/B055.json": "91758149a7273f755533d76ae926aa4fc334d36f9abf74676602ad9b8330b3a1"
+      },
+      "parts": 65,
+      "mounts": 50,
+      "totalLinks": 62,
+      "original": 51,
+      "stores": 7,
+      "byMount": {
+        "B": 1,
+        "T": 6,
+        "P": 1,
+        "F": 24,
+        "R": 8,
+        "L": 4,
+        "S": 6
+      },
+      "byLink": {
+        "slider": 6,
+        "planar": 1,
+        "fixed": 24,
+        "hinge": 8,
+        "spring": 23
+      },
+      "elapsed": 1326,
+      "status": 1,
+      "last": {
+        "stage": "state",
+        "ms": 902.5926,
+        "data": {
+          "tick": 2,
+          "changes": [
+            {
+              "type": "attach",
+              "id": "joint-A1-A2"
+            },
+            {
+              "type": "attach",
+              "id": "joint-A2-A3"
+            },
+            {
+              "type": "attach",
+              "id": "joint-A2-A4"
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A6-B1",
+              "offset": 0.00005946880059406797,
+              "angle": 0.0034458183559026045
+            },
+            {
+              "type": "attach",
+              "id": "joint-E3-E1"
+            },
+            {
+              "type": "attach",
+              "id": "joint-A5-E1"
+            },
+            {
+              "type": "detach",
+              "id": "pad-1",
+              "reason": "接头拉断"
+            },
+            {
+              "type": "fracture",
+              "id": "pad-1",
+              "energy": 0.0006109318518568338,
+              "parts": [
+                "A3",
+                "shell-01"
+              ]
+            },
+            {
+              "type": "detach",
+              "id": "pad-2",
+              "reason": "接头拉断"
+            },
+            {
+              "type": "fracture",
+              "id": "pad-2",
+              "energy": 0.0006216853230930359,
+              "parts": [
+                "A3",
+                "shell-01"
+              ]
+            }
+          ],
+          "parts": 65,
+          "links": 59
+        }
+      },
+      "changes": [
+        {
+          "type": "misaligned",
+          "id": "joint-A6-B1",
+          "offset": 0.00005946880059406797,
+          "angle": 0.0034458183559026045
+        },
+        {
+          "type": "fracture",
+          "id": "pad-1",
+          "energy": 0.0006109318518568338,
+          "parts": [
+            "A3",
+            "shell-01"
+          ]
+        },
+        {
+          "type": "fracture",
+          "id": "pad-2",
+          "energy": 0.0006216853230930359,
+          "parts": [
+            "A3",
+            "shell-01"
+          ]
+        }
+      ],
+      "drift": [],
+      "pass": false
+    },
+    "B047": {
+      "blueprint": "eb9f1e154a01e1affa5f7af7cbf26342692217cd8ea888b427cde4b03a019628",
+      "raw": "da6b6d8b85c8a0cc8677fb04178f5ccf82208c0d5456f0fdd745b4c54266ec45",
+      "hashes": {
+        "tests/migration/quick-t5.mjs": "e4a745fac5456307db0a62059532457b6c5b24124a811d9c49fac9824ed6ff16",
+        "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+        "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+        "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+        "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+        "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+        "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+        "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+        "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+        "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+        "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+        "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+        "stores.mjs": "3e0f67f16d3b73583268fbd8db1eb7e5aa1ea52bda37c3c6469307d3ed5fd63a",
+        "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+        "migration/blueprints/B047.json": "eb9f1e154a01e1affa5f7af7cbf26342692217cd8ea888b427cde4b03a019628",
+        "migration/raw/B047.json": "da6b6d8b85c8a0cc8677fb04178f5ccf82208c0d5456f0fdd745b4c54266ec45",
+        "migration/raw/B047-stock.json": "46e200ef956e530b04aedc207dcb0964e9b23db1ff0d5c17c6fbe7d3f58206df",
+        "migration/catalog/B047.json": "303bdd7f9d48325edcb50290ddb3b96e09533e50b0eb060a4791d6c2ff69920c"
+      },
+      "parts": 79,
+      "mounts": 58,
+      "totalLinks": 74,
+      "original": 60,
+      "stores": 10,
+      "byMount": {
+        "B": 1,
+        "F": 33,
+        "C": 1,
+        "L": 1,
+        "R": 13,
+        "T": 5,
+        "S": 4
+      },
+      "byLink": {
+        "fixed": 33,
+        "cylinder": 1,
+        "hinge": 13,
+        "slider": 5,
+        "spring": 22
+      },
+      "elapsed": 1435,
+      "status": 0,
+      "last": {
+        "stage": "state",
+        "ms": 1028.1869,
+        "data": {
+          "tick": 2,
+          "changes": [
+            {
+              "type": "attach",
+              "id": "joint-A1-A2"
+            },
+            {
+              "type": "attach",
+              "id": "joint-A1-B1"
+            },
+            {
+              "type": "attach",
+              "id": "joint-E6-B3"
+            },
+            {
+              "type": "attach",
+              "id": "joint-D2-D7"
+            },
+            {
+              "type": "attach",
+              "id": "joint-B7-E3"
+            },
+            {
+              "type": "attach",
+              "id": "joint-E1-E3"
+            }
+          ],
+          "parts": 79,
+          "links": 74
+        }
+      },
+      "changes": [],
+      "drift": [],
+      "test": {
+        "id": "B047",
+        "parts": 79,
+        "mounts": 58,
+        "links": 74,
+        "restored": {
+          "F": [
+            "joint-A1-A2"
+          ],
+          "C": [
+            "joint-A1-B1"
+          ],
+          "R": [
+            "joint-E6-B3"
+          ],
+          "T": [
+            "joint-D2-D7"
+          ],
+          "S": [
+            "joint-B7-E3",
+            "joint-E1-E3"
+          ]
+        },
+        "cold": true,
+        "ticks": 2
+      },
+      "pass": true
+    },
+    "D074": {
+      "blueprint": "b2a4dbfcb317fe09d11c0bb138f0ebc2d594278de106da8c2fe424a874a9eac0",
+      "raw": "53dfb198604f31065dd31c63e49fe310fc0f3c9d50774e198f6cbe6f42b76b52",
+      "hashes": {
+        "tests/migration/quick-t5.mjs": "e4a745fac5456307db0a62059532457b6c5b24124a811d9c49fac9824ed6ff16",
+        "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+        "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+        "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+        "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+        "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+        "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+        "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+        "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+        "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+        "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+        "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+        "stores.mjs": "3e0f67f16d3b73583268fbd8db1eb7e5aa1ea52bda37c3c6469307d3ed5fd63a",
+        "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+        "migration/blueprints/D074.json": "b2a4dbfcb317fe09d11c0bb138f0ebc2d594278de106da8c2fe424a874a9eac0",
+        "migration/raw/D074.json": "53dfb198604f31065dd31c63e49fe310fc0f3c9d50774e198f6cbe6f42b76b52",
+        "migration/raw/D074-stock.json": "be04d5edeef30678e87a43ca9de1977685fd38af85d71f7f97fe1c3df2cf82a5",
+        "migration/catalog/D074.json": "9ceecdead3e0dd072d6ca567871f391902bf8e754abfec99dab3cd4973c3b11b"
+      },
+      "parts": 65,
+      "mounts": 30,
+      "totalLinks": 53,
+      "original": 32,
+      "stores": 17,
+      "byMount": {
+        "B": 1,
+        "T": 8,
+        "P": 1,
+        "F": 8,
+        "R": 3,
+        "L": 3,
+        "S": 6
+      },
+      "byLink": {
+        "slider": 8,
+        "planar": 1,
+        "fixed": 8,
+        "hinge": 3,
+        "spring": 33
+      },
+      "elapsed": 1111,
+      "status": 1,
+      "last": {
+        "stage": "state",
+        "ms": 701.4174,
+        "data": {
+          "tick": 2,
+          "changes": [
+            {
+              "type": "misaligned",
+              "id": "joint-A1-A2",
+              "offset": 0.00035851006103895425,
+              "angle": 0.0018870906799945287
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A2-A3",
+              "offset": 0.00039354052214331063,
+              "angle": 0.000045118292099001065
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A2-A4",
+              "offset": 0.0003037389381780528,
+              "angle": 0.0016780436091548756
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A1-B1",
+              "offset": 0.00026279098906311455,
+              "angle": 0.013533908566426302
+            },
+            {
+              "type": "attach",
+              "id": "joint-E4-E1"
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A2-E1",
+              "offset": 0.0008518224679456612,
+              "angle": 0
+            }
+          ],
+          "parts": 65,
+          "links": 48
+        }
+      },
+      "changes": [
+        {
+          "type": "misaligned",
+          "id": "joint-A1-A2",
+          "offset": 0.00035851006103895425,
+          "angle": 0.0018870906799945287
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A2-A3",
+          "offset": 0.00039354052214331063,
+          "angle": 0.000045118292099001065
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A2-A4",
+          "offset": 0.0003037389381780528,
+          "angle": 0.0016780436091548756
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A1-B1",
+          "offset": 0.00026279098906311455,
+          "angle": 0.013533908566426302
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A2-E1",
+          "offset": 0.0008518224679456612,
+          "angle": 0
+        }
+      ],
+      "drift": [],
+      "pass": false
+    },
+    "D164": {
+      "blueprint": "273afe49ffbac93e593928867e6969afbcd66a0feeccb75046d43eb94d4e8298",
+      "raw": "d4b7df5c2bc952a146347da33cd234c4c4ed58915308058dd0db4348ad8198bc",
+      "hashes": {
+        "tests/migration/quick-t5.mjs": "e4a745fac5456307db0a62059532457b6c5b24124a811d9c49fac9824ed6ff16",
+        "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+        "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+        "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+        "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+        "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+        "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+        "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+        "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+        "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+        "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+        "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+        "stores.mjs": "3e0f67f16d3b73583268fbd8db1eb7e5aa1ea52bda37c3c6469307d3ed5fd63a",
+        "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+        "migration/blueprints/D164.json": "273afe49ffbac93e593928867e6969afbcd66a0feeccb75046d43eb94d4e8298",
+        "migration/raw/D164.json": "d4b7df5c2bc952a146347da33cd234c4c4ed58915308058dd0db4348ad8198bc",
+        "migration/raw/D164-stock.json": "986b61208d52c78a13e7d63eef5aa577bff5c0a933911fc0c1cc11e3cb66d354",
+        "migration/catalog/D164.json": "9d72ae0d5c998dcad6209c2f6e943a1e5f3be689b5f41a12909f57d7e8b55880"
+      },
+      "parts": 63,
+      "mounts": 28,
+      "totalLinks": 52,
+      "original": 31,
+      "stores": 17,
+      "byMount": {
+        "T": 5,
+        "P": 1,
+        "B": 1,
+        "F": 8,
+        "L": 2,
+        "R": 5,
+        "S": 6
+      },
+      "byLink": {
+        "slider": 5,
+        "planar": 1,
+        "fixed": 8,
+        "hinge": 5,
+        "spring": 33
+      },
+      "elapsed": 1103,
+      "status": 1,
+      "last": {
+        "stage": "state",
+        "ms": 720.8586,
+        "data": {
+          "tick": 2,
+          "changes": [
+            {
+              "type": "misaligned",
+              "id": "joint-E1-A1",
+              "offset": 0.00025426322374015397,
+              "angle": 0.0008848712916266224
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A1-A2",
+              "offset": 0.0005335499013194701,
+              "angle": 0.002241278983687016
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A1-A4",
+              "offset": 0.0004412028369085058,
+              "angle": 0.0013603059554498041
+            },
+            {
+              "type": "attach",
+              "id": "joint-E1-B3"
+            },
+            {
+              "type": "attach",
+              "id": "joint-E4-E2"
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A1-E2",
+              "offset": 0.0004902663518844409,
+              "angle": 0
+            }
+          ],
+          "parts": 63,
+          "links": 48
+        }
+      },
+      "changes": [
+        {
+          "type": "misaligned",
+          "id": "joint-E1-A1",
+          "offset": 0.00025426322374015397,
+          "angle": 0.0008848712916266224
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A1-A2",
+          "offset": 0.0005335499013194701,
+          "angle": 0.002241278983687016
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A1-A4",
+          "offset": 0.0004412028369085058,
+          "angle": 0.0013603059554498041
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A1-E2",
+          "offset": 0.0004902663518844409,
+          "angle": 0
+        }
+      ],
+      "drift": [],
+      "pass": false
+    },
+    "D181": {
+      "blueprint": "54eb3c54eb95f416bef1de0a61e5c1c73b8a957524bd83988d431bfcade06f0b",
+      "raw": "b7b047d4b63fa29b222a20a5afc355b20f2bd6751899a350f0c46ce35b5be2b5",
+      "hashes": {
+        "tests/migration/quick-t5.mjs": "e4a745fac5456307db0a62059532457b6c5b24124a811d9c49fac9824ed6ff16",
+        "engine.mjs": "bbb62a6e051a37a41c198521170ec8b52c3971a7830f377e94c6e2561f2e80af",
+        "links.mjs": "8a782ebd12e1da8102641fdc411a7c39764b4d8016477f0caa0b3bc9d03d3dc8",
+        "islands.mjs": "584a7b445d10ea33faec7799d79f3d9f83270ff334cfbfb4d688d7fed29204b0",
+        "surface.mjs": "e12b5bdf60b11bc5a39ba6f57a933f3ad41f65516fee29c38a7bdab72bdfe16e",
+        "cells.mjs": "4afbbc34990b87cb066f29c7d317f124f2844fb23ffeb1c68a9f9564c10ec35e",
+        "materials.mjs": "d1238f598899af4c472ef263e4574b802e753dad852cfc1b3efd179ae8b21218",
+        "handling.mjs": "6a178e7d8a860b9c3929d022f3631c0fbe980f8e8c3fc7e8f268aeb03d92ba62",
+        "math.mjs": "f8438c59429e489051ff6b6b7fd8d8a8933d93255483b2f97eba62dea8aadd92",
+        "inputs.mjs": "f838d2dc70f7ff3270e1db485bf467299301f12843f4ff9d10b120e32d1d4eb0",
+        "geometry.mjs": "143d497a2b5a1ee2f2b4650c9e3e1c0db073021b378f849e42f1784523ce9179",
+        "timing.mjs": "35238b79254ad2317393ee067b77c7f858c247461ec732289acbeb14248a9389",
+        "stores.mjs": "3e0f67f16d3b73583268fbd8db1eb7e5aa1ea52bda37c3c6469307d3ed5fd63a",
+        "native/solver.mjs": "049c7be3ecc8f44104931a8beabe4a2a3726b5b5573324451b3d29070812a9d2",
+        "migration/blueprints/D181.json": "54eb3c54eb95f416bef1de0a61e5c1c73b8a957524bd83988d431bfcade06f0b",
+        "migration/raw/D181.json": "b7b047d4b63fa29b222a20a5afc355b20f2bd6751899a350f0c46ce35b5be2b5",
+        "migration/raw/D181-stock.json": "f80de07af1dbaaeecfb5540cef34843129794d2e2bdbdd339de220329b647aad",
+        "migration/catalog/D181.json": "cd22069b20329f19d7d186ef5e06d0449a52c1114cc19e156c41c344c59f2910"
+      },
+      "parts": 76,
+      "mounts": 39,
+      "totalLinks": 63,
+      "original": 41,
+      "stores": 18,
+      "byMount": {
+        "T": 8,
+        "P": 1,
+        "F": 17,
+        "B": 1,
+        "L": 3,
+        "R": 3,
+        "S": 6
+      },
+      "byLink": {
+        "slider": 8,
+        "planar": 1,
+        "fixed": 17,
+        "hinge": 3,
+        "spring": 34
+      },
+      "elapsed": 1168,
+      "status": 1,
+      "last": {
+        "stage": "state",
+        "ms": 757.6975,
+        "data": {
+          "tick": 2,
+          "changes": [
+            {
+              "type": "misaligned",
+              "id": "joint-A4-A1",
+              "offset": 0.0002520309134433823,
+              "angle": 0.0015816342158110634
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A1-A2",
+              "offset": 0.00015376460609368192,
+              "angle": 0.0002692678000581717
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A1-A3",
+              "offset": 0.0005149459218859091,
+              "angle": 0.013675496127190037
+            },
+            {
+              "type": "attach",
+              "id": "joint-A4-B3"
+            },
+            {
+              "type": "attach",
+              "id": "joint-E4-E1"
+            },
+            {
+              "type": "misaligned",
+              "id": "joint-A1-E1",
+              "offset": 0.00032371040612635705,
+              "angle": 0
+            }
+          ],
+          "parts": 76,
+          "links": 59
+        }
+      },
+      "changes": [
+        {
+          "type": "misaligned",
+          "id": "joint-A4-A1",
+          "offset": 0.0002520309134433823,
+          "angle": 0.0015816342158110634
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A1-A2",
+          "offset": 0.00015376460609368192,
+          "angle": 0.0002692678000581717
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A1-A3",
+          "offset": 0.0005149459218859091,
+          "angle": 0.013675496127190037
+        },
+        {
+          "type": "misaligned",
+          "id": "joint-A1-E1",
+          "offset": 0.00032371040612635705,
+          "angle": 0
+        }
+      ],
+      "drift": [],
+      "pass": false
+    }
+  }
+}

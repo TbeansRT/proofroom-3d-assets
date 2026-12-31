@@ -1,0 +1,337 @@
+工程 .
+运行 bench-fall-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+C049 35 parts 118 meshes 496 shapes []
+C065 40 parts 128 meshes 464 shapes []
+C027 51 parts 123 meshes 457 shapes []
+B055 50 parts 138 meshes 849 shapes []
+B047 58 parts 145 meshes 396 shapes []
+D074 30 parts 88 meshes 357 shapes []
+D164 28 parts 80 meshes 388 shapes []
+D181 39 parts 104 meshes 443 shapes []
+331 individual parts checked
+运行 bench-motion-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+Four props: remove/refit, board, motion, control, spare, springs and local contacts passed.
+运行 bench-shapes-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+Detached geometry: islands, scale/cache, table, stacking, holes, patch parity and thin rims passed.
+运行 button-contact-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+{
+  id: 1,
+  initial: 0.06199999898672104,
+  pressed: 0.02699998952448368,
+  rest: 1.1229811827743477,
+  removed: 1.400037937670355,
+  hit: {
+    force: 23.997421139914252,
+    point: [ 1.6189637063853444, -0.5384603035449982, -0.19950599453116094 ],
+    surface: ''
+  }
+}
+运行 classic-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+board Kar98k 0.9938523385235071 spring
+cycle Kar98k 2 [ 0, 1, 2, 3, 4, 5 ]
+board M1911 0.816442695781766 stroke
+cycle M1911 7 [ 0, 1, 2, 3, 4, 5 ]
+board SMLE Mk III 0.9938523385235071 spring
+cycle SMLE Mk III 2 [ 0, 1, 2, 3, 4, 5 ]
+board GLOCK 17 0.8013740170687006 stroke
+cycle GLOCK 17 17 [ 0, 1, 2, 3, 4, 5 ]
+board P320 0.8013740170687006 stroke
+cycle P320 17 [ 0, 1, 2, 3, 4, 5 ]
+board PDP 0.8013741037537903 stroke
+cycle PDP 18 [ 0, 1, 2, 3, 4, 5 ]
+PASS manual and semi-automatic game controls, drawn surfaces and playback
+运行 clearance-test.mjs
+0 slide [ 0.04774, 0.01164, 0 ]
+0 sway [ 0.08278, 0.02458, 0 ]
+0 twist [ 0.17803, 0.01633, 0 ]
+0 seat [ 1.0124, 1.0125, 1.01255 ]
+0 trigger [ 0.25009, 0.21447, 0.16507 ]
+PASS geometry and zero input 0
+1 slide [ 0.03994, 0.008, 0 ]
+1 sway [ 0.08365, 0.01626, 0 ]
+1 twist [ 0.1369, 0.01084, 0 ]
+1 seat [ 1.0124, 1.0125, 1.01255 ]
+1 trigger [ 0.25009, 0.21447, 0.16507 ]
+PASS geometry and zero input 1
+运行 drag-out-test.mjs
+0 true positions 1 0.6274643560903662 1 exit [ [ 1, false ] ] remaining 31 blocked false
+0 false positions 1 0.6274643560903662 1 exit [] remaining 32 blocked true
+1 true positions 1 0.722484742874062 1 exit [ [ 1, false ] ] remaining 31 blocked false
+1 false positions 1 0.722484742874062 1 exit [] remaining 32 blocked true
+运行 face-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+PASS indexed, nested transform, scaled, through hole, ring, notch, fast pass, pivot sweep 0.4746853693460956
+运行 fixed-mesh-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+0 open geometry, stack, normal cycle, spare versus seated mesh passed
+0 contact on translated stationary surface 0.682921668615683
+1 open geometry, stack, normal cycle, spare versus seated mesh passed
+1 contact on translated stationary surface 0.7810737903340289
+运行 intercept-test.mjs
+PASS capture, bidirectional, independent release 0 1 0.33 0.37
+PASS capture, bidirectional, independent release 0 -1 0.57 0.60
+PASS capture, bidirectional, independent release 1 1 0.29 0.34
+PASS capture, bidirectional, independent release 1 -1 0.68 0.71
+PASS independent crank follows its own cursor origin
+运行 obstacle-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+same panel, motion duration 0 5 wear 1 peak 12.867552475355291
+same panel, motion duration 0 180 wear 0.0006698289347143279 peak 1.8889353936080366
+0 wood false false -0.0820 1.0000 1.0000 1 12.87
+0 wood false true 0.5608 0.0000 0.0000 239 12.87
+0 steel false false 0.5608 0.0017 0.0017 239 12.87
+0 steel false true 0.5608 0.0000 0.0000 239 12.87
+0 wood true false -0.0820 1.0000 1.0000 1 12.87
+0 wood true true 0.5608 0.0000 0.0000 239 12.87
+0 steel true false 0.5608 0.0017 0.0017 239 12.87
+0 steel true true 0.5608 0.0000 0.0000 239 12.87
+0 hole 0 0.2030671307882744 seat
+0 hole 0.14 0.21422682668355503 seat
+0 hole 0.43 1.9941173735490951 undefined
+blocked link 0 0.1456328736566589 0.02272666485484113 384.31554901241 {
+  index: 7,
+  key: 'tab',
+  speed: 2.088705059311469,
+  point: [ 2.002000093460083, -0.19037500023841858, -0.6169174313545227 ]
+}
+same panel, motion duration 1 5 wear 1 peak 26.266280560835725
+same panel, motion duration 1 180 wear 0.0005542039099179717 peak 1.7181850858212937
+1 wood false false -0.0820 1.0000 1.0000 1 27.02
+1 wood false true 0.4884 0.0000 0.0000 240 27.02
+1 steel false false 0.4884 0.1593 0.1593 240 27.02
+1 steel false true 0.4884 0.0000 0.0000 240 27.02
+1 wood true false -0.0820 1.0000 1.0000 1 27.02
+1 wood true true 0.4884 0.0000 0.0000 240 27.02
+1 steel true false 0.4884 0.1593 0.1593 240 27.02
+1 steel true true 0.4884 0.0000 0.0000 240 27.02
+1 hole 0 0.20336850199841003 seat
+1 hole 0.14 0.2158685436281616 seat
+1 hole 0.43 2.0131540382351347 undefined
+blocked link 1 0.12490410994138756 0.020897308338349643 410.27547866425937 {
+  index: 7,
+  key: 'tab',
+  speed: 2.256056752734594,
+  point: [ 1.8099390268325806, -0.8299999833106995, 0.18837498128414154 ]
+}
+PASS plate contacts including stack and deforming springs
+运行 piece-faces-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+STEN Mk II side coverage 0.8202272904234063 floor clearance 0.08512017550771667
+{
+  id: 0,
+  parts: 17,
+  facesUsed: 4832,
+  source: 4992,
+  worst: 8.881784197001252e-16
+}
+{
+  id: 0,
+  parts: 4,
+  facesUsed: 1200,
+  source: 1392,
+  worst: 5.772432504214109e-9
+}
+{
+  id: 0,
+  parts: 3,
+  facesUsed: 720,
+  source: 864,
+  worst: 5.772432504214109e-9
+}
+{
+  id: 0,
+  parts: 4,
+  facesUsed: 1200,
+  source: 1392,
+  worst: 5.772432504214109e-9
+}
+{
+  id: 0,
+  parts: 1,
+  facesUsed: 20,
+  source: 20,
+  worst: 1.1102230246251565e-16
+}
+M3 side coverage 0.8173192649554937 floor clearance 0.08039719045354898
+{
+  id: 1,
+  parts: 9,
+  facesUsed: 2512,
+  source: 2592,
+  worst: 4.440892098500626e-16
+}
+{
+  id: 1,
+  parts: 4,
+  facesUsed: 1104,
+  source: 1296,
+  worst: 6.836110066910095e-9
+}
+{
+  id: 1,
+  parts: 3,
+  facesUsed: 720,
+  source: 864,
+  worst: 6.836110066910095e-9
+}
+{
+  id: 1,
+  parts: 4,
+  facesUsed: 1104,
+  source: 1296,
+  worst: 6.836110066910095e-9
+}
+{
+  id: 1,
+  parts: 1,
+  facesUsed: 20,
+  source: 20,
+  worst: 1.1102230246251565e-16
+}
+Kar98k side coverage 0.8472413805860685 floor clearance 0.04615011336455102
+{
+  id: 2,
+  parts: 5,
+  facesUsed: 1500,
+  source: 1500,
+  worst: 1.1102230246251565e-16
+}
+{
+  id: 2,
+  parts: 5,
+  facesUsed: 1296,
+  source: 1536,
+  worst: 3.105492571431334e-9
+}
+{
+  id: 2,
+  parts: 4,
+  facesUsed: 912,
+  source: 1104,
+  worst: 3.105492571431334e-9
+}
+{
+  id: 2,
+  parts: 5,
+  facesUsed: 1296,
+  source: 1536,
+  worst: 3.105492571431334e-9
+}
+{
+  id: 2,
+  parts: 1,
+  facesUsed: 20,
+  source: 20,
+  worst: 1.1102230246251565e-16
+}
+M1911 relative size 0.1639633672278238 side coverage 0.9229332731481185 row pitch 0.999999985098839
+{
+  id: 3,
+  parts: 5,
+  facesUsed: 1500,
+  source: 1500,
+  worst: 1.9056189071164908e-7
+}
+{
+  id: 3,
+  parts: 4,
+  facesUsed: 1104,
+  source: 1296,
+  worst: 1.622941742107642e-8
+}
+{
+  id: 3,
+  parts: 3,
+  facesUsed: 720,
+  source: 864,
+  worst: 1.622941742107642e-8
+}
+{
+  id: 3,
+  parts: 4,
+  facesUsed: 1104,
+  source: 1296,
+  worst: 1.622941742107642e-8
+}
+{
+  id: 3,
+  parts: 1,
+  facesUsed: 20,
+  source: 20,
+  worst: 1.1102230246251565e-16
+}
+运行 pull-test.mjs
+pull 0 false -0.082 0.004 0.005 0.09139412752368335
+elapsed 23 7
+elapsed 20 7
+pull 0 true -0.082 0.004 0.005 0.09139412752368337
+elapsed 24 7
+elapsed 21 7
+pull 1 false -0.082 0.005 -0.003 0.06657688718094114
+elapsed 31 10
+elapsed 28 10
+pull 1 true -0.082 0.005 -0.001 0.0665768871809411
+elapsed 32 10
+elapsed 29 10
+PASS
+运行 release-test.mjs
+{ id: 0, dust: false, checked: 1296, failed: 0, coasting: 9 }
+{ id: 0, dust: true, checked: 1296, failed: 0, coasting: 9 }
+{ id: 1, dust: false, checked: 1296, failed: 0, coasting: 9 }
+{ id: 1, dust: true, checked: 1296, failed: 0, coasting: 9 }
+运行 retainer-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+{
+  id: 0,
+  rest: 0.0011516948869014151,
+  held: 0.02272462931880151,
+  force: 384.37243148464876,
+  open: 1
+}
+{
+  id: 1,
+  rest: 0.020886762933061367,
+  held: 0.020886820343576536,
+  force: 410.3503011730189,
+  open: 1
+}
+运行 retention-test.mjs
+pass 0 { inserted: -0.0000379876686010418, removed: 1.0000379387946878 }
+pass 1 { inserted: -0.000037938722780900596, removed: 1.0000379387946878 }
+运行 seated-feed-test.mjs
+using deprecated parameters for the initialization function; pass a single object instead
+PASS seated, fed and removed 1 3
+PASS seated, fed and removed 0 4
+运行 ticket-test.mjs
+PASS. Independent counter after detaching, momentum threshold 75 exact, lower, higher, first sample, no retries, blocked, released, manually withdrawn.
+运行 travel-test.mjs
+Reload and drag tested on both models
+运行 tray-geometry-test.mjs
+{
+  id: 0,
+  stock: { angle: -0.46964367594202494, offset: 0.07818450205084651 },
+  thin: { angle: -2.207836020018384, offset: 0.36719154595980885 },
+  opposite: { angle: 0.46964367594202494, offset: -0.07818450205084651 }
+}
+{ id: 0, worst: 2.2739563509954763e-8, diagonal: 7192 }
+{
+  id: 1,
+  stock: { angle: -0.31054833177837604, offset: 0.04700734368499366 },
+  thin: { angle: -1.5140889544462988, offset: 0.22903028078839657 },
+  opposite: { angle: 0.31054833177837604, offset: -0.04700734368499366 }
+}
+{ id: 1, worst: 1.8046149297124003e-8, diagonal: 7094 }
+运行 tray-mesh-test.mjs
+0 { checkedMeshVertices: 6696, mostOverlap: 1.1962852736191465e-8 }
+1 { checkedMeshVertices: 6855, mostOverlap: 9.07924765924939e-9 }
+运行 uncommanded-test.mjs
+pass 0 0.54 [ [ 1, 43, false ] ]
+pass 0 1 [ [ 1, 79, true ] ]
+pass 1 0.54 [ [ 1, 43, false ] ]
+pass 1 1 [ [ 1, 79, true ] ]
+通过 physics

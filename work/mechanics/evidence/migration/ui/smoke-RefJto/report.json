@@ -1,0 +1,110 @@
+{
+  "file": ".\\outputs\\样枪试制室-通用引擎版.html",
+  "hash": "5728a33adabbfd4b6a4a01c4466e1e93c6b0eebb7b0da142073e43372f52dbb6",
+  "assets": [
+    {
+      "id": "C049",
+      "name": "STEN Mk II",
+      "count": 35,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "测力台架，已暂停",
+      "relay": true,
+      "pads": 5
+    },
+    {
+      "id": "C065",
+      "name": "M3",
+      "count": 40,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "测力台架，已暂停",
+      "relay": true,
+      "pads": 5
+    },
+    {
+      "id": "C027",
+      "name": "Kar98k",
+      "count": 53,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "普通手力，已暂停",
+      "relay": false,
+      "pads": 4
+    },
+    {
+      "id": "B055",
+      "name": "M1911",
+      "count": 50,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "普通手力，已暂停",
+      "relay": false,
+      "pads": 4
+    },
+    {
+      "id": "B047",
+      "name": "SMLE Mk III",
+      "count": 58,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "普通手力，已暂停",
+      "relay": false,
+      "pads": 4
+    },
+    {
+      "id": "D074",
+      "name": "GLOCK 17",
+      "count": 30,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "普通手力，已暂停",
+      "relay": false,
+      "pads": 4
+    },
+    {
+      "id": "D164",
+      "name": "P320",
+      "count": 28,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "普通手力，已暂停",
+      "relay": false,
+      "pads": 4
+    },
+    {
+      "id": "D181",
+      "name": "PDP",
+      "count": 39,
+      "speed": "0 m/s",
+      "hold": true,
+      "fire": true,
+      "mode": "普通手力，已暂停",
+      "relay": false,
+      "pads": 4
+    }
+  ],
+  "errors": [],
+  "returnTick": 1,
+  "loading": [
+    "正在装入 M3",
+    "正在装入 Kar98k",
+    "正在装入 M1911",
+    "正在装入 SMLE Mk III",
+    "正在装入 GLOCK 17",
+    "正在装入 P320",
+    "正在装入 PDP",
+    "正在装入 STEN Mk II",
+    "正在重放第 0 步，共 1 步",
+    "正在重放第 1 步，共 1 步"
+  ],
+  "hashAfter": "5728a33adabbfd4b6a4a01c4466e1e93c6b0eebb7b0da142073e43372f52dbb6",
+  "ok": true
+}

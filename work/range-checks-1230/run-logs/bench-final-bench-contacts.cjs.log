@@ -1,0 +1,24 @@
+off-centre drag { peak: 10.233089454589841, contacts: 23, table: true }
+{
+  pair: {
+    step: 42,
+    before: [ 2.8367226123809814, 0 ],
+    after: [ 1.3825613260269165, 1.4353249073028564 ]
+  },
+  rim: {
+    step: 60,
+    y: -0.8838156461715698,
+    table: false,
+    other: false,
+    before: -6.723020553588867,
+    after: 0.11231788992881775
+  },
+  hole: {
+    step: 154,
+    y: -5.46492338180542,
+    table: true,
+    other: false,
+    before: -16.232234954833984,
+    after: 0.228219136595726
+  }
+}

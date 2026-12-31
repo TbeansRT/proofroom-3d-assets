@@ -1,0 +1,1191 @@
+{
+  "chrome": "159.0.8154.113",
+  "id": "965ad9fee54aa7c9b344e46b5e8e994b5d5c924c89c79c02d75c790d95687ba5",
+  "sessions": {
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "debug": false,
+      "buttonHits": 249,
+      "scenes": 12,
+      "releaseRequests": 11,
+      "recordsRequests": 15,
+      "originalEnd": 3016,
+      "min": 137,
+      "first": 58,
+      "steps": [
+        [
+          59,
+          "1 / 1"
+        ],
+        [
+          60,
+          "1 / 1"
+        ],
+        [
+          61,
+          "1 / 1"
+        ],
+        [
+          62,
+          "1 / 1"
+        ],
+        [
+          63,
+          "0 / 1"
+        ]
+      ],
+      "hit": {
+        "on": "shell",
+        "other": "driver",
+        "local": [
+          -0.42099996097385883,
+          0.10499999672174454,
+          -0.11749999970197678
+        ],
+        "speed": 1.7428985078529202,
+        "impulse": 0.9502589702606201
+      },
+      "recordsCompared": [
+        [
+          "long-original",
+          "long-recovered"
+        ],
+        [
+          "energy-local",
+          "energy-partial"
+        ],
+        [
+          "impact-next",
+          "impact-local-next"
+        ],
+        [
+          "interrupted-save",
+          "interrupted-import"
+        ]
+      ],
+      "remaining": 0.005353007387990752,
+      "energyPrediction": 0.005353009259259257,
+      "afterToast": {
+        "text": "",
+        "visible": false,
+        "opacity": "1"
+      }
+    },
+    "small": {
+      "viewport": [
+        320,
+        568
+      ],
+      "debug": false,
+      "buttonHits": 249,
+      "scenes": 12,
+      "releaseRequests": 7,
+      "recordsRequests": 14,
+      "originalEnd": 3034,
+      "min": 155,
+      "first": 58,
+      "steps": [
+        [
+          59,
+          "1 / 1"
+        ],
+        [
+          60,
+          "1 / 1"
+        ],
+        [
+          61,
+          "1 / 1"
+        ],
+        [
+          62,
+          "1 / 1"
+        ],
+        [
+          63,
+          "0 / 1"
+        ]
+      ],
+      "hit": {
+        "on": "shell",
+        "other": "driver",
+        "local": [
+          -0.42099996097385883,
+          0.10499999672174454,
+          -0.11749999970197678
+        ],
+        "speed": 1.7428985078529202,
+        "impulse": 0.9502589702606201
+      },
+      "recordsCompared": [
+        [
+          "long-original",
+          "long-recovered"
+        ],
+        [
+          "energy-local",
+          "energy-partial"
+        ],
+        [
+          "impact-next",
+          "impact-local-next"
+        ],
+        [
+          "interrupted-save",
+          "interrupted-import"
+        ]
+      ],
+      "remaining": 0.005353007387990752,
+      "energyPrediction": 0.005353009259259257,
+      "afterToast": {
+        "text": "",
+        "visible": false,
+        "opacity": "1"
+      }
+    },
+    "touch": {
+      "viewport": [
+        360,
+        640
+      ],
+      "debug": false,
+      "buttonHits": 249,
+      "scenes": 12,
+      "releaseRequests": 7,
+      "recordsRequests": 14,
+      "originalEnd": 3029,
+      "min": 150,
+      "first": 58,
+      "steps": [
+        [
+          59,
+          "1 / 1"
+        ],
+        [
+          60,
+          "1 / 1"
+        ],
+        [
+          61,
+          "1 / 1"
+        ],
+        [
+          62,
+          "1 / 1"
+        ],
+        [
+          63,
+          "0 / 1"
+        ]
+      ],
+      "hit": {
+        "on": "shell",
+        "other": "driver",
+        "local": [
+          -0.42099996097385883,
+          0.10499999672174454,
+          -0.11749999970197678
+        ],
+        "speed": 1.7428985078529202,
+        "impulse": 0.9502589702606201
+      },
+      "recordsCompared": [
+        [
+          "long-original",
+          "long-recovered"
+        ],
+        [
+          "energy-local",
+          "energy-partial"
+        ],
+        [
+          "impact-next",
+          "impact-local-next"
+        ],
+        [
+          "interrupted-save",
+          "interrupted-import"
+        ]
+      ],
+      "remaining": 0.005353007387990752,
+      "energyPrediction": 0.005353009259259257,
+      "afterToast": {
+        "text": "",
+        "visible": false,
+        "opacity": "1"
+      }
+    }
+  },
+  "totalChecks": 81,
+  "totalScreenshots": 92,
+  "suites": {
+    "records.cjs": [
+      31,
+      68
+    ],
+    "offline.cjs": [
+      17,
+      15
+    ],
+    "../author/replay.cjs": [
+      33,
+      9
+    ]
+  },
+  "balance": {
+    "source": [
+      "9b983c4af3589997a6e9a3c8e9fb4ce3802502c96e59b20d26a45231344b98bd",
+      "0a3bd83fc3ae98bcfc4bffa9ab2ba4aa5e92b8c1397d98870942897562e3b7ed"
+    ],
+    "checks": [
+      {
+        "what": "独立 Chrome 上下文离线",
+        "ok": true
+      },
+      {
+        "what": "左右秤盘的质量等于扣孔净体积乘以密度",
+        "ok": true
+      },
+      {
+        "what": "仅受重力和支承作用时初版左低右高",
+        "ok": true
+      },
+      {
+        "what": "编辑器导出的改进版与交付蓝图等价",
+        "ok": true
+      },
+      {
+        "what": "六个实体只改变左盘密度",
+        "ok": true
+      },
+      {
+        "what": "改进前后保持 gravity",
+        "ok": true
+      },
+      {
+        "what": "改进前后保持 links",
+        "ok": true
+      },
+      {
+        "what": "改进前后保持 controls",
+        "ok": true
+      },
+      {
+        "what": "改进版同刻空载近水平且质量相等",
+        "ok": true
+      },
+      {
+        "what": "改进版空载夹具冲量与整组重量乘时间步相差不到千分之一",
+        "ok": true
+      },
+      {
+        "what": "left 真实按钮按下和释放后方向正确",
+        "ok": true
+      },
+      {
+        "what": "right 真实按钮按下和释放后方向正确",
+        "ok": true
+      },
+      {
+        "what": "单独解除左盘后自由落体，右盘仍随横梁摆动",
+        "ok": true
+      },
+      {
+        "what": "解除夹具后首步仅三处铰链仍传力",
+        "ok": true
+      },
+      {
+        "what": "首步四个外放实体速度的纵向分量等于重力乘以时间步",
+        "ok": true
+      },
+      {
+        "what": "未超过对位容差时可原位接合",
+        "ok": true
+      },
+      {
+        "what": "支座下落至真实桌面且无夹具残留",
+        "ok": true
+      },
+      {
+        "what": "逐件能量核算与记录的残差相符",
+        "ok": true
+      },
+      {
+        "what": "失配不会强行接合",
+        "ok": true
+      },
+      {
+        "what": "本机进度恢复落桌和错位事件",
+        "ok": true
+      },
+      {
+        "what": "恢复后第一物理步完全一致",
+        "ok": true
+      },
+      {
+        "what": "独立 Chrome 上下文离线",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 v1-240",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 v2-240",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 press-left",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 press-right",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 free-pan",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 loose",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 attached",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 down",
+        "ok": true
+      },
+      {
+        "what": "新浏览器上下文导入 misaligned",
+        "ok": true
+      },
+      {
+        "what": "独立导入后继续一步与原轨迹一致",
+        "ok": true
+      },
+      {
+        "what": "无外部请求、网页异常或构建漂移",
+        "ok": true
+      }
+    ],
+    "samples": {
+      "v1-start": {
+        "tick": 0,
+        "angle": 0,
+        "left": 1.3810319900512695,
+        "right": 1.2429287433624268,
+        "heightDifference": 0,
+        "stand": [
+          0,
+          0,
+          -0.09000000357627869
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.877901801370127,
+          "work": 0,
+          "kinetic": 0,
+          "potential": 9.877901801370127,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.877901801370127,
+          "lost": 0,
+          "numerical": 0,
+          "unbalanced": 0,
+          "residual": 0
+        }
+      },
+      "v1-240": {
+        "tick": 240,
+        "angle": 0.21189286653790756,
+        "left": 1.3810319900512695,
+        "right": 1.2429287433624268,
+        "heightDifference": 0.30284908413887024,
+        "stand": [
+          -1.0547118733938987e-15,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.877901801370127,
+          "work": 0,
+          "kinetic": 0.14023623409182462,
+          "potential": 9.736824184716994,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.877060418808819,
+          "lost": 0,
+          "numerical": 0.0005530983692740386,
+          "unbalanced": 0.0008413825613082793,
+          "residual": 0.0002882841920342407
+        }
+      },
+      "v2-240": {
+        "tick": 240,
+        "angle": -7.12233736469798e-07,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 6.258487701416016e-07,
+        "stand": [
+          0,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 6.801907124302119e-10,
+          "potential": 9.899942361687947,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.899942362368137,
+          "lost": 0,
+          "numerical": 0.0007489952354961978,
+          "unbalanced": 0.0007715005244044448,
+          "residual": 2.2505288908247073e-05
+        }
+      },
+      "press-left": {
+        "tick": 114,
+        "angle": 0.09838844591389496,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 0.14145246148109436,
+        "stand": [
+          7.216449660063518e-16,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0.08847457494074958,
+          "kinetic": 0.07457866584251249,
+          "potential": 9.913856607279182,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.988435273121695,
+          "lost": 0,
+          "numerical": 0.00047764280757137123,
+          "unbalanced": 0.0007531647115950335,
+          "residual": 0.0002755219040236623
+        }
+      },
+      "press-right": {
+        "tick": 116,
+        "angle": -0.10161055833321213,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": -0.14606589078903198,
+        "stand": [
+          -5.551115123125783e-16,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0.0911486100015247,
+          "kinetic": 0.07632124007841878,
+          "potential": 9.914788110163428,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.991109350241848,
+          "lost": 0,
+          "numerical": 0.000474381451581303,
+          "unbalanced": 0.0007531226522186074,
+          "residual": 0.0002787412006373044
+        }
+      },
+      "free-pan": {
+        "tick": 48,
+        "angle": -0.13138392424220513,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 0.10237808525562286,
+        "stand": [
+          2.842170943040401e-14,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 3.514776122403487,
+          "potential": 6.376501348948933,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.89127747135242,
+          "lost": 0,
+          "numerical": 0.00022712544535783558,
+          "unbalanced": 0.009436391540120326,
+          "residual": 0.00920926609476249
+        }
+      },
+      "loose": {
+        "tick": 1,
+        "angle": 0,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 0,
+        "stand": [
+          -4.597150438101494e-11,
+          -9.578466415405273e-05,
+          -0.09000000357627869
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [
+          {
+            "type": "detach",
+            "id": "mount",
+            "reason": "手动解除"
+          }
+        ],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 0.008897002214336288,
+          "potential": 9.890706419192533,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.89960342140687,
+          "lost": 0,
+          "numerical": -1.557105825368229e-12,
+          "unbalanced": 0.0011104414856717426,
+          "residual": 0.0011104414872288484
+        }
+      },
+      "attached": {
+        "tick": 2,
+        "angle": 1.7785424123498669e-06,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": -1.2814998626708984e-06,
+        "stand": [
+          -1.942890293094024e-15,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin",
+          "mount"
+        ],
+        "changes": [
+          {
+            "type": "attach",
+            "id": "mount"
+          }
+        ],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 5.248335156387203e-05,
+          "potential": 9.900189134769079,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.900241618120642,
+          "lost": 0,
+          "numerical": 0.005595776476138274,
+          "unbalanced": 0.0004722447718989997,
+          "residual": -0.005123531704239274
+        }
+      },
+      "down": {
+        "tick": 104,
+        "angle": 1.320040723261465e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 1.354515552520752e-05,
+        "stand": [
+          -0.00016408212832175195,
+          -0.23864364624023438,
+          -0.03523535281419754
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3098251280954198,
+          "potential": -16.084762840475772,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.774937712380352,
+          "lost": 13.397320336333337,
+          "numerical": 11.207171701942215,
+          "unbalanced": 11.278331238939558,
+          "residual": 0.07115953699734234
+        }
+      },
+      "misaligned": {
+        "tick": 105,
+        "angle": 1.4913815767171193e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 1.5579164028167725e-05,
+        "stand": [
+          -0.0001658564870012924,
+          -0.2387029230594635,
+          -0.03368104249238968
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [
+          {
+            "type": "misaligned",
+            "id": "mount",
+            "offset": 0.23961872330879122,
+            "angle": 0.12127844296892822
+          }
+        ],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3462375002734164,
+          "potential": -16.121513999052592,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.775276498779176,
+          "lost": 13.39732397640762,
+          "numerical": 11.207301220349663,
+          "unbalanced": 11.278666385264096,
+          "residual": 0.07136516491443246
+        }
+      },
+      "next": {
+        "tick": 106,
+        "angle": 1.7855998801197488e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 2.0116567611694336e-05,
+        "stand": [
+          -0.0001610020553926006,
+          -0.23876771330833435,
+          -0.03210627660155296
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3838106926995526,
+          "potential": -16.15931836625742,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.775507673557867,
+          "lost": 13.397356755178748,
+          "numerical": 11.207326794090804,
+          "unbalanced": 11.278864781271658,
+          "residual": 0.07153798718085369
+        }
+      },
+      "local": {
+        "tick": 105,
+        "angle": 1.4913815767171193e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 1.5579164028167725e-05,
+        "stand": [
+          -0.0001658564870012924,
+          -0.2387029230594635,
+          -0.03368104249238968
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [
+          {
+            "type": "misaligned",
+            "id": "mount",
+            "offset": 0.23961872330879122,
+            "angle": 0.12127844296892822
+          }
+        ],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3462375002734164,
+          "potential": -16.121513999052592,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.775276498779176,
+          "lost": 13.39732397640762,
+          "numerical": 11.207301220349663,
+          "unbalanced": 11.278666385264096,
+          "residual": 0.07136516491443246
+        }
+      },
+      "local-next": {
+        "tick": 106,
+        "angle": 1.7855998801197488e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 2.0116567611694336e-05,
+        "stand": [
+          -0.0001610020553926006,
+          -0.23876771330833435,
+          -0.03210627660155296
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3838106926995526,
+          "potential": -16.15931836625742,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.775507673557867,
+          "lost": 13.397356755178748,
+          "numerical": 11.207326794090804,
+          "unbalanced": 11.278864781271658,
+          "residual": 0.07153798718085369
+        }
+      },
+      "other-v1-240": {
+        "tick": 240,
+        "angle": 0.21189286653790756,
+        "left": 1.3810319900512695,
+        "right": 1.2429287433624268,
+        "heightDifference": 0.30284908413887024,
+        "stand": [
+          -1.0547118733938987e-15,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.877901801370127,
+          "work": 0,
+          "kinetic": 0.14023623409182462,
+          "potential": 9.736824184716994,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.877060418808819,
+          "lost": 0,
+          "numerical": 0.0005530983692740386,
+          "unbalanced": 0.0008413825613082793,
+          "residual": 0.0002882841920342407
+        }
+      },
+      "other-v2-240": {
+        "tick": 240,
+        "angle": -7.12233736469798e-07,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 6.258487701416016e-07,
+        "stand": [
+          0,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 6.801907124302119e-10,
+          "potential": 9.899942361687947,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.899942362368137,
+          "lost": 0,
+          "numerical": 0.0007489952354961978,
+          "unbalanced": 0.0007715005244044448,
+          "residual": 2.2505288908247073e-05
+        }
+      },
+      "other-press-left": {
+        "tick": 114,
+        "angle": 0.09838844591389496,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 0.14145246148109436,
+        "stand": [
+          7.216449660063518e-16,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0.08847457494074958,
+          "kinetic": 0.07457866584251249,
+          "potential": 9.913856607279182,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.988435273121695,
+          "lost": 0,
+          "numerical": 0.00047764280757137123,
+          "unbalanced": 0.0007531647115950335,
+          "residual": 0.0002755219040236623
+        }
+      },
+      "other-press-right": {
+        "tick": 116,
+        "angle": -0.10161055833321213,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": -0.14606589078903198,
+        "stand": [
+          -5.551115123125783e-16,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0.0911486100015247,
+          "kinetic": 0.07632124007841878,
+          "potential": 9.914788110163428,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.991109350241848,
+          "lost": 0,
+          "numerical": 0.000474381451581303,
+          "unbalanced": 0.0007531226522186074,
+          "residual": 0.0002787412006373044
+        }
+      },
+      "other-free-pan": {
+        "tick": 48,
+        "angle": -0.13138392424220513,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 0.10237808525562286,
+        "stand": [
+          2.842170943040401e-14,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "mount",
+          "pivot",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 3.514776122403487,
+          "potential": 6.376501348948933,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.89127747135242,
+          "lost": 0,
+          "numerical": 0.00022712544535783558,
+          "unbalanced": 0.009436391540120326,
+          "residual": 0.00920926609476249
+        }
+      },
+      "other-loose": {
+        "tick": 1,
+        "angle": 0,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 0,
+        "stand": [
+          -4.597150438101494e-11,
+          -9.578466415405273e-05,
+          -0.09000000357627869
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [
+          {
+            "type": "detach",
+            "id": "mount",
+            "reason": "手动解除"
+          }
+        ],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 0.008897002214336288,
+          "potential": 9.890706419192533,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.89960342140687,
+          "lost": 0,
+          "numerical": -1.557105825368229e-12,
+          "unbalanced": 0.0011104414856717426,
+          "residual": 0.0011104414872288484
+        }
+      },
+      "other-attached": {
+        "tick": 2,
+        "angle": 1.7785424123498669e-06,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": -1.2814998626708984e-06,
+        "stand": [
+          -1.942890293094024e-15,
+          0,
+          -0.08999998867511749
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin",
+          "mount"
+        ],
+        "changes": [
+          {
+            "type": "attach",
+            "id": "mount"
+          }
+        ],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 5.248335156387203e-05,
+          "potential": 9.900189134769079,
+          "elastic": 0,
+          "remaining": 0,
+          "total": 9.900241618120642,
+          "lost": 0,
+          "numerical": 0.005595776476138274,
+          "unbalanced": 0.0004722447718989997,
+          "residual": -0.005123531704239274
+        }
+      },
+      "other-down": {
+        "tick": 104,
+        "angle": 1.320040723261465e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 1.354515552520752e-05,
+        "stand": [
+          -0.00016408212832175195,
+          -0.23864364624023438,
+          -0.03523535281419754
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3098251280954198,
+          "potential": -16.084762840475772,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.774937712380352,
+          "lost": 13.397320336333337,
+          "numerical": 11.207171701942215,
+          "unbalanced": 11.278331238939558,
+          "residual": 0.07115953699734234
+        }
+      },
+      "other-misaligned": {
+        "tick": 105,
+        "angle": 1.4913815767171193e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 1.5579164028167725e-05,
+        "stand": [
+          -0.0001658564870012924,
+          -0.2387029230594635,
+          -0.03368104249238968
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [
+          {
+            "type": "misaligned",
+            "id": "mount",
+            "offset": 0.23961872330879122,
+            "angle": 0.12127844296892822
+          }
+        ],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3462375002734164,
+          "potential": -16.121513999052592,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.775276498779176,
+          "lost": 13.39732397640762,
+          "numerical": 11.207301220349663,
+          "unbalanced": 11.278666385264096,
+          "residual": 0.07136516491443246
+        }
+      },
+      "other-next": {
+        "tick": 106,
+        "angle": 1.7855998801197488e-05,
+        "left": 1.2429287433624268,
+        "right": 1.2429287433624268,
+        "heightDifference": 2.0116567611694336e-05,
+        "stand": [
+          -0.0001610020553926006,
+          -0.23876771330833435,
+          -0.03210627660155296
+        ],
+        "links": [
+          "pivot",
+          "lpin",
+          "rpin"
+        ],
+        "changes": [],
+        "energy": {
+          "initial": 9.900713862892541,
+          "work": 0,
+          "kinetic": 1.3838106926995526,
+          "potential": -16.15931836625742,
+          "elastic": 0,
+          "remaining": 0,
+          "total": -14.775507673557867,
+          "lost": 13.397356755178748,
+          "numerical": 11.207326794090804,
+          "unbalanced": 11.278864781271658,
+          "residual": 0.07153798718085369
+        }
+      }
+    },
+    "panVolume": 0.006905160000000002,
+    "staticSupport": {
+      "supportedMass": 10.650209903717041,
+      "expectedImpulse": 0.43532732981443406,
+      "mountImpulse": 0.4353274405009454
+    },
+    "budget": [
+      {
+        "tick": 1,
+        "initial": 9.900713862892541,
+        "work": 0,
+        "potential": 9.890706419192531,
+        "kinetic": 0.008897002214336288,
+        "loss": 0,
+        "joints": -1.557105825368229e-12,
+        "contact": 0,
+        "residual": 0.0011104414872307618,
+        "reported": 0.0011104414872288484
+      },
+      {
+        "tick": 2,
+        "initial": 9.900713862892541,
+        "work": 0,
+        "potential": 9.900189134769077,
+        "kinetic": 5.248335156387203e-05,
+        "loss": 0,
+        "joints": 0.005595776476138274,
+        "contact": 0,
+        "residual": -0.005123531704237988,
+        "reported": -0.005123531704239274
+      },
+      {
+        "tick": 104,
+        "initial": 9.900713862892541,
+        "work": 0,
+        "potential": -16.084762840475772,
+        "kinetic": 1.3098251280954198,
+        "loss": 13.397320336333337,
+        "joints": 11.206834609901634,
+        "contact": 0.0003370920405814104,
+        "residual": 0.07115953699734234,
+        "reported": 0.07115953699734234
+      }
+    ]
+  }
+}

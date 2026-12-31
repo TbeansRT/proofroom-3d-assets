@@ -1,0 +1,118 @@
+const {chromium}=require('playwright'),{resolve}=require('path'),{pathToFileURL}=require('url'),assert=require('node:assert/strict')
+const arg=s=>process.argv.includes(s),dev=arg('dev'),inline=arg('inline')
+;(async()=>{
+ const b=await chromium.launch({executablePath:arg('edge')?'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe':'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--enable-unsafe-swiftshader']})
+ const errors=[]
+ const p=await b.newPage({viewport:{width:inline?1024:1366,height:945},offline:!inline})
+ try{
+  p.setDefaultTimeout(15000)
+  p.on('pageerror',e=>{console.log(e.stack?.slice(0,400));errors.push(e.message)})
+  p.on('console',m=>{if(m.type()==='error'){console.log(m.text().slice(0,320));errors.push(m.text())}})
+  await p.goto(pathToFileURL(resolve(inline?'work/range/preview.html':dev?'work/range/debug.html':'outputs/样枪试制室-斯登与M3.html')).href)
+  const f=inline?p.frameLocator('iframe'):p,$=s=>f.locator('#'+s),click=key=>$(key).click(),txt=k=>$(k).textContent()
+  const shot=async n=>{if(dev)await $('proofroom').screenshot({path:'work/range/t-'+n+'.png'})}
+  const inspect=()=>p.evaluate(()=>window.inspectGame()),wait=s=>$('state').filter({hasText:s}).waitFor({state:'visible'})
+  await $('loading').waitFor({state:'hidden'})
+  const pin=i=>f.locator('.pin').nth(i)
+  const fireReady=()=>f.locator('#compare:enabled').waitFor({timeout:4500})
+  const pause=ms=>p.waitForTimeout(ms)
+  const drag=async (target,dx,dy=0,ms=290)=>{
+   await target.waitFor({state:'visible',timeout:4200})
+   const r=await target.boundingBox(),x=r.x+r.width/2,y=r.y+r.height/2
+   await p.mouse.move(x,y);await p.mouse.down();await p.mouse.move(x+dx,y+dy,{steps:8})
+   await pause(ms)
+   if(dev)console.log('drag',dx,(await inspect()).pose.motion.stroke)
+   await p.mouse.up()
+  }
+  const phase=async n=>{if(dev)await $('proofroom').screenshot({path:'work/range/pull-'+n+'.png'})}
+  await click('xray')
+  for(const [i,cap] of [[0,32],[1,30]]){
+   if(i)await click('m3')
+   await click('highDrag')
+   await drag(pin(0),-224);await fireReady()
+   if(!i)await p.keyboard.down('Space')
+   else await click('compare')
+   await wait('动量不足')
+   await pause(590)
+   await p.keyboard.up('Space')
+   const reading=await txt('momentum')
+   console.log(i,reading,await txt('number'))
+   assert.ok(+reading.split(' ')[1]>0&&+reading.split(' ')[1]<75)
+   assert.ok(await $('fire').isEnabled())
+   assert.ok(await $('step3').isDisabled())
+   assert.ok(await $('compare').isDisabled())
+   assert.ok(await $('step5').isDisabled())
+   assert.equal(+await txt('count'),cap)
+   assert.ok((await txt('number')).includes('00 发'))
+   await p.keyboard.down('Space');await pause(270)
+   if(dev){
+    const s=await inspect()
+    assert.ok(s.pose.motion.finger<-.075)
+    assert.equal(s.pose.events,0)
+    assert.equal(s.visual.counter.key,1)
+   }
+   await p.keyboard.up('Space');await wait('动量不足')
+   await click('clean')
+   assert.equal(await txt('momentum'),reading)
+   await click('highDrag')
+   await click('shake');await wait('动量不足')
+   await click('outside');await click('xray')
+   if(dev){
+    const s=await inspect()
+    assert.ok(s.visual.counter.hit&&!s.visual.counter.used)
+    assert.equal(s.pose.loose.length,0)
+    assert.ok(!s.running)
+   }
+   await shot('weak'+i)
+   await click('touch')
+   assert.equal(await $('step2').getAttribute('aria-pressed'),'true')
+   assert.equal(await txt('momentum'),reading)
+   await click('exit')
+   assert.equal(await $('clearFault').count(),0)
+   await drag(pin(0),-18)
+   await pause(830)
+   assert.equal(+await txt('count'),cap)
+   assert.ok(await $('fire').isEnabled())
+   if(dev){
+    const s=await inspect()
+    assert.equal(s.visual.counter.key,1)
+    assert.equal(s.pose.events,0)
+    assert.equal(s.pose.loose.length,0)
+   }
+   if(i)await click('outside')
+   await drag(pin(0),-238,0,370)
+   await wait('未击发弹已抛出')
+   await pause(930)
+   if(i)await click('xray')
+   await shot('exit'+i)
+   assert.equal(+await txt('count'),cap-1)
+   assert.ok(await $('step3').isDisabled())
+   assert.ok(await $('step5').isEnabled())
+   assert.equal(await txt('step4'),'抽弹')
+   assert.ok((await txt('number')).includes('00 发'))
+   if(dev){
+    const s=await inspect()
+    assert.equal(s.pose.events,0)
+    assert.deepEqual(s.pose.loose.map(x=>[x[0],x[3]]),[['round',1]])
+   }
+   for(const j of [2,4,5]){
+    await click('step'+j)
+    assert.equal(await txt('serial'),'虚拟弹 01')
+    assert.equal(+await txt('count'),j===5?cap-1:cap)
+    if(dev&&j<5)assert.equal((await inspect()).visual.counter.key,1)
+   }
+   await click('exit')
+   await click('clean')
+   await fireReady();await click('fire')
+   await wait('试射完成')
+   console.log(i,await txt('momentum'),await txt('number'))
+   assert.ok(+await txt('count')<cap-1)
+   assert.ok(+((await txt('momentum')).split(' ')[1])>=75)
+   await click('step2')
+   await shot('goal'+i)
+   await click('exit')
+  }
+  assert.equal(errors.length,0)
+ }catch(e){await p.screenshot({path:'work/range/err-momentum-'+(inline?'inline':dev?'dev':'file')+'.png',fullPage:true});throw e}
+ finally{await b.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

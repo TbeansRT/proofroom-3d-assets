@@ -1,0 +1,109 @@
+工程 .
+运行 build.cjs --debug
+
+  compiled.js  3.9mb
+
+Done in 96ms
+运行 bench-contacts.cjs
+off-centre drag { peak: 10.330112418805593, contacts: 26, table: true }
+{
+  pair: {
+    step: 42,
+    before: [ 2.8367226123809814, 0 ],
+    after: [ 1.3825613260269165, 1.4353249073028564 ]
+  },
+  rim: {
+    step: 60,
+    y: -0.8838156461715698,
+    table: false,
+    other: false,
+    before: -6.723020553588867,
+    after: 0.11231788992881775
+  },
+  hole: {
+    step: 154,
+    y: -5.46492338180542,
+    table: true,
+    other: false,
+    before: -16.232234954833984,
+    after: 0.228219136595726
+  }
+}
+运行 bench-strip.cjs
+sten {"n":35,"stock":32,"initial":{"residual":[],"bodies":35,"unassigned":[],"ammo":0,"bag":32,"broken":[]},"reloaded":{"residual":[],"bodies":35,"unassigned":[],"ammo":0,"bag":32,"broken":[]},"failed":[],"missing":[],"ms":711}
+m3 {"n":40,"stock":30,"initial":{"residual":[],"bodies":40,"unassigned":[],"ammo":0,"bag":30,"broken":[]},"reloaded":{"residual":[],"bodies":40,"unassigned":[],"ammo":0,"bag":30,"broken":[]},"failed":[],"missing":[],"ms":742}
+kar98k {"n":51,"stock":5,"initial":{"residual":[],"bodies":51,"unassigned":[],"ammo":0,"bag":5,"broken":[]},"reloaded":{"residual":[],"bodies":51,"unassigned":[],"ammo":0,"bag":5,"broken":[]},"failed":[],"missing":[],"ms":885}
+m1911 {"n":50,"stock":7,"initial":{"residual":[],"bodies":50,"unassigned":[],"ammo":0,"bag":7,"broken":[]},"reloaded":{"residual":[],"bodies":50,"unassigned":[],"ammo":0,"bag":7,"broken":[]},"failed":[],"missing":[],"ms":628}
+smle {"n":58,"stock":10,"initial":{"residual":[],"bodies":58,"unassigned":[],"ammo":0,"bag":10,"broken":[]},"reloaded":{"residual":[],"bodies":58,"unassigned":[],"ammo":0,"bag":10,"broken":[]},"failed":[],"missing":[],"ms":675}
+glock17 {"n":30,"stock":17,"initial":{"residual":[],"bodies":30,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"reloaded":{"residual":[],"bodies":30,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"failed":[],"missing":[],"ms":324}
+p320 {"n":28,"stock":17,"initial":{"residual":[],"bodies":28,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"reloaded":{"residual":[],"bodies":28,"unassigned":[],"ammo":0,"bag":17,"broken":[]},"failed":[],"missing":[],"ms":287}
+pdp {"n":39,"stock":18,"initial":{"residual":[],"bodies":39,"unassigned":[],"ammo":0,"bag":18,"broken":[]},"reloaded":{"residual":[],"bodies":39,"unassigned":[],"ammo":0,"bag":18,"broken":[]},"failed":[],"missing":[],"ms":533}
+PASS 331 parts stripped, zero residual meshes or sources, full desk reload
+运行 bench-layout.cjs
+0 overlap cases []
+运行 bench-reassemble.cjs
+sten {"count":35,"left":[],"ammo":32,"before":32,"after":29,"events":3}
+m3 {"count":40,"left":[],"ammo":30,"before":30,"after":28,"events":2}
+kar98k {"count":51,"left":[],"ammo":5,"before":5,"after":4,"events":1}
+m1911 {"count":50,"left":[],"ammo":7,"before":7,"after":6,"events":1}
+smle {"count":58,"left":[],"ammo":10,"before":10,"after":9,"events":1}
+glock17 {"count":30,"left":[],"ammo":17,"before":17,"after":16,"events":1}
+p320 {"count":28,"left":[],"ammo":17,"before":17,"after":16,"events":1}
+pdp {"count":39,"left":[],"ammo":18,"before":18,"after":17,"events":1}
+运行 bench-pack.cjs
+PASS sten E3 32
+PASS m3 E4 30
+PASS kar98k E2 5
+PASS m1911 E2 7
+PASS smle E2 10
+PASS glock17 E2 17
+PASS p320 E3 17
+PASS pdp E3 18
+运行 bench-pack.cjs support
+PASS sten E5 32
+PASS m3 E8 30
+PASS kar98k E4 5
+PASS m1911 E4 7
+PASS smle E4 10
+PASS glock17 E5 17
+PASS p320 E5 17
+PASS pdp E5 18
+运行 bench-pack.cjs foot
+PASS sten B8 32
+PASS m3 B8 30
+PASS kar98k A6 5
+PASS m1911 B6 7
+PASS glock17 C1 17
+PASS p320 C1 17
+PASS pdp C2 18
+运行 bench-save.cjs twins legacy
+PASS 32 loose rigid bodies, identity and bench locations
+PASS 32 loose rigid bodies, identity and bench locations
+PASS 32 loose rigid bodies, identity and bench locations
+PASS separate drafts and counters after last refit or deletion, P2 → P1 → deleted { twins: true, legacy: true, remainingStock: 11 }
+运行 bench-play.cjs sten m3 kar98k m1911 extra
+PASS sten D1 table, pick and drop 2 colliders
+PASS sten refitted Space events 0 -> 2 ammo 32 -> 30
+PASS sten detached Space events 2 -> 3 ammo 30 -> 29
+PASS m3 C5 table, pick and drop 1 colliders
+PASS m3 refitted Space events 0 -> 2 ammo 30 -> 28
+PASS m3 detached Space events 2 -> 3 ammo 28 -> 27
+PASS kar98k C3 table, pick and drop 1 colliders
+PASS kar98k refitted Space events 0 -> 1 ammo 5 -> 4
+PASS kar98k detached Space events 1 -> 2 ammo 4 -> 3
+PASS m1911 C1 table, pick and drop 1 colliders
+PASS m1911 refitted Space events 0 -> 1 ammo 7 -> 6
+PASS m1911 detached Space events 1 -> 2 ammo 6 -> 5
+PASS smle C5 table, pick and drop 1 colliders
+PASS smle refitted Space events 0 -> 1 ammo 10 -> 9
+PASS smle detached Space events 1 -> 2 ammo 9 -> 8
+PASS glock17 D1 table, pick and drop 1 colliders
+PASS glock17 refitted Space events 0 -> 1 ammo 17 -> 16
+PASS glock17 detached Space events 1 -> 2 ammo 16 -> 15
+PASS p320 D1 table, pick and drop 1 colliders
+PASS p320 refitted Space events 0 -> 1 ammo 17 -> 16
+PASS p320 detached Space events 1 -> 2 ammo 16 -> 15
+PASS pdp D1 table, pick and drop 1 colliders
+PASS pdp refitted Space events 0 -> 1 ammo 18 -> 17
+PASS pdp detached Space events 1 -> 2 ammo 17 -> 16
+通过 bench

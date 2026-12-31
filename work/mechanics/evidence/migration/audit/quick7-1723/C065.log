@@ -1,0 +1,11 @@
+{"stage":"read","ms":130.0299,"data":"C065"}
+{"stage":"state","ms":467.5563,"data":{"tick":0,"changes":[],"parts":101,"links":77}}
+{"stage":"release","ms":474.3468,"data":["joint-A1-A2","joint-A1-A5","joint-A4-B4","joint-E5-E2","joint-E1-E2"]}
+{"stage":"state","ms":609.0712,"data":{"tick":1,"changes":[{"type":"detach","id":"joint-A1-A2","reason":"手动解除"},{"type":"detach","id":"joint-A1-A5","reason":"手动解除"},{"type":"detach","id":"joint-A4-B4","reason":"手动解除"},{"type":"detach","id":"joint-E5-E2","reason":"手动解除"},{"type":"detach","id":"joint-E1-E2","reason":"手动解除"}],"parts":101,"links":72}}
+{"stage":"replayed","ms":889.382,"data":1}
+{"stage":"refit","ms":889.4874,"data":["joint-A1-A2","joint-A1-A5","joint-A4-B4","joint-E5-E2","joint-E1-E2"]}
+{"stage":"state","ms":985.5756,"data":{"tick":2,"changes":[{"type":"attach","id":"joint-A1-A2"},{"type":"attach","id":"joint-A1-A5"},{"type":"attach","id":"joint-A4-B4"},{"type":"attach","id":"joint-E5-E2"},{"type":"attach","id":"joint-E1-E2"}],"parts":101,"links":77}}
+{"stage":"refitCold","ms":989.9388,"data":["joint-A1-A2","joint-A1-A5","joint-A4-B4","joint-E5-E2","joint-E1-E2"]}
+{"stage":"state","ms":1121.7264,"data":{"tick":2,"changes":[{"type":"attach","id":"joint-A1-A2"},{"type":"attach","id":"joint-A1-A5"},{"type":"attach","id":"joint-A4-B4"},{"type":"attach","id":"joint-E5-E2"},{"type":"attach","id":"joint-E1-E2"}],"parts":101,"links":77}}
+
+{"id":"C065","parts":101,"mounts":40,"links":77,"restored":{"F":["joint-A1-A2"],"R":["joint-A1-A5"],"T":["joint-A4-B4"],"S":["joint-E5-E2","joint-E1-E2"]},"cold":true,"ticks":2}

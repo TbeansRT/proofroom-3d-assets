@@ -1,0 +1,3255 @@
+[
+  {
+    "test": "R1-motion-1",
+    "base": {
+      "count": 241,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 2.30449531954946e-05,
+        "tick": 175
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.13591435551643372
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.438785710323417,
+      "maxResidual": 0.019230673618304283
+    },
+    "half": {
+      "count": 481,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 7.200635991466697e-06,
+        "tick": 57
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.0020833334419876337,
+          "normalImpulse": 0.0673995167016983
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.4421654461280475,
+      "maxResidual": 0.003734078362429602
+    },
+    "maxPosition": 8.055752794825744e-05,
+    "maxKey": [
+      478,
+      "idlerCap"
+    ],
+    "endPosition": 6.641406565469651e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R1-motion-2",
+    "base": {
+      "count": 241,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 5.655635322909802e-05,
+        "tick": 142
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.13548268377780914
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.434384972362463,
+      "maxResidual": 0.018252110763649805
+    },
+    "half": {
+      "count": 481,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 7.3176865953428205e-06,
+        "tick": 57
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.0020833334419876337,
+          "normalImpulse": 0.0667639672756195
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.4388518315695045,
+      "maxResidual": 0.00341662996019175
+    },
+    "maxPosition": 8.699244876204336e-05,
+    "maxKey": [
+      230,
+      "idlerCap"
+    ],
+    "endPosition": 7.015083473677086e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R1-motion-3",
+    "base": {
+      "count": 241,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 2.8321428544586524e-05,
+        "tick": 49
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.1355493664741516
+        }
+      },
+      "operations": [],
+      "peakEnergy": 6.571312720291015,
+      "maxResidual": 0.012465616622348664
+    },
+    "half": {
+      "count": 481,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 1.748361682984978e-05,
+        "tick": 100
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.0020833334419876337,
+          "normalImpulse": 0.06821689754724503
+        }
+      },
+      "operations": [],
+      "peakEnergy": 6.555887961832899,
+      "maxResidual": 0.004828375895584342
+    },
+    "maxPosition": 8.988926213116117e-05,
+    "maxKey": [
+      470,
+      "idlerCap"
+    ],
+    "endPosition": 1.1053196370816767e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R1-motion-4",
+    "base": {
+      "count": 241,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          1,
+          "detach",
+          "preload"
+        ]
+      ],
+      "peakEnergy": 7.10133336521891,
+      "maxResidual": 0.0012551419362713534
+    },
+    "half": {
+      "count": 481,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          1,
+          "detach",
+          "preload"
+        ]
+      ],
+      "peakEnergy": 7.10162070034491,
+      "maxResidual": 0.0014845875073059012
+    },
+    "maxPosition": 3.0444036160781765e-05,
+    "maxKey": [
+      4,
+      "idlerCap"
+    ],
+    "endPosition": 2.5463699662325147e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R1-board-1",
+    "base": {
+      "count": 251,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 2.30449531954946e-05,
+        "tick": 175
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.13591435551643372
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.8092541656688885,
+      "maxResidual": 0.019230673618304283
+    },
+    "half": {
+      "count": 501,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 7.200635991466697e-06,
+        "tick": 57
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.0020833334419876337,
+          "normalImpulse": 0.0673995167016983
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.8222093304088816,
+      "maxResidual": 0.004132940271144005
+    },
+    "maxPosition": 8.055752794825744e-05,
+    "maxKey": [
+      478,
+      "idlerCap"
+    ],
+    "endPosition": 4.02594195116963e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R1-board-2",
+    "base": {
+      "count": 251,
+      "max": {
+        "key": "[\"driveFace\",\"stopPlate\"]",
+        "depth": 5.449894888442941e-05,
+        "tick": 141
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.13591435551643372
+        },
+        "[\"driveFace\",\"stopPlate\"]": {
+          "tick": 141,
+          "sub": 2,
+          "at": 0.5842374381512249,
+          "h": 0.0002885042631532997,
+          "normalImpulse": 6.921475887298584
+        }
+      },
+      "operations": [],
+      "peakEnergy": 1.5631823816316779,
+      "maxResidual": 0.009501123244773816
+    },
+    "half": {
+      "count": 501,
+      "max": {
+        "key": "[\"driveFace\",\"stopPlate\"]",
+        "depth": 5.078074536868371e-05,
+        "tick": 281
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.0020833334419876337,
+          "normalImpulse": 0.0673995167016983
+        },
+        "[\"driveFace\",\"stopPlate\"]": {
+          "tick": 281,
+          "sub": 2,
+          "at": 0.5841207062379302,
+          "h": 0.00023511536710429937,
+          "normalImpulse": 6.544317722320557
+        }
+      },
+      "operations": [],
+      "peakEnergy": 1.5538552782145367,
+      "maxResidual": 0.0021000704965629113
+    },
+    "maxPosition": 5.4655184596222095e-05,
+    "maxKey": [
+      188,
+      "idlerCap"
+    ],
+    "endPosition": 2.758392359819661e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R1-hands-1",
+    "base": {
+      "count": 186,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 9.918610885506496e-06,
+        "tick": 69
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.13591435551643372
+        }
+      },
+      "operations": [],
+      "peakEnergy": 13.719401703259832,
+      "maxResidual": 0.03177757985499394
+    },
+    "half": {
+      "count": 371,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 7.200635991466697e-06,
+        "tick": 57
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.0020833334419876337,
+          "normalImpulse": 0.0673995167016983
+        }
+      },
+      "operations": [],
+      "peakEnergy": 13.606263106128923,
+      "maxResidual": 0.013888942587383074
+    },
+    "maxPosition": 0.00026046370167700925,
+    "maxKey": [
+      292,
+      "idlerCap"
+    ],
+    "endPosition": 3.99050047303775e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R1-hands-2",
+    "base": {
+      "count": 186,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 9.918610885506496e-06,
+        "tick": 69
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.13591435551643372
+        }
+      },
+      "operations": [],
+      "peakEnergy": 13.719401703259832,
+      "maxResidual": 0.03177757985499394
+    },
+    "half": {
+      "count": 371,
+      "max": {
+        "key": "[\"drive\",\"idler\"]",
+        "depth": 7.200635991466697e-06,
+        "tick": 57
+      },
+      "first": {
+        "[\"drive\",\"idler\"]": {
+          "tick": 1,
+          "sub": 0,
+          "at": 0,
+          "h": 0.0020833334419876337,
+          "normalImpulse": 0.0673995167016983
+        }
+      },
+      "operations": [],
+      "peakEnergy": 13.606263106128923,
+      "maxResidual": 0.013888942587383074
+    },
+    "maxPosition": 0.00026046370167700925,
+    "maxKey": [
+      292,
+      "idlerCap"
+    ],
+    "endPosition": 3.99050047303775e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-motion-1",
+    "base": {
+      "count": 301,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 87.6808185727773,
+      "maxResidual": 0.026815562401402163
+    },
+    "half": {
+      "count": 601,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 87.82574949759189,
+      "maxResidual": 0.017336033805291473
+    },
+    "maxPosition": 0.0002388632383848647,
+    "maxKey": [
+      600,
+      "wrist"
+    ],
+    "endPosition": 0.0002388632383848647,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-motion-2",
+    "base": {
+      "count": 301,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 85.85314454394239,
+      "maxResidual": 0.027418977220638227
+    },
+    "half": {
+      "count": 601,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 85.9713127655588,
+      "maxResidual": 0.013852225807576252
+    },
+    "maxPosition": 0.00021207447864556958,
+    "maxKey": [
+      318,
+      "wrist"
+    ],
+    "endPosition": 0.00016644960118590777,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-motion-3",
+    "base": {
+      "count": 56,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 4.363860573035208,
+      "maxResidual": 0.0011073370075824396
+    },
+    "half": {
+      "count": 111,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 4.363880979554027,
+      "maxResidual": 0.0005853852933112031
+    },
+    "maxPosition": 8.144095748879045e-05,
+    "maxKey": [
+      110,
+      "wrist"
+    ],
+    "endPosition": 8.144095748879045e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-motion-4",
+    "base": {
+      "count": 56,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 4.599465993496671,
+      "maxResidual": 0.001247685993569667
+    },
+    "half": {
+      "count": 111,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 4.599493782601096,
+      "maxResidual": 0.0006137141805167962
+    },
+    "maxPosition": 8.183717727661133e-05,
+    "maxKey": [
+      110,
+      "slider"
+    ],
+    "endPosition": 8.183717727661133e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-motion-5",
+    "base": {
+      "count": 301,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          1,
+          "detach",
+          "pin"
+        ],
+        [
+          1,
+          "detach",
+          "eccentric"
+        ]
+      ],
+      "peakEnergy": 400.46964845122136,
+      "maxResidual": 0.11734373815230952
+    },
+    "half": {
+      "count": 601,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          1,
+          "detach",
+          "pin"
+        ],
+        [
+          1,
+          "detach",
+          "eccentric"
+        ]
+      ],
+      "peakEnergy": 400.5120101364301,
+      "maxResidual": 0.032152489473056205
+    },
+    "maxPosition": 0.0013780593884960592,
+    "maxKey": [
+      600,
+      "wrist"
+    ],
+    "endPosition": 0.0013780593884960592,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-board-1",
+    "base": {
+      "count": 251,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 66.9982228624586,
+      "maxResidual": 0.026815562401402163
+    },
+    "half": {
+      "count": 501,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 67.06774530950473,
+      "maxResidual": 0.01723022125660803
+    },
+    "maxPosition": 0.00022191990344599526,
+    "maxKey": [
+      330,
+      "wrist"
+    ],
+    "endPosition": 0.00011286046330985665,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-board-2",
+    "base": {
+      "count": 251,
+      "max": {
+        "key": "[\"slider\",\"stopPlate\"]",
+        "depth": 3.771451156353578e-05,
+        "tick": 82
+      },
+      "first": {
+        "[\"slider\",\"stopPlate\"]": {
+          "tick": 81,
+          "sub": 1,
+          "at": 0.3373462518987556,
+          "h": 0.00015374824579339474,
+          "normalImpulse": 18.53868865966797
+        }
+      },
+      "operations": [],
+      "peakEnergy": 5.463982905747859,
+      "maxResidual": 0.0050353443272497245
+    },
+    "half": {
+      "count": 501,
+      "max": {
+        "key": "[\"slider\",\"stopPlate\"]",
+        "depth": 2.6278346922481433e-05,
+        "tick": 228
+      },
+      "first": {
+        "[\"slider\",\"stopPlate\"]": {
+          "tick": 162,
+          "sub": 1,
+          "at": 0.3374628738655398,
+          "h": 3.7126217648619786e-05,
+          "normalImpulse": 17.09636116027832
+        }
+      },
+      "operations": [],
+      "peakEnergy": 5.54177108557016,
+      "maxResidual": 0.003297501807874248
+    },
+    "maxPosition": 9.673074069157375e-05,
+    "maxKey": [
+      168,
+      "wrist"
+    ],
+    "endPosition": 9.197252119977204e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-hands-1",
+    "base": {
+      "count": 186,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.8130624725260218,
+      "maxResidual": 0.0005908437712163216
+    },
+    "half": {
+      "count": 371,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.8130522536225948,
+      "maxResidual": 0.0003299185183582342
+    },
+    "maxPosition": 0.0006787085372884633,
+    "maxKey": [
+      370,
+      "wrist"
+    ],
+    "endPosition": 0.0006787085372884633,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R2-hands-2",
+    "base": {
+      "count": 186,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.8130624725260218,
+      "maxResidual": 0.0005908437712163216
+    },
+    "half": {
+      "count": 371,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.8130522536225948,
+      "maxResidual": 0.0003299185183582342
+    },
+    "maxPosition": 0.0006787085372884633,
+    "maxKey": [
+      370,
+      "wrist"
+    ],
+    "endPosition": 0.0006787085372884633,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R3-motion-1",
+    "base": {
+      "count": 1006,
+      "max": {
+        "key": "[\"bolt\",\"catch\"]",
+        "depth": 2.7790870262833778e-06,
+        "tick": 834
+      },
+      "first": {
+        "[\"bolt\",\"catch\"]": {
+          "tick": 35,
+          "sub": 1,
+          "at": 0.14398808527427415,
+          "h": 0.00184524804353714,
+          "normalImpulse": 1.5943102836608887
+        }
+      },
+      "operations": [],
+      "peakEnergy": 7.188757156379185,
+      "maxResidual": 0.06641846787673644
+    },
+    "half": {
+      "count": 2011,
+      "max": {
+        "key": "[\"bolt\",\"catch\"]",
+        "depth": 6.675774955056113e-08,
+        "tick": 1689
+      },
+      "first": {
+        "[\"bolt\",\"catch\"]": {
+          "tick": 70,
+          "sub": 1,
+          "at": 0.1440579868329223,
+          "h": 0.0017753464635461569,
+          "normalImpulse": 1.5952833890914917
+        }
+      },
+      "operations": [],
+      "peakEnergy": 7.198526637153084,
+      "maxResidual": 0.03448087284640631
+    },
+    "maxPosition": 0.0001741945743560791,
+    "maxKey": [
+      490,
+      "bolt"
+    ],
+    "endPosition": 2.958353555776165e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R3-motion-2",
+    "base": {
+      "count": 1006,
+      "max": {
+        "key": "[\"bolt\",\"catch\"]",
+        "depth": 1.430511474609375e-06,
+        "tick": 35
+      },
+      "first": {
+        "[\"bolt\",\"catch\"]": {
+          "tick": 35,
+          "sub": 1,
+          "at": 0.14398808527427415,
+          "h": 0.00184524804353714,
+          "normalImpulse": 1.5943102836608887
+        }
+      },
+      "operations": [
+        [
+          721,
+          "detach",
+          "return"
+        ]
+      ],
+      "peakEnergy": 5.3451732002755294,
+      "maxResidual": 0.03803235826832445
+    },
+    "half": {
+      "count": 2011,
+      "max": {
+        "key": "[\"bolt\",\"catch\"]",
+        "depth": 1.993255782650749e-09,
+        "tick": 73
+      },
+      "first": {
+        "[\"bolt\",\"catch\"]": {
+          "tick": 70,
+          "sub": 1,
+          "at": 0.1440579868329223,
+          "h": 0.0017753464635461569,
+          "normalImpulse": 1.5952833890914917
+        }
+      },
+      "operations": [
+        [
+          1441,
+          "detach",
+          "return"
+        ]
+      ],
+      "peakEnergy": 5.352726490663748,
+      "maxResidual": 0.01965907150166378
+    },
+    "maxPosition": 0.0001741945743560791,
+    "maxKey": [
+      490,
+      "bolt"
+    ],
+    "endPosition": 8.778707494113312e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R3-motion-3",
+    "base": {
+      "count": 1006,
+      "max": {
+        "key": "[\"bolt\",\"catch\"]",
+        "depth": 1.430511474609375e-06,
+        "tick": 35
+      },
+      "first": {
+        "[\"bolt\",\"catch\"]": {
+          "tick": 35,
+          "sub": 1,
+          "at": 0.14398808527427415,
+          "h": 0.00184524804353714,
+          "normalImpulse": 1.5943102836608887
+        }
+      },
+      "operations": [
+        [
+          721,
+          "detach",
+          "base"
+        ]
+      ],
+      "peakEnergy": 20.32765311893094,
+      "maxResidual": 0.10198168607185255
+    },
+    "half": {
+      "count": 2011,
+      "max": {
+        "key": "[\"bolt\",\"catch\"]",
+        "depth": 1.993255782650749e-09,
+        "tick": 73
+      },
+      "first": {
+        "[\"bolt\",\"catch\"]": {
+          "tick": 70,
+          "sub": 1,
+          "at": 0.1440579868329223,
+          "h": 0.0017753464635461569,
+          "normalImpulse": 1.5952833890914917
+        }
+      },
+      "operations": [
+        [
+          1441,
+          "detach",
+          "base"
+        ]
+      ],
+      "peakEnergy": 20.33767455291048,
+      "maxResidual": 0.052443431556249406
+    },
+    "maxPosition": 0.000632374171490608,
+    "maxKey": [
+      2010,
+      "support"
+    ],
+    "endPosition": 0.000632374171490608,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R3-board-1",
+    "base": {
+      "count": 251,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 5.100791964951608,
+      "maxResidual": 0.03513579875390577
+    },
+    "half": {
+      "count": 501,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 5.107934419177732,
+      "maxResidual": 0.018308873366301534
+    },
+    "maxPosition": 0.0001701563596725464,
+    "maxKey": [
+      352,
+      "bolt"
+    ],
+    "endPosition": 6.902217864990234e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R3-board-2",
+    "base": {
+      "count": 251,
+      "max": {
+        "key": "[\"bolt\",\"stopPlate\"]",
+        "depth": 2.5254132197005674e-05,
+        "tick": 172
+      },
+      "first": {
+        "[\"bolt\",\"stopPlate\"]": {
+          "tick": 83,
+          "sub": 1,
+          "at": 0.3453134085206936,
+          "h": 0.0005199247389100492,
+          "normalImpulse": 12.792074203491211
+        }
+      },
+      "operations": [],
+      "peakEnergy": 5.100791964951608,
+      "maxResidual": 0.01869039160107018
+    },
+    "half": {
+      "count": 501,
+      "max": {
+        "key": "[\"bolt\",\"stopPlate\"]",
+        "depth": 2.5132050723186694e-05,
+        "tick": 386
+      },
+      "first": {
+        "[\"bolt\",\"stopPlate\"]": {
+          "tick": 166,
+          "sub": 1,
+          "at": 0.34530037525109947,
+          "h": 0.0005329581326805055,
+          "normalImpulse": 12.800442695617676
+        }
+      },
+      "operations": [],
+      "peakEnergy": 5.107934419177732,
+      "maxResidual": 0.020624426411093952
+    },
+    "maxPosition": 5.310746053309873e-05,
+    "maxKey": [
+      70,
+      "button"
+    ],
+    "endPosition": 2.72813608339005e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R3-hands-1",
+    "base": {
+      "count": 186,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 3.91140765045834,
+      "maxResidual": 0.012834459283864057
+    },
+    "half": {
+      "count": 371,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 3.9163607735300587,
+      "maxResidual": 0.006382434354782945
+    },
+    "maxPosition": 9.53110562109851e-05,
+    "maxKey": [
+      290,
+      "button"
+    ],
+    "endPosition": 5.289905546976307e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R3-hands-2",
+    "base": {
+      "count": 186,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 3.91140765045834,
+      "maxResidual": 0.012834459283864057
+    },
+    "half": {
+      "count": 371,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 3.9163607735300587,
+      "maxResidual": 0.006382434354782945
+    },
+    "maxPosition": 9.53110562109851e-05,
+    "maxKey": [
+      290,
+      "button"
+    ],
+    "endPosition": 5.289905546976307e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R4-motion-1",
+    "base": {
+      "count": 361,
+      "max": {
+        "key": "[\"middle\",\"output\"]",
+        "depth": 0.000764163676649332,
+        "tick": 354
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 8,
+          "sub": 0,
+          "at": 0.029166666666666667,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.26799511909484863
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.061624399137993655,
+          "h": 0.0008756007882766426,
+          "normalImpulse": 0.2657373547554016
+        }
+      },
+      "operations": [],
+      "peakEnergy": 7.754214548959906,
+      "maxResidual": 0.012732123911938807
+    },
+    "half": {
+      "count": 721,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.00010743559687398374,
+        "tick": 508
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.02946585587730321,
+          "h": 0.0017841440858319402,
+          "normalImpulse": 0.28729450702667236
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 30,
+          "sub": 1,
+          "at": 0.0624152017912517,
+          "h": 8.47981427796185e-05,
+          "normalImpulse": 0.2491525411605835
+        }
+      },
+      "operations": [],
+      "peakEnergy": 7.739085447111431,
+      "maxResidual": 0.00620706613071869
+    },
+    "maxPosition": 5.815304663098776e-06,
+    "maxKey": [
+      682,
+      "inputCap"
+    ],
+    "endPosition": 5.126995571469838e-07,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R4-motion-2",
+    "base": {
+      "count": 361,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.000278655206784606,
+        "tick": 340
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 8,
+          "sub": 0,
+          "at": 0.029166666666666667,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.12686209380626678
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.06168952768978973,
+          "h": 0.0008104724111035466,
+          "normalImpulse": 0.26403704285621643
+        }
+      },
+      "operations": [],
+      "peakEnergy": 7.7410345274088685,
+      "maxResidual": 0.013509436433782229
+    },
+    "half": {
+      "count": 721,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.00011946797894779593,
+        "tick": 570
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.029465721708644803,
+          "h": 0.0017842783126980066,
+          "normalImpulse": 0.15041162073612213
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 30,
+          "sub": 1,
+          "at": 0.06151329375958691,
+          "h": 0.0009867062326520681,
+          "normalImpulse": 0.26846665143966675
+        }
+      },
+      "operations": [],
+      "peakEnergy": 7.768368838690712,
+      "maxResidual": 0.007306158880658758
+    },
+    "maxPosition": 4.670334850112556e-06,
+    "maxKey": [
+      630,
+      "input"
+    ],
+    "endPosition": 5.912141176622754e-07,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R4-motion-3",
+    "base": {
+      "count": 361,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 5.097956091049127e-05,
+        "tick": 116
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 8,
+          "sub": 0,
+          "at": 0.029166666666666667,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.26799511909484863
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.061624399137993655,
+          "h": 0.0008756007882766426,
+          "normalImpulse": 0.2657373547554016
+        }
+      },
+      "operations": [
+        [
+          181,
+          "detach",
+          "middleBearing"
+        ]
+      ],
+      "peakEnergy": 282.6666458547233,
+      "maxResidual": 0.17529082750137182
+    },
+    "half": {
+      "count": 721,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 1.860609154391568e-05,
+        "tick": 117
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.02946585587730321,
+          "h": 0.0017841440858319402,
+          "normalImpulse": 0.28729450702667236
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 30,
+          "sub": 1,
+          "at": 0.0624152017912517,
+          "h": 8.47981427796185e-05,
+          "normalImpulse": 0.2491525411605835
+        }
+      },
+      "operations": [
+        [
+          361,
+          "detach",
+          "middleBearing"
+        ]
+      ],
+      "peakEnergy": 283.4279095119506,
+      "maxResidual": 0.07511657346963996
+    },
+    "maxPosition": 0.006469135228302148,
+    "maxKey": [
+      720,
+      "middle"
+    ],
+    "endPosition": 0.006469135228302148,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R4-board-1",
+    "base": {
+      "count": 251,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.00016022371710278094,
+        "tick": 218
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 8,
+          "sub": 0,
+          "at": 0.029166666666666667,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.26799511909484863
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.061624399137993655,
+          "h": 0.0008756007882766426,
+          "normalImpulse": 0.2657373547554016
+        }
+      },
+      "operations": [],
+      "peakEnergy": 3.766842795250984,
+      "maxResidual": 0.005305266935120279
+    },
+    "half": {
+      "count": 501,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 8.286946103908122e-05,
+        "tick": 436
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.02946585587730321,
+          "h": 0.0017841440858319402,
+          "normalImpulse": 0.28729450702667236
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 30,
+          "sub": 1,
+          "at": 0.0624152017912517,
+          "h": 8.47981427796185e-05,
+          "normalImpulse": 0.2491525411605835
+        }
+      },
+      "operations": [],
+      "peakEnergy": 3.758894450153553,
+      "maxResidual": 0.0021423053786818885
+    },
+    "maxPosition": 4.904200075384822e-06,
+    "maxKey": [
+      474,
+      "inputCap"
+    ],
+    "endPosition": 2.3381503047118944e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R4-board-2",
+    "base": {
+      "count": 251,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.0004343161708675325,
+        "tick": 129
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 8,
+          "sub": 0,
+          "at": 0.029166666666666667,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.26799511909484863
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.061624399137993655,
+          "h": 0.0008756007882766426,
+          "normalImpulse": 0.2657373547554016
+        },
+        "[\"input\",\"stopPlate\"]": {
+          "tick": 127,
+          "sub": 0,
+          "at": 0.525,
+          "h": 0.0020886885467916727,
+          "normalImpulse": 3.4546995162963867
+        }
+      },
+      "operations": [],
+      "peakEnergy": 0.9567902654529199,
+      "maxResidual": 0.006871315487959162
+    },
+    "half": {
+      "count": 501,
+      "max": {
+        "key": "[\"input\",\"stopPlate\"]",
+        "depth": 2.604637666081544e-05,
+        "tick": 294
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.02946585587730321,
+          "h": 0.0017841440858319402,
+          "normalImpulse": 0.28729450702667236
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 30,
+          "sub": 1,
+          "at": 0.0624152017912517,
+          "h": 8.47981427796185e-05,
+          "normalImpulse": 0.2491525411605835
+        },
+        "[\"input\",\"stopPlate\"]": {
+          "tick": 253,
+          "sub": 3,
+          "at": 0.5265471547667403,
+          "h": 0.0005361786461435258,
+          "normalImpulse": 2.8701953887939453
+        }
+      },
+      "operations": [],
+      "peakEnergy": 0.9513031288217101,
+      "maxResidual": 0.0012641815658240296
+    },
+    "maxPosition": 1.2939493050709687e-05,
+    "maxKey": [
+      258,
+      "inputCap"
+    ],
+    "endPosition": 3.5599662750992112e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R4-hands-1",
+    "base": {
+      "count": 186,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.00035409419797360897,
+        "tick": 100
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 8,
+          "sub": 0,
+          "at": 0.029166666666666667,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.26799511909484863
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.061624399137993655,
+          "h": 0.0008756007882766426,
+          "normalImpulse": 0.2657373547554016
+        }
+      },
+      "operations": [],
+      "peakEnergy": 9.81835208964199,
+      "maxResidual": 0.027987207723553606
+    },
+    "half": {
+      "count": 371,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.00010205888247583061,
+        "tick": 199
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.02946585587730321,
+          "h": 0.0017841440858319402,
+          "normalImpulse": 0.28729450702667236
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 30,
+          "sub": 1,
+          "at": 0.0624152017912517,
+          "h": 8.47981427796185e-05,
+          "normalImpulse": 0.2491525411605835
+        }
+      },
+      "operations": [],
+      "peakEnergy": 9.750175423206647,
+      "maxResidual": 0.014436181291247727
+    },
+    "maxPosition": 1.2246976453986174e-05,
+    "maxKey": [
+      158,
+      "inputCap"
+    ],
+    "endPosition": 2.2249418213164486e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R4-hands-2",
+    "base": {
+      "count": 186,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.00035409419797360897,
+        "tick": 100
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 8,
+          "sub": 0,
+          "at": 0.029166666666666667,
+          "h": 0.004166666883975267,
+          "normalImpulse": 0.26799511909484863
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.061624399137993655,
+          "h": 0.0008756007882766426,
+          "normalImpulse": 0.2657373547554016
+        }
+      },
+      "operations": [],
+      "peakEnergy": 9.81835208964199,
+      "maxResidual": 0.027987207723553606
+    },
+    "half": {
+      "count": 371,
+      "max": {
+        "key": "[\"input\",\"middle\"]",
+        "depth": 0.00010205888247583061,
+        "tick": 199
+      },
+      "first": {
+        "[\"input\",\"middle\"]": {
+          "tick": 15,
+          "sub": 1,
+          "at": 0.02946585587730321,
+          "h": 0.0017841440858319402,
+          "normalImpulse": 0.28729450702667236
+        },
+        "[\"middle\",\"output\"]": {
+          "tick": 30,
+          "sub": 1,
+          "at": 0.0624152017912517,
+          "h": 8.47981427796185e-05,
+          "normalImpulse": 0.2491525411605835
+        }
+      },
+      "operations": [],
+      "peakEnergy": 9.750175423206647,
+      "maxResidual": 0.014436181291247727
+    },
+    "maxPosition": 1.2246976453986174e-05,
+    "maxKey": [
+      158,
+      "inputCap"
+    ],
+    "endPosition": 2.2249418213164486e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R5-motion-1",
+    "base": {
+      "count": 1121,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.125509906871199,
+      "maxResidual": 0.001714308368256973
+    },
+    "half": {
+      "count": 2241,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.126047006684324,
+      "maxResidual": 0.0007653300844009807
+    },
+    "maxPosition": 0.00029952757443713155,
+    "maxKey": [
+      2114,
+      "bob"
+    ],
+    "endPosition": 0.00011482713861846944,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R5-motion-2",
+    "base": {
+      "count": 241,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          1,
+          "detach",
+          "winder"
+        ]
+      ],
+      "peakEnergy": 4.6086790107193936e-10,
+      "maxResidual": 0.00069947697045058
+    },
+    "half": {
+      "count": 481,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          1,
+          "detach",
+          "winder"
+        ]
+      ],
+      "peakEnergy": 2.150867337000469e-09,
+      "maxResidual": 0.0007008651021934674
+    },
+    "maxPosition": 5.018153122576762e-06,
+    "maxKey": [
+      2,
+      "bob"
+    ],
+    "endPosition": 4.866546829884352e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R5-motion-3",
+    "base": {
+      "count": 306,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          181,
+          "detach",
+          "caseSeat"
+        ]
+      ],
+      "peakEnergy": 477.7669666755836,
+      "maxResidual": 0.4729110461267258
+    },
+    "half": {
+      "count": 611,
+      "max": null,
+      "first": {},
+      "operations": [
+        [
+          361,
+          "detach",
+          "caseSeat"
+        ]
+      ],
+      "peakEnergy": 477.7849399338641,
+      "maxResidual": 0.2235524250652734
+    },
+    "maxPosition": 0.0006786236652343784,
+    "maxKey": [
+      610,
+      "bob"
+    ],
+    "endPosition": 0.0006786236652343784,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R5-board-1",
+    "base": {
+      "count": 251,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.125509906871199,
+      "maxResidual": 0.001714308368256973
+    },
+    "half": {
+      "count": 501,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 1.126047006684324,
+      "maxResidual": 0.0007653300844009807
+    },
+    "maxPosition": 0.0001123506930819079,
+    "maxKey": [
+      434,
+      "bob"
+    ],
+    "endPosition": 8.722007083998399e-05,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R5-board-2",
+    "base": {
+      "count": 251,
+      "max": {
+        "key": "[\"bob\",\"stopPlate\"]",
+        "depth": 2.604367909952998e-05,
+        "tick": 156
+      },
+      "first": {
+        "[\"bob\",\"stopPlate\"]": {
+          "tick": 61,
+          "sub": 1,
+          "at": 0.2517137819668278,
+          "h": 6.510417006211355e-05,
+          "normalImpulse": 2.750288486480713
+        }
+      },
+      "operations": [],
+      "peakEnergy": 0.8946700491900509,
+      "maxResidual": 0.001714308368256973
+    },
+    "half": {
+      "count": 501,
+      "max": {
+        "key": "[\"bob\",\"stopPlate\"]",
+        "depth": 2.546974428696558e-05,
+        "tick": 350
+      },
+      "first": {
+        "[\"bob\",\"stopPlate\"]": {
+          "tick": 121,
+          "sub": 1,
+          "at": 0.2518236334435642,
+          "h": 3.8742931792512536e-05,
+          "normalImpulse": 2.7577946186065674
+        }
+      },
+      "operations": [],
+      "peakEnergy": 0.8949990997220523,
+      "maxResidual": 0.0007653300844009807
+    },
+    "maxPosition": 7.161676386942511e-05,
+    "maxKey": [
+      120,
+      "bob"
+    ],
+    "endPosition": 4.85914439929469e-06,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R5-hands-1",
+    "base": {
+      "count": 186,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 13.815594081962749,
+      "maxResidual": 0.014874509717446978
+    },
+    "half": {
+      "count": 371,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 13.606815292498343,
+      "maxResidual": 0.006713890864968673
+    },
+    "maxPosition": 0.007421804390684538,
+    "maxKey": [
+      370,
+      "bob"
+    ],
+    "endPosition": 0.007421804390684538,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R5-hands-2",
+    "base": {
+      "count": 186,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 13.815594081962749,
+      "maxResidual": 0.014874509717446978
+    },
+    "half": {
+      "count": 371,
+      "max": null,
+      "first": {},
+      "operations": [],
+      "peakEnergy": 13.606815292498343,
+      "maxResidual": 0.006713890864968673
+    },
+    "maxPosition": 0.007421804390684538,
+    "maxKey": [
+      370,
+      "bob"
+    ],
+    "endPosition": 0.007421804390684538,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-motion-1",
+    "base": {
+      "count": 721,
+      "max": {
+        "key": "[\"large\",\"sieve\"]",
+        "depth": 0.00010176002979278564,
+        "tick": 406
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.8000421524047852
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896332696080208
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896392300724983
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 219,
+          "sub": 1,
+          "at": 0.9091174734717545,
+          "h": 0.00011949603504035622,
+          "normalImpulse": 0.5285375714302063
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 258,
+          "sub": 1,
+          "at": 1.0721707453796019,
+          "h": 0.00013063964433968067,
+          "normalImpulse": 0.4853884279727936
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 304,
+          "sub": 1,
+          "at": 1.2632103398675099,
+          "h": 0.0004028106341138482,
+          "normalImpulse": 0.15723758935928345
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 374,
+          "sub": 1,
+          "at": 1.557191763042162,
+          "h": 0.0007433227146975696,
+          "normalImpulse": 0.08452972769737244
+        },
+        "[\"large\",\"right\"]": {
+          "tick": 438,
+          "sub": 1,
+          "at": 1.823761954003324,
+          "h": 0.0002844055416062474,
+          "normalImpulse": 3.628086805343628
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 494,
+          "sub": 1,
+          "at": 2.054237401954985,
+          "h": 0.0001469089329475537,
+          "normalImpulse": 7.026614189147949
+        }
+      },
+      "operations": [],
+      "peakEnergy": 11.761738881119376,
+      "maxResidual": 0.01723931859007537
+    },
+    "half": {
+      "count": 1441,
+      "max": {
+        "key": "[\"floor\",\"small\"]",
+        "depth": 0.0001781359314918518,
+        "tick": 437
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.7790495753288269
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767116159200668
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767126217484474
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 437,
+          "sub": 0,
+          "at": 0.9083333333333333,
+          "h": 0.00011943920981138945,
+          "normalImpulse": 0.5287888050079346
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 515,
+          "sub": 1,
+          "at": 1.07149131395466,
+          "h": 0.0001304793549934402,
+          "normalImpulse": 0.4859367311000824
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 608,
+          "sub": 1,
+          "at": 1.2647020034889769,
+          "h": 0.00040198402712121606,
+          "normalImpulse": 0.15755900740623474
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 749,
+          "sub": 1,
+          "at": 1.5598605149270346,
+          "h": 0.0005561517900787294,
+          "normalImpulse": 0.08432625979185104
+        },
+        "[\"large\",\"right\"]": {
+          "tick": 876,
+          "sub": 1,
+          "at": 1.8234108307903323,
+          "h": 0.0002842955873347819,
+          "normalImpulse": 3.6294896602630615
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 986,
+          "sub": 1,
+          "at": 2.053588443862585,
+          "h": 0.0001468527625547722,
+          "normalImpulse": 7.029299736022949
+        }
+      },
+      "operations": [],
+      "peakEnergy": 11.674716645593687,
+      "maxResidual": 0.022538717855250343
+    },
+    "maxPosition": 0.021322094074083038,
+    "maxKey": [
+      1440,
+      "second"
+    ],
+    "endPosition": 0.021322094074083038,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-motion-2",
+    "base": {
+      "count": 721,
+      "max": {
+        "key": "[\"floor\",\"small\"]",
+        "depth": 0.0002935267984867096,
+        "tick": 301
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.03935737491119653,
+          "h": 0.0013255339581519365,
+          "normalImpulse": 0.8000414371490479
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.03935737491119653,
+          "h": 0.0013255339581519365,
+          "normalImpulse": 0.04896398261189461
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.03935737491119653,
+          "h": 0.0013255339581519365,
+          "normalImpulse": 0.04896318539977074
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 219,
+          "sub": 1,
+          "at": 0.9086792875973818,
+          "h": 0.00011949555482715368,
+          "normalImpulse": 0.528539776802063
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 258,
+          "sub": 1,
+          "at": 1.0723684039277335,
+          "h": 0.00013070790737401694,
+          "normalImpulse": 0.48511257767677307
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 301,
+          "sub": 2,
+          "at": 1.2527071091535618,
+          "h": 0.0002283248759340495,
+          "normalImpulse": 0.2605201303958893
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 301,
+          "sub": 6,
+          "at": 1.2535010838982998,
+          "h": 0.00012918689753860235,
+          "normalImpulse": 5.119840145111084
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 302,
+          "sub": 1,
+          "at": 1.2559285430625702,
+          "h": 0.00014949226169846952,
+          "normalImpulse": 0.42254960536956787
+        },
+        "[\"divider\",\"large\"]": {
+          "tick": 351,
+          "sub": 1,
+          "at": 1.4616348930479337,
+          "h": 0.0005668289377354085,
+          "normalImpulse": 1.8652372360229492
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 428,
+          "sub": 1,
+          "at": 1.782031203030298,
+          "h": 0.0004374199197627604,
+          "normalImpulse": 2.3599939346313477
+        },
+        "[\"back\",\"large\"]": {
+          "tick": 666,
+          "sub": 1,
+          "at": 2.772322509981071,
+          "h": 0.0026774900034070015,
+          "normalImpulse": 0.3590714931488037
+        },
+        "[\"front\",\"small\"]": {
+          "tick": 685,
+          "sub": 1,
+          "at": 2.851285500242375,
+          "h": 0.002173042856156826,
+          "normalImpulse": 0.029076209291815758
+        }
+      },
+      "operations": [],
+      "peakEnergy": 17.949693337221476,
+      "maxResidual": 0.02932628631300377
+    },
+    "half": {
+      "count": 1441,
+      "max": {
+        "key": "[\"floor\",\"small\"]",
+        "depth": 0.0002811327576637268,
+        "tick": 602
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.039487499417737125,
+          "h": 9.583390055922791e-05,
+          "normalImpulse": 0.7790490388870239
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.039487499417737125,
+          "h": 9.583390055922791e-05,
+          "normalImpulse": 0.047671254724264145
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.039487499417737125,
+          "h": 9.583390055922791e-05,
+          "normalImpulse": 0.0476711206138134
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 436,
+          "sub": 1,
+          "at": 0.9079804831417277,
+          "h": 0.00011944841389777139,
+          "normalImpulse": 0.5287486910820007
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 515,
+          "sub": 1,
+          "at": 1.0715348546237995,
+          "h": 0.0001306341728195548,
+          "normalImpulse": 0.4853202998638153
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 601,
+          "sub": 2,
+          "at": 1.2517881103885884,
+          "h": 0.00022772137890569866,
+          "normalImpulse": 0.2612106502056122
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 602,
+          "sub": 1,
+          "at": 1.25270337909072,
+          "h": 0.0001291439402848482,
+          "normalImpulse": 5.120299816131592
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 603,
+          "sub": 1,
+          "at": 1.255089997096608,
+          "h": 0.00014925074356142431,
+          "normalImpulse": 0.42323294281959534
+        },
+        "[\"divider\",\"large\"]": {
+          "tick": 703,
+          "sub": 1,
+          "at": 1.4635864201467483,
+          "h": 0.0005670412792824209,
+          "normalImpulse": 1.8662974834442139
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 857,
+          "sub": 1,
+          "at": 1.785285333994155,
+          "h": 0.00013133267930243164,
+          "normalImpulse": 2.3628807067871094
+        },
+        "[\"front\",\"small\"]": {
+          "tick": 1339,
+          "sub": 1,
+          "at": 2.78894729425665,
+          "h": 0.0006360390107147396,
+          "normalImpulse": 0.03152436390519142
+        },
+        "[\"back\",\"large\"]": {
+          "tick": 1391,
+          "sub": 1,
+          "at": 2.896215701349623,
+          "h": 0.0017009653383865952,
+          "normalImpulse": 0.32482147216796875
+        }
+      },
+      "operations": [],
+      "peakEnergy": 18.02333332896204,
+      "maxResidual": 0.019519119713104244
+    },
+    "maxPosition": 0.0771711490043404,
+    "maxKey": [
+      1440,
+      "small"
+    ],
+    "endPosition": 0.0771711490043404,
+    "changes": false,
+    "diffs": [
+      {
+        "key": "[\"back\",\"large\"]",
+        "step240": 666,
+        "step480": 1391
+      },
+      {
+        "key": "[\"front\",\"small\"]",
+        "step240": 685,
+        "step480": 1339
+      }
+    ]
+  },
+  {
+    "test": "R6-motion-3",
+    "base": {
+      "count": 721,
+      "max": {
+        "key": "[\"large\",\"sieve\"]",
+        "depth": 0.00010812655091285706,
+        "tick": 209
+      },
+      "first": {
+        "[\"second\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357509138062595,
+          "h": 0.0013255301164463162,
+          "normalImpulse": 0.04896723851561546
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357509138062595,
+          "h": 0.0013255301164463162,
+          "normalImpulse": 0.048967231065034866
+        },
+        "[\"large\",\"sieve\"]": {
+          "tick": 29,
+          "sub": 1,
+          "at": 0.11934079715671639,
+          "h": 0.0004371472168713808,
+          "normalImpulse": 0.2874232530593872
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 219,
+          "sub": 1,
+          "at": 0.9091250415736188,
+          "h": 0.00011949606414418668,
+          "normalImpulse": 0.5285377502441406
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 258,
+          "sub": 1,
+          "at": 1.0721647622141366,
+          "h": 0.00013064277300145477,
+          "normalImpulse": 0.48537635803222656
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 299,
+          "sub": 2,
+          "at": 1.2452605570996336,
+          "h": 0.00022766699839849025,
+          "normalImpulse": 0.18436098098754883
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 301,
+          "sub": 1,
+          "at": 1.2528837858699262,
+          "h": 0.00015648046974092722,
+          "normalImpulse": 0.805753767490387
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 301,
+          "sub": 3,
+          "at": 1.2531053705097293,
+          "h": 0.00015648046974092722,
+          "normalImpulse": 0.3373015522956848
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 356,
+          "sub": 1,
+          "at": 1.4826024048185598,
+          "h": 0.0004204939759802073,
+          "normalImpulse": 0.3002021610736847
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 374,
+          "sub": 1,
+          "at": 1.5565371638784806,
+          "h": 0.0007004154031164944,
+          "normalImpulse": 0.08972254395484924
+        }
+      },
+      "operations": [],
+      "peakEnergy": 2.273416534769925,
+      "maxResidual": 0.004729428052866913
+    },
+    "half": {
+      "count": 1441,
+      "max": {
+        "key": "[\"floor\",\"small\"]",
+        "depth": 6.744638085365295e-05,
+        "tick": 602
+      },
+      "first": {
+        "[\"second\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948755133897066,
+          "h": 9.578207391314209e-05,
+          "normalImpulse": 0.04767180606722832
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948755133897066,
+          "h": 9.578207391314209e-05,
+          "normalImpulse": 0.04767179489135742
+        },
+        "[\"large\",\"sieve\"]": {
+          "tick": 58,
+          "sub": 1,
+          "at": 0.11943197102518752,
+          "h": 0.0004368127847556025,
+          "normalImpulse": 0.2876412868499756
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 436,
+          "sub": 1,
+          "at": 0.908287355909124,
+          "h": 4.5977467379998416e-05,
+          "normalImpulse": 0.5286597013473511
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 515,
+          "sub": 1,
+          "at": 1.0714892885026832,
+          "h": 0.00013047675020061433,
+          "normalImpulse": 0.4859488606452942
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 599,
+          "sub": 1,
+          "at": 1.2468099722017845,
+          "h": 0.00023368746042251587,
+          "normalImpulse": 0.17961131036281586
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 602,
+          "sub": 1,
+          "at": 1.2536563783728827,
+          "h": 0.0001541979145258665,
+          "normalImpulse": 0.8261112570762634
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 603,
+          "sub": 1,
+          "at": 1.2548682659553985,
+          "h": 0.0001904784148791805,
+          "normalImpulse": 0.3317161202430725
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 744,
+          "sub": 1,
+          "at": 1.5496215371570239,
+          "h": 0.0003784628352150321,
+          "normalImpulse": 0.30518946051597595
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 759,
+          "sub": 1,
+          "at": 1.5803965656707684,
+          "h": 0.0007190113537944853,
+          "normalImpulse": 0.08739039301872253
+        }
+      },
+      "operations": [],
+      "peakEnergy": 2.304742257793352,
+      "maxResidual": 0.004288195114744896
+    },
+    "maxPosition": 0.10418374794783393,
+    "maxKey": [
+      1440,
+      "large"
+    ],
+    "endPosition": 0.10418374794783393,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-motion-4",
+    "base": {
+      "count": 721,
+      "max": {
+        "key": "[\"sieve\",\"small\"]",
+        "depth": 0.0001940019428730011,
+        "tick": 95
+      },
+      "first": {
+        "[\"divider\",\"sieve\"]": {
+          "tick": 50,
+          "sub": 1,
+          "at": 0.2072596573891739,
+          "h": 0.00025170977460220456,
+          "normalImpulse": 8.994463920593262
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 64,
+          "sub": 7,
+          "at": 0.2639137352773105,
+          "h": 0.0008314313599839807,
+          "normalImpulse": 0.02278924733400345
+        },
+        "[\"floor\",\"sieve\"]": {
+          "tick": 95,
+          "sub": 45,
+          "at": 0.3951449093258513,
+          "h": 6.510417006211355e-05,
+          "normalImpulse": 17.7022762298584
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 98,
+          "sub": 30,
+          "at": 0.4062952760864088,
+          "h": 8.232844265876338e-05,
+          "normalImpulse": 0.4714338481426239
+        },
+        "[\"large\",\"sieve\"]": {
+          "tick": 104,
+          "sub": 1,
+          "at": 0.4307126396723712,
+          "h": 0.0001232020149473101,
+          "normalImpulse": 8.331001281738281
+        },
+        "[\"large\",\"left\"]": {
+          "tick": 129,
+          "sub": 1,
+          "at": 0.5346082947294538,
+          "h": 0.0004992706817574799,
+          "normalImpulse": 2.1915555000305176
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 132,
+          "sub": 1,
+          "at": 0.5468427800185357,
+          "h": 0.0005044288118369877,
+          "normalImpulse": 0.14145031571388245
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 149,
+          "sub": 1,
+          "at": 0.6188286749801288,
+          "h": 0.0004452664579730481,
+          "normalImpulse": 0.1411462277173996
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 471,
+          "sub": 1,
+          "at": 1.9598314095831786,
+          "h": 0.0026685905177146196,
+          "normalImpulse": 0.02348598837852478
+        },
+        "[\"left\",\"small\"]": {
+          "tick": 515,
+          "sub": 1,
+          "at": 2.1421441084860513,
+          "h": 0.0004891582648269832,
+          "normalImpulse": 0.13905291259288788
+        },
+        "[\"back\",\"small\"]": {
+          "tick": 581,
+          "sub": 1,
+          "at": 2.41975513791355,
+          "h": 0.0010781952878460288,
+          "normalImpulse": 0.038442861288785934
+        }
+      },
+      "operations": [
+        [
+          1,
+          "detach",
+          "hanger"
+        ]
+      ],
+      "peakEnergy": 106.14909335481248,
+      "maxResidual": 0.17239552235175704
+    },
+    "half": {
+      "count": 1441,
+      "max": {
+        "key": "[\"floor\",\"sieve\"]",
+        "depth": 0.0001330705126747489,
+        "tick": 190
+      },
+      "first": {
+        "[\"divider\",\"sieve\"]": {
+          "tick": 100,
+          "sub": 1,
+          "at": 0.20738683915697037,
+          "h": 0.0002515575906727463,
+          "normalImpulse": 9.000143051147461
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 127,
+          "sub": 7,
+          "at": 0.26401208560419037,
+          "h": 0.0005712477141059935,
+          "normalImpulse": 0.022771336138248444
+        },
+        "[\"floor\",\"sieve\"]": {
+          "tick": 190,
+          "sub": 36,
+          "at": 0.39523365193308563,
+          "h": 3.65728119504638e-05,
+          "normalImpulse": 18.386764526367188
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 196,
+          "sub": 1,
+          "at": 0.4063236422953196,
+          "h": 9.644026431487873e-05,
+          "normalImpulse": 0.47299444675445557
+        },
+        "[\"large\",\"sieve\"]": {
+          "tick": 207,
+          "sub": 1,
+          "at": 0.43079916931844003,
+          "h": 0.00012317848450038582,
+          "normalImpulse": 7.912174224853516
+        },
+        "[\"large\",\"left\"]": {
+          "tick": 257,
+          "sub": 1,
+          "at": 0.5343599217090135,
+          "h": 0.0004994627670384943,
+          "normalImpulse": 2.189282178878784
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 263,
+          "sub": 1,
+          "at": 0.5465770682164778,
+          "h": 0.0005040346877649426,
+          "normalImpulse": 0.14149175584316254
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 297,
+          "sub": 1,
+          "at": 0.618646319458882,
+          "h": 0.00010368060611654073,
+          "normalImpulse": 0.14099924266338348
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 958,
+          "sub": 1,
+          "at": 1.9941445474163628,
+          "h": 0.0016887859674170613,
+          "normalImpulse": 0.03137512877583504
+        },
+        "[\"left\",\"small\"]": {
+          "tick": 1057,
+          "sub": 0,
+          "at": 2.2,
+          "h": 0.0005010490422137082,
+          "normalImpulse": 0.13233040273189545
+        },
+        "[\"back\",\"small\"]": {
+          "tick": 1170,
+          "sub": 1,
+          "at": 2.4372898236537974,
+          "h": 0.00021017629478592426,
+          "normalImpulse": 0.041290972381830215
+        }
+      },
+      "operations": [
+        [
+          1,
+          "detach",
+          "hanger"
+        ]
+      ],
+      "peakEnergy": 107.2765010232124,
+      "maxResidual": 0.10631083067803204
+    },
+    "maxPosition": 0.058326496520434847,
+    "maxKey": [
+      1028,
+      "small"
+    ],
+    "endPosition": 0.057078585897349654,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-motion-5",
+    "base": {
+      "count": 961,
+      "max": {
+        "key": "[\"second\",\"sieve\"]",
+        "depth": 3.304332494735718e-05,
+        "tick": 84
+      },
+      "first": {
+        "[\"second\",\"sieve\"]": {
+          "tick": 3,
+          "sub": 1,
+          "at": 0.010165944726516803,
+          "h": 0.002334055257961154,
+          "normalImpulse": 0.14938437938690186
+        }
+      },
+      "operations": [],
+      "peakEnergy": 0.2908946536700451,
+      "maxResidual": 0.013446007209112027
+    },
+    "half": {
+      "count": 1921,
+      "max": {
+        "key": "[\"second\",\"sieve\"]",
+        "depth": 3.0174851417541504e-05,
+        "tick": 253
+      },
+      "first": {
+        "[\"second\",\"sieve\"]": {
+          "tick": 5,
+          "sub": 1,
+          "at": 0.010296065158521136,
+          "h": 0.00012060155859217048,
+          "normalImpulse": 0.12271825969219208
+        }
+      },
+      "operations": [],
+      "peakEnergy": 0.29436939443181126,
+      "maxResidual": 0.011310262812622589
+    },
+    "maxPosition": 0.0023347447132782426,
+    "maxKey": [
+      796,
+      "second"
+    ],
+    "endPosition": 4.768923555583966e-07,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-motion-6",
+    "base": {
+      "count": 961,
+      "max": {
+        "key": "[\"large\",\"second\"]",
+        "depth": 8.125603199005127e-05,
+        "tick": 610
+      },
+      "first": {
+        "[\"second\",\"sieve\"]": {
+          "tick": 3,
+          "sub": 1,
+          "at": 0.010165944726516803,
+          "h": 0.002334055257961154,
+          "normalImpulse": 0.14938437938690186
+        },
+        "[\"large\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.03937220249790698,
+          "h": 0.0013250388437882066,
+          "normalImpulse": 0.8003255724906921
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 236,
+          "sub": 1,
+          "at": 0.9831894893820087,
+          "h": 0.00014384396490640938,
+          "normalImpulse": 1.2897886037826538
+        },
+        "[\"right\",\"second\"]": {
+          "tick": 494,
+          "sub": 1,
+          "at": 2.0561228573477517,
+          "h": 0.0003554609138518572,
+          "normalImpulse": 2.674771547317505
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 541,
+          "sub": 1,
+          "at": 2.252419331576675,
+          "h": 0.00014675759302917868,
+          "normalImpulse": 6.481223106384277
+        },
+        "[\"large\",\"right\"]": {
+          "tick": 581,
+          "sub": 1,
+          "at": 2.4206077988880375,
+          "h": 0.0002255346335005015,
+          "normalImpulse": 2.974246025085449
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 808,
+          "sub": 1,
+          "at": 3.3636336349416522,
+          "h": 0.00026651870575733483,
+          "normalImpulse": 3.8722236156463623
+        },
+        "[\"back\",\"large\"]": {
+          "tick": 851,
+          "sub": 1,
+          "at": 3.5442320929529765,
+          "h": 0.001173442811705172,
+          "normalImpulse": 0.8804607391357422
+        },
+        "[\"divider\",\"second\"]": {
+          "tick": 897,
+          "sub": 1,
+          "at": 3.734929720343401,
+          "h": 0.0012060574954375625,
+          "normalImpulse": 0.7855482697486877
+        }
+      },
+      "operations": [],
+      "peakEnergy": 13.676765971326784,
+      "maxResidual": 0.058955569074083794
+    },
+    "half": {
+      "count": 1921,
+      "max": {
+        "key": "[\"floor\",\"second\"]",
+        "depth": 4.423409700393677e-05,
+        "tick": 1219
+      },
+      "first": {
+        "[\"second\",\"sieve\"]": {
+          "tick": 5,
+          "sub": 1,
+          "at": 0.010296065158521136,
+          "h": 0.00012060155859217048,
+          "normalImpulse": 0.12271825969219208
+        },
+        "[\"large\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948839488439262,
+          "h": 9.49384702835232e-05,
+          "normalImpulse": 0.7790502905845642
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 472,
+          "sub": 1,
+          "at": 0.9828205949626863,
+          "h": 0.0003992147685494274,
+          "normalImpulse": 1.297499179840088
+        },
+        "[\"right\",\"second\"]": {
+          "tick": 988,
+          "sub": 1,
+          "at": 2.056336437605205,
+          "h": 0.0003557201416697353,
+          "normalImpulse": 2.672822952270508
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 1081,
+          "sub": 1,
+          "at": 2.251624728087336,
+          "h": 0.00014670670498162508,
+          "normalImpulse": 6.48347282409668
+        },
+        "[\"large\",\"right\"]": {
+          "tick": 1161,
+          "sub": 1,
+          "at": 2.417113289363139,
+          "h": 0.0003458092687651515,
+          "normalImpulse": 2.983863115310669
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 1589,
+          "sub": 1,
+          "at": 3.308734495031725,
+          "h": 0.00026240083388984203,
+          "normalImpulse": 3.9329822063446045
+        },
+        "[\"back\",\"large\"]": {
+          "tick": 1637,
+          "sub": 1,
+          "at": 3.408752127791134,
+          "h": 0.0009679300710558891,
+          "normalImpulse": 1.066864013671875
+        },
+        "[\"divider\",\"second\"]": {
+          "tick": 1842,
+          "sub": 1,
+          "at": 3.83677462147704,
+          "h": 0.0007253785734064877,
+          "normalImpulse": 0.6649054884910583
+        }
+      },
+      "operations": [],
+      "peakEnergy": 13.760916330746017,
+      "maxResidual": 0.04528813097789419
+    },
+    "maxPosition": 0.09955671387016701,
+    "maxKey": [
+      1588,
+      "large"
+    ],
+    "endPosition": 0.031611078314751594,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-board-1",
+    "base": {
+      "count": 521,
+      "max": {
+        "key": "[\"large\",\"sieve\"]",
+        "depth": 0.00010176002979278564,
+        "tick": 406
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.8000421524047852
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896332696080208
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896392300724983
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 219,
+          "sub": 1,
+          "at": 0.9091174734717545,
+          "h": 0.00011949603504035622,
+          "normalImpulse": 0.5285375714302063
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 258,
+          "sub": 1,
+          "at": 1.0721707453796019,
+          "h": 0.00013063964433968067,
+          "normalImpulse": 0.4853884279727936
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 304,
+          "sub": 1,
+          "at": 1.2632103398675099,
+          "h": 0.0004028106341138482,
+          "normalImpulse": 0.15723758935928345
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 374,
+          "sub": 1,
+          "at": 1.557191763042162,
+          "h": 0.0007433227146975696,
+          "normalImpulse": 0.08452972769737244
+        },
+        "[\"large\",\"right\"]": {
+          "tick": 438,
+          "sub": 1,
+          "at": 1.823761954003324,
+          "h": 0.0002844055416062474,
+          "normalImpulse": 3.628086805343628
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 494,
+          "sub": 1,
+          "at": 2.054237401954985,
+          "h": 0.0001469089329475537,
+          "normalImpulse": 7.026614189147949
+        }
+      },
+      "operations": [],
+      "peakEnergy": 11.761738881119376,
+      "maxResidual": 0.016859750681277482
+    },
+    "half": {
+      "count": 1041,
+      "max": {
+        "key": "[\"floor\",\"small\"]",
+        "depth": 0.0001781359314918518,
+        "tick": 437
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.7790495753288269
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767116159200668
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767126217484474
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 437,
+          "sub": 0,
+          "at": 0.9083333333333333,
+          "h": 0.00011943920981138945,
+          "normalImpulse": 0.5287888050079346
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 515,
+          "sub": 1,
+          "at": 1.07149131395466,
+          "h": 0.0001304793549934402,
+          "normalImpulse": 0.4859367311000824
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 608,
+          "sub": 1,
+          "at": 1.2647020034889769,
+          "h": 0.00040198402712121606,
+          "normalImpulse": 0.15755900740623474
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 749,
+          "sub": 1,
+          "at": 1.5598605149270346,
+          "h": 0.0005561517900787294,
+          "normalImpulse": 0.08432625979185104
+        },
+        "[\"large\",\"right\"]": {
+          "tick": 876,
+          "sub": 1,
+          "at": 1.8234108307903323,
+          "h": 0.0002842955873347819,
+          "normalImpulse": 3.6294896602630615
+        },
+        "[\"floor\",\"large\"]": {
+          "tick": 986,
+          "sub": 1,
+          "at": 2.053588443862585,
+          "h": 0.0001468527625547722,
+          "normalImpulse": 7.029299736022949
+        }
+      },
+      "operations": [],
+      "peakEnergy": 11.674716645593687,
+      "maxResidual": 0.022172034617614383
+    },
+    "maxPosition": 0.011975011869734325,
+    "maxKey": [
+      1040,
+      "second"
+    ],
+    "endPosition": 0.011975011869734325,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-board-2",
+    "base": {
+      "count": 521,
+      "max": {
+        "key": "[\"large\",\"sieve\"]",
+        "depth": 9.170174598693848e-05,
+        "tick": 317
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.8000421524047852
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896332696080208
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896392300724983
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 219,
+          "sub": 1,
+          "at": 0.9091174734717545,
+          "h": 0.00011949603504035622,
+          "normalImpulse": 0.5285375714302063
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 258,
+          "sub": 1,
+          "at": 1.0721707453796019,
+          "h": 0.00013063964433968067,
+          "normalImpulse": 0.4853884279727936
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 304,
+          "sub": 1,
+          "at": 1.2632103398675099,
+          "h": 0.0004028106341138482,
+          "normalImpulse": 0.15723758935928345
+        },
+        "[\"large\",\"stopPlate\"]": {
+          "tick": 335,
+          "sub": 1,
+          "at": 1.3928722614112,
+          "h": 0.00038112272159196436,
+          "normalImpulse": 2.8122923374176025
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 374,
+          "sub": 1,
+          "at": 1.5571920273049424,
+          "h": 0.0007433225982822478,
+          "normalImpulse": 0.08452977240085602
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.430629516225109,
+      "maxResidual": 0.007711706322560612
+    },
+    "half": {
+      "count": 1041,
+      "max": {
+        "key": "[\"floor\",\"small\"]",
+        "depth": 0.0001781359314918518,
+        "tick": 437
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.7790495753288269
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767116159200668
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767126217484474
+        },
+        "[\"floor\",\"small\"]": {
+          "tick": 437,
+          "sub": 0,
+          "at": 0.9083333333333333,
+          "h": 0.00011943920981138945,
+          "normalImpulse": 0.5287888050079346
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 515,
+          "sub": 1,
+          "at": 1.07149131395466,
+          "h": 0.0001304793549934402,
+          "normalImpulse": 0.4859367311000824
+        },
+        "[\"floor\",\"second\"]": {
+          "tick": 608,
+          "sub": 1,
+          "at": 1.2647020034889769,
+          "h": 0.00040198402712121606,
+          "normalImpulse": 0.15755900740623474
+        },
+        "[\"large\",\"stopPlate\"]": {
+          "tick": 669,
+          "sub": 1,
+          "at": 1.3928135922799507,
+          "h": 0.00038064003456383944,
+          "normalImpulse": 2.815932273864746
+        },
+        "[\"divider\",\"small\"]": {
+          "tick": 749,
+          "sub": 1,
+          "at": 1.5598600689399367,
+          "h": 0.0005565977189689875,
+          "normalImpulse": 0.08429385721683502
+        }
+      },
+      "operations": [],
+      "peakEnergy": 4.433939965598418,
+      "maxResidual": 0.012629443145302705
+    },
+    "maxPosition": 0.01197519210846178,
+    "maxKey": [
+      1040,
+      "second"
+    ],
+    "endPosition": 0.01197519210846178,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-hands-1",
+    "base": {
+      "count": 186,
+      "max": {
+        "key": "[\"large\",\"small\"]",
+        "depth": 0.0003406330943107605,
+        "tick": 86
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.8000421524047852
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896332696080208
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896392300724983
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 66,
+          "sub": 1,
+          "at": 0.27090782176431577,
+          "h": 0.00022281330893747509,
+          "normalImpulse": 0.14214114844799042
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 80,
+          "sub": 1,
+          "at": 0.3313732802091787,
+          "h": 0.0005534218507818878,
+          "normalImpulse": 0.16386643052101135
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 83,
+          "sub": 1,
+          "at": 0.34188481310363084,
+          "h": 0.00028349514468573034,
+          "normalImpulse": 0.2105097472667694
+        }
+      },
+      "operations": [],
+      "peakEnergy": 1.5099260314938208,
+      "maxResidual": 0.006478866629250447
+    },
+    "half": {
+      "count": 371,
+      "max": {
+        "key": "[\"sieve\",\"small\"]",
+        "depth": 3.6384910345077515e-05,
+        "tick": 370
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.7790495753288269
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767116159200668
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767126217484474
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 131,
+          "sub": 1,
+          "at": 0.2716812699412306,
+          "h": 0.0002219726738985628,
+          "normalImpulse": 0.14249391853809357
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 160,
+          "sub": 1,
+          "at": 0.33241547441575675,
+          "h": 0.0005570122739300132,
+          "normalImpulse": 0.1629049926996231
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 165,
+          "sub": 1,
+          "at": 0.3434106046256299,
+          "h": 0.00028645366546697915,
+          "normalImpulse": 0.20831862092018127
+        }
+      },
+      "operations": [],
+      "peakEnergy": 1.5052989977228952,
+      "maxResidual": 0.004461863827678381
+    },
+    "maxPosition": 0.015727489570634468,
+    "maxKey": [
+      370,
+      "small"
+    ],
+    "endPosition": 0.015727489570634468,
+    "changes": false,
+    "diffs": []
+  },
+  {
+    "test": "R6-hands-2",
+    "base": {
+      "count": 186,
+      "max": {
+        "key": "[\"large\",\"small\"]",
+        "depth": 0.0003406330943107605,
+        "tick": 86
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.8000421524047852
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896332696080208
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 10,
+          "sub": 1,
+          "at": 0.039357374678365885,
+          "h": 0.0013255341909825802,
+          "normalImpulse": 0.04896392300724983
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 66,
+          "sub": 1,
+          "at": 0.27090782176431577,
+          "h": 0.00022281330893747509,
+          "normalImpulse": 0.14214114844799042
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 80,
+          "sub": 1,
+          "at": 0.3313732802091787,
+          "h": 0.0005534218507818878,
+          "normalImpulse": 0.16386643052101135
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 83,
+          "sub": 1,
+          "at": 0.34188481310363084,
+          "h": 0.00028349514468573034,
+          "normalImpulse": 0.2105097472667694
+        }
+      },
+      "operations": [],
+      "peakEnergy": 1.5099260314938208,
+      "maxResidual": 0.006478866629250447
+    },
+    "half": {
+      "count": 371,
+      "max": {
+        "key": "[\"sieve\",\"small\"]",
+        "depth": 3.6384910345077515e-05,
+        "tick": 370
+      },
+      "first": {
+        "[\"large\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.7790495753288269
+        },
+        "[\"second\",\"sieve\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767116159200668
+        },
+        "[\"sieve\",\"small\"]": {
+          "tick": 19,
+          "sub": 1,
+          "at": 0.03948749965056777,
+          "h": 9.583366045262665e-05,
+          "normalImpulse": 0.04767126217484474
+        },
+        "[\"second\",\"small\"]": {
+          "tick": 131,
+          "sub": 1,
+          "at": 0.2716812699412306,
+          "h": 0.0002219726738985628,
+          "normalImpulse": 0.14249391853809357
+        },
+        "[\"large\",\"second\"]": {
+          "tick": 160,
+          "sub": 1,
+          "at": 0.33241547441575675,
+          "h": 0.0005570122739300132,
+          "normalImpulse": 0.1629049926996231
+        },
+        "[\"large\",\"small\"]": {
+          "tick": 165,
+          "sub": 1,
+          "at": 0.3434106046256299,
+          "h": 0.00028645366546697915,
+          "normalImpulse": 0.20831862092018127
+        }
+      },
+      "operations": [],
+      "peakEnergy": 1.5052989977228952,
+      "maxResidual": 0.004461863827678381
+    },
+    "maxPosition": 0.015727489570634468,
+    "maxKey": [
+      370,
+      "small"
+    ],
+    "endPosition": 0.015727489570634468,
+    "changes": false,
+    "diffs": []
+  }
+]

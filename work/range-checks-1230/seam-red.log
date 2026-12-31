@@ -1,0 +1,10 @@
+off-centre drag { peak: 9.190243705721834, contacts: 2812, table: false }
+AssertionError [ERR_ASSERTION]: joint restored inside an intersecting face
+    at .\work\range\bench-contacts.cjs:46:11 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

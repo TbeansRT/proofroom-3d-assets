@@ -1,0 +1,57 @@
+mob scroll {"selected":"E11","visible":true,"inViewport":true,"active":1,"filter":"*","keys":58,"top":1290,"item":"枪栓头","state":"在位","hint":"拖出金色部件或点「取下」。可切换透视观察内层。","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob selected remains in view after filter PASS
+desk scroll {"selected":"E11","visible":true,"inViewport":true,"active":1,"filter":"*","keys":58,"top":1556,"item":"枪栓头","state":"在位","hint":"拖出金色部件或点「取下」。可切换透视观察内层。","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob other {"visible":false,"inViewport":false,"active":0,"filter":"A","keys":8,"top":0,"item":"选取零件","state":"","hint":"直接拖出部件，或在清册点选后取下。","action":"取下","disabled":true,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob no actions for invisible selection PASS
+desk selected remains in view after filter PASS
+desk other {"visible":false,"inViewport":false,"active":0,"filter":"A","keys":8,"top":0,"item":"选取零件","state":"","hint":"直接拖出部件，或在清册点选后取下。","action":"取下","disabled":true,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+desk no actions for invisible selection PASS
+mob smle-out {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"A","keys":8,"top":0,"item":"机身与桥座","state":"已取下","hint":"金色是选中件，绿色是原位。拖动拿起，松手放下。","action":"装回","disabled":false,"turn":true,"rows":[["A1","A1\n机身与桥座","机身与桥座（已取下）"]],"contact":false,"div":0,"over":0}
+mob SMLE A1 released PASS
+desk smle-out {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"A","keys":8,"top":0,"item":"机身与桥座","state":"已取下","hint":"金色是选中件，绿色是原位。拖动拿起，松手放下。","action":"装回","disabled":false,"turn":true,"rows":[["A1","A1\n机身与桥座","机身与桥座（已取下）"]],"contact":false,"div":0,"over":0}
+desk SMLE A1 released PASS
+mob smle-back {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"A","keys":8,"top":0,"item":"机身与桥座","state":"在位","hint":"已装回机身与桥座","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob SMLE A1 restored PASS
+desk smle-back {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"A","keys":8,"top":0,"item":"机身与桥座","state":"在位","hint":"已装回机身与桥座","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+desk SMLE A1 restored PASS
+mob contact {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"A","keys":12,"top":0,"item":"机匣主体","state":"已松开","hint":"碰到枪栓尾部待击件，可换个方向拖动。","action":"装回","disabled":false,"turn":true,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":true,"div":0,"over":0}
+mob selecting blocked item again PASS
+mob blocker {"selected":"B9","visible":true,"inViewport":true,"active":1,"filter":"*","keys":51,"top":0,"item":"枪栓尾部待击件","state":"在位","hint":"拖出金色部件或点「取下」。可切换透视观察内层。","action":"取下","disabled":false,"turn":false,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":false,"div":0,"over":0}
+mob contact row visible PASS
+mob try {"visible":false,"inViewport":false,"active":0,"filter":"*","keys":51,"top":0,"item":"手动操作","state":"余量 5","hint":"向左拖动拉柄，再向右拖回。松手时拉柄停在当前位置。","action":"取下","disabled":true,"turn":false,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":false,"div":0,"over":0}
+desk contact {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"A","keys":12,"top":0,"item":"机匣主体","state":"已松开","hint":"碰到枪栓尾部待击件，可换个方向拖动。","action":"装回","disabled":false,"turn":true,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":true,"div":0,"over":0}
+mob no pressed row in try PASS
+desk selecting blocked item again PASS
+mob blockedfilter {"visible":false,"inViewport":false,"active":0,"filter":"-","keys":1,"top":0,"item":"选取零件","state":"","hint":"点选一件，查看可用操作。","action":"取下","disabled":true,"turn":false,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":false,"div":0,"over":0}
+desk blocker {"selected":"B9","visible":true,"inViewport":true,"active":1,"filter":"*","keys":51,"top":480,"item":"枪栓尾部待击件","state":"在位","hint":"拖出金色部件或点「取下」。可切换透视观察内层。","action":"取下","disabled":false,"turn":false,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":false,"div":0,"over":0}
+mob blocked mark PASS
+desk contact row visible PASS
+desk try {"visible":false,"inViewport":false,"active":0,"filter":"*","keys":51,"top":480,"item":"手动操作","state":"余量 5","hint":"向左拖动拉柄，再向右拖回。松手时拉柄停在当前位置。","action":"取下","disabled":true,"turn":false,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":false,"div":0,"over":0}
+desk no pressed row in try PASS
+desk blockedfilter {"visible":false,"inViewport":false,"active":0,"filter":"-","keys":1,"top":0,"item":"选取零件","state":"","hint":"点选一件，查看可用操作。","action":"取下","disabled":true,"turn":false,"rows":[["A1","A1\n机匣主体\n已松开","机匣主体（已松开）"]],"contact":false,"div":0,"over":0}
+desk blocked mark PASS
+mob unblocked {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"*","keys":51,"top":0,"item":"机匣主体","state":"在位","hint":"已装回机匣主体","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob Kar98k A1 restored PASS
+desk unblocked {"selected":"A1","visible":true,"inViewport":true,"active":1,"filter":"*","keys":51,"top":0,"item":"机匣主体","state":"在位","hint":"已装回机匣主体","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+desk Kar98k A1 restored PASS
+mob pack {"selected":"B2","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣壳","state":"已取下","hint":"共 4 件，含 3 件随匣部件。","action":"装回","disabled":false,"turn":true,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板\n随匣","弹匣底板（随匣取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+mob parent explains bundle PASS
+mob child {"selected":"B8","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣底板","state":"随匣取下","hint":"随 B2 移动。点「拆出」单独取下。","action":"拆出","disabled":false,"turn":false,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板\n随匣","弹匣底板（随匣取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+mob child action PASS
+desk pack {"selected":"B2","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣壳","state":"已取下","hint":"共 4 件，含 3 件随匣部件。","action":"装回","disabled":false,"turn":true,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板\n随匣","弹匣底板（随匣取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+desk parent explains bundle PASS
+desk child {"selected":"B8","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣底板","state":"随匣取下","hint":"随 B2 移动。点「拆出」单独取下。","action":"拆出","disabled":false,"turn":false,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板\n随匣","弹匣底板（随匣取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+mob split {"selected":"B8","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣底板","state":"已取下","hint":"金色是选中件，绿色是原位。拖动拿起，松手放下。","action":"装回","disabled":false,"turn":true,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板","弹匣底板（已取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+mob child split PASS
+desk child action PASS
+mob rejoin {"selected":"B8","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣底板","state":"随匣取下","hint":"随 B2 移动。点「拆出」单独取下。","action":"拆出","disabled":false,"turn":false,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板\n随匣","弹匣底板（随匣取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+desk split {"selected":"B8","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣底板","state":"已取下","hint":"金色是选中件，绿色是原位。拖动拿起，松手放下。","action":"装回","disabled":false,"turn":true,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板","弹匣底板（已取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+mob rejoined child action PASS
+desk child split PASS
+mob return {"selected":"B2","visible":true,"inViewport":true,"active":1,"filter":"*","keys":35,"top":0,"item":"弹匣壳","state":"在位","hint":"已装回弹匣壳","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+mob filter emptied PASS
+desk rejoin {"selected":"B8","visible":true,"inViewport":true,"active":1,"filter":"-","keys":4,"top":0,"item":"弹匣底板","state":"随匣取下","hint":"随 B2 移动。点「拆出」单独取下。","action":"拆出","disabled":false,"turn":false,"rows":[["B2","B2\n弹匣壳","弹匣壳（已取下）"],["B8","B8\n弹匣底板\n随匣","弹匣底板（随匣取下）"],["E3","E3\n托弹板\n随匣","托弹板（随匣取下）"],["E5","E5\n托弹簧\n随匣","托弹簧（随匣取下）"]],"contact":false,"div":0,"over":0}
+desk rejoined child action PASS
+desk return {"selected":"B2","visible":true,"inViewport":true,"active":1,"filter":"*","keys":35,"top":0,"item":"弹匣壳","state":"在位","hint":"已装回弹匣壳","action":"取下","disabled":false,"turn":false,"rows":[],"contact":false,"div":0,"over":0}
+desk filter emptied PASS
+Failures 0

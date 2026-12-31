@@ -1,0 +1,79 @@
+{
+  "htmlSHA256": "965ad9fee54aa7c9b344e46b5e8e994b5d5c924c89c79c02d75c790d95687ba5",
+  "engineSHA256": "e967345bca368f5c9f881360e45d304001a930bf41fb7ebc36944c96cdc7ad50",
+  "solverSHA256": "e0c6afc332006d9039feb3cd0c876abce95968f8abeaaf01278254a0892067ec",
+  "node": "v24.22.1",
+  "acceptanceGroups": {
+    "motion": 17,
+    "contact": 47,
+    "joints": 77,
+    "assembly": 8,
+    "hands": 11,
+    "replay": 5,
+    "energy": 17
+  },
+  "rigs": 24,
+  "materials": 9,
+  "energyTrials": 20,
+  "stress": {
+    "match": true,
+    "cases": 124,
+    "outerSteps": 149010,
+    "intervals": 589971,
+    "groups": {
+      "base-240": {
+        "cases": 17,
+        "steps": 7820,
+        "intervals": 24630
+      },
+      "base-480": {
+        "cases": 17,
+        "steps": 15640,
+        "intervals": 30752
+      },
+      "offset-240": {
+        "cases": 20,
+        "steps": 18600,
+        "intervals": 113246
+      },
+      "offset-480": {
+        "cases": 20,
+        "steps": 37200,
+        "intervals": 124320
+      },
+      "stress-240": {
+        "cases": 25,
+        "steps": 23250,
+        "intervals": 141614
+      },
+      "stress-480": {
+        "cases": 25,
+        "steps": 46500,
+        "intervals": 155409
+      }
+    }
+  },
+  "crossRate": {
+    "count": 48,
+    "orderDifferences": [
+      "R6-motion-2"
+    ],
+    "actionDifferences": []
+  },
+  "browser": 81,
+  "performanceReplays": 54,
+  "metadataTrials": 18,
+  "checksums": {
+    "scheduling": "e3470a42483249c2b83b508267e5f61eb09d5e2cecae29a200176b3dab49dd37",
+    "fullpage": "370cc7bb23168a834b6a742121b8bc4d277da6c00ad306a47d065a6f12fe9aa5",
+    "rebuild": "ed0dfb831f61270a8173b46a10c04f0f85b4afe90e4f0a02e0e6e7c0feb2e59f",
+    "acceptance": "a5322e724fe3f8d6708b117687bbadbbc7579027d3c8684a8467af32ac3e16ea",
+    "energy": "df7a30374b492dc91d8b37cf238fb5a0e48debdbcb9cc8bcbc7ec1322578a8a7",
+    "step-comparison": "e40415073e479c9b0643be0987a8377554541681aa4e9baeb17eed60fb76725c",
+    "materials": "766288ade3768c2d22809db510f7e7c66a722346a7935c7bc21971c787864455",
+    "rigs": "1785b5e1cd43f17631272d9ba9a1fc435f88949608df08cc945b8e04714ab02c",
+    "performance": "93309582cac15d5685361c0e18c099185b45c253fccf0df3d3994565b5d37266",
+    "browser": "719a145e3fd3c989bb0d7ea5a9b6a651799ecb2323964ebb94baeeac7f942a0e",
+    "geometry": "1ff948796807df2364dcd147e229191afb6a5e7cb3e96fa23a6c4d770ff8bc9c"
+  }
+}

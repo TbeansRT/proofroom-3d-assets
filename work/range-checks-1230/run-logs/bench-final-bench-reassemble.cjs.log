@@ -1,0 +1,8 @@
+sten {"count":35,"left":[],"ammo":32,"before":32,"after":29,"events":3}
+m3 {"count":40,"left":[],"ammo":30,"before":30,"after":28,"events":2}
+kar98k {"count":51,"left":[],"ammo":5,"before":5,"after":4,"events":1}
+m1911 {"count":50,"left":[],"ammo":7,"before":7,"after":6,"events":1}
+smle {"count":58,"left":[],"ammo":10,"before":10,"after":9,"events":1}
+glock17 {"count":30,"left":[],"ammo":17,"before":17,"after":16,"events":1}
+p320 {"count":28,"left":[],"ammo":17,"before":17,"after":16,"events":1}
+pdp {"count":39,"left":[],"ammo":18,"before":18,"after":17,"events":1}

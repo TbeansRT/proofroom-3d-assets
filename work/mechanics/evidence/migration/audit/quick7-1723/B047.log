@@ -1,0 +1,11 @@
+{"stage":"read","ms":117.1936,"data":"B047"}
+{"stage":"state","ms":421.7719,"data":{"tick":0,"changes":[],"parts":79,"links":74}}
+{"stage":"release","ms":427.5803,"data":["joint-A1-A2","joint-A1-B1","joint-E6-B3","joint-D2-D7","joint-B7-E3","joint-E1-E3"]}
+{"stage":"state","ms":572.483,"data":{"tick":1,"changes":[{"type":"detach","id":"joint-A1-A2","reason":"手动解除"},{"type":"detach","id":"joint-A1-B1","reason":"手动解除"},{"type":"detach","id":"joint-E6-B3","reason":"手动解除"},{"type":"detach","id":"joint-D2-D7","reason":"手动解除"},{"type":"detach","id":"joint-B7-E3","reason":"手动解除"},{"type":"detach","id":"joint-E1-E3","reason":"手动解除"}],"parts":79,"links":68}}
+{"stage":"replayed","ms":832.8794,"data":1}
+{"stage":"refit","ms":832.996,"data":["joint-A1-A2","joint-A1-B1","joint-E6-B3","joint-D2-D7","joint-B7-E3","joint-E1-E3"]}
+{"stage":"state","ms":930.8626,"data":{"tick":2,"changes":[{"type":"attach","id":"joint-A1-A2"},{"type":"attach","id":"joint-A1-B1"},{"type":"attach","id":"joint-E6-B3"},{"type":"attach","id":"joint-D2-D7"},{"type":"attach","id":"joint-B7-E3"},{"type":"attach","id":"joint-E1-E3"}],"parts":79,"links":74}}
+{"stage":"refitCold","ms":935.9095,"data":["joint-A1-A2","joint-A1-B1","joint-E6-B3","joint-D2-D7","joint-B7-E3","joint-E1-E3"]}
+{"stage":"state","ms":1028.1869,"data":{"tick":2,"changes":[{"type":"attach","id":"joint-A1-A2"},{"type":"attach","id":"joint-A1-B1"},{"type":"attach","id":"joint-E6-B3"},{"type":"attach","id":"joint-D2-D7"},{"type":"attach","id":"joint-B7-E3"},{"type":"attach","id":"joint-E1-E3"}],"parts":79,"links":74}}
+
+{"id":"B047","parts":79,"mounts":58,"links":74,"restored":{"F":["joint-A1-A2"],"C":["joint-A1-B1"],"R":["joint-E6-B3"],"T":["joint-D2-D7"],"S":["joint-B7-E3","joint-E1-E3"]},"cold":true,"ticks":2}

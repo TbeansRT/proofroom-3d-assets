@@ -1,0 +1,79 @@
+{
+  "terminals": {
+    "E2": {
+      "span": 0
+    },
+    "E3": {
+      "span": 0
+    },
+    "E8": {
+      "span": 1
+    },
+    "E12": {
+      "span": 0
+    }
+  },
+  "controls": [
+    {
+      "id": "press",
+      "name": "按压扳机",
+      "type": "torque",
+      "local": true,
+      "body": "B5",
+      "vector": [
+        0,
+        0,
+        -0.03
+      ]
+    }
+  ],
+  "testPose": {
+    "p": [
+      0.1841,
+      0,
+      0
+    ],
+    "q": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "cradle": {
+    "base": "A2",
+    "cushion": {
+      "rate": 220,
+      "damping": 120,
+      "tear": 0.09
+    },
+    "probe": {
+      "base": "A4",
+      "rate": 140,
+      "damping": 180
+    },
+    "bend": {
+      "stiffness": 0.035,
+      "damping": 0.00018
+    }
+  },
+  "source": "试验位置取原剖面图的图形位置，旋转沿虚拟弹原局部轴。台架传感器按游戏接触载荷施加有限外力，全部参数只供游戏使用。",
+  "testContact": {
+    "a": "B5",
+    "b": "E10",
+    "output": "E1",
+    "support": "A1",
+    "direction": [
+      1,
+      0,
+      0
+    ],
+    "pickup": [
+      0,
+      -1,
+      0
+    ],
+    "gain": 16,
+    "rating": 5
+  }
+}

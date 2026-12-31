@@ -1,0 +1,201 @@
+<div id="proofroom">
+<style>/*CSS*/</style>
+<header>
+ <div class="mark"><svg viewBox="0 0 36 36" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="18" cy="18" r="13"/><path d="M18 0V10M18 26V36M0 18H10M26 18H36"/><circle cx="18" cy="18" r="3" fill="currentColor"/></svg>样枪试制室</div>
+ <nav aria-label="选择样枪">
+  <button id="sten" aria-pressed="true">斯登 Mk II</button>
+  <button id="m3" aria-pressed="false">M3<span> 冲锋枪</span></button>
+  <button id="kar98k" aria-pressed="false">Kar98k</button>
+  <button id="m1911" aria-pressed="false">M1911</button>
+  <button id="library" aria-pressed="false" aria-haspopup="dialog">枪库<svg class="icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+ </nav>
+ <div class="seg rooms" aria-label="切换工作区域">
+  <button id="outside" aria-pressed="true">整枪</button>
+  <button id="xray" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><path d="M2 12q10-15 20 0Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.5"/></svg>透视</button>
+  <button id="design" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><path d="m15 6 3-3 3 3-3 3M15 6 4 17l-1 4 4-1L18 9z"/></svg>编辑</button>
+  <button id="teardown" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>拆装</button>
+ </div>
+ <div class="tools">
+  <button id="wearToggle" role="switch" aria-checked="true" aria-label="零件磨损">磨损<i></i><span id="wearState" aria-hidden="true">开</span></button>
+  <button id="sound" aria-label="音效开关" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg><span>音效</span></button>
+  <button id="help"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-1.3 1-2 1-2 3M12 17h.1"/></svg>操作</button>
+ </div>
+</header>
+<div id="assemblySpace">
+<div class="studio">
+ <div class="stamp"><div class="model"><span id="model">STEN Mk II</span><span id="caliber">9×19 mm</span></div><div class="sub" id="country">英国　斯登冲锋枪</div></div>
+ <div class="rounds"><b id="count">32</b><span> / <span id="capacity">32</span></span><div id="ammo"></div></div>
+ <div id="cameraHint" hidden>右键旋转　中键平移　滚轮缩放</div>
+ <div id="wear" hidden><span id="wearText"></span><meter id="life" min="0" max="100" value="100" aria-label="剩余耐久"></meter><button id="retry" hidden>重试本稿</button></div>
+ <canvas id="viewer" aria-label="三维样枪，拖动空白旋转，双指平移和缩放"></canvas>
+ <canvas id="layer" aria-label="自由视角编辑，拖动零件或点按绘图，双指平移和缩放" hidden></canvas>
+ <div id="points">
+  <span class="pin" hidden aria-hidden="true"><span>拖动拉机柄</span></span>
+  <span class="pin" hidden aria-hidden="true"><span>拖动弹匣</span></span>
+  <span class="pin" hidden aria-hidden="true"><span>按住扳机</span></span>
+  <span class="pin" hidden aria-hidden="true"><span>合上防尘盖</span></span>
+  <span id="releasePin" class="pin" hidden aria-hidden="true"><span>弹匣释放钮</span></span>
+  <span id="sparePin" class="pin" hidden aria-hidden="true"><span>备用弹匣</span></span>
+  <span id="socketMark" hidden aria-hidden="true"></span>
+ </div>
+ <span id="gesture" hidden></span>
+ <div id="loading" role="status">正在载入样枪…</div>
+ <div class="views">
+  <div class="seg viewset">
+   <button id="persp" aria-pressed="true">全景</button><button id="left" aria-pressed="false">左视</button><button id="right" aria-pressed="false">右视</button><button id="top" aria-pressed="false">俯视</button><button id="section" hidden aria-pressed="false">局部</button>
+  </div>
+  <button id="tableView" hidden>全台</button>
+  <button id="benchSee" hidden aria-pressed="false">透视</button>
+  <button id="mag" aria-pressed="false">备用匣</button>
+  <button id="focusPart" hidden aria-label="聚焦所选零件">聚焦</button>
+  <button id="shellHide" hidden aria-pressed="false">隐去外壳</button>
+  <button id="markers" aria-pressed="true">标记</button>
+  <span class="hint">右键旋转，中键平移，滚轮缩放</span>
+  <div class="zoom"><button id="out" aria-label="缩小">−</button><button id="in" aria-label="放大">＋</button></div>
+  <button id="slow" aria-pressed="false"><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="13" r="8"/><path d="M9 2h6M12 5v-3M12 8v5l3 1"/></svg>慢放 ¼×</button>
+  <button id="touchTrigger" aria-pressed="false">按住扳机</button>
+ </div>
+</div>
+<aside id="benchPanel" hidden aria-label="拆装工作台">
+ <div class="benchTop">
+  <h2>零件清册</h2><span id="partCount"></span>
+ </div>
+ <div class="benchMode seg" aria-label="鼠标和触控操作">
+  <button id="takeMode" aria-pressed="true">拆装</button>
+  <button id="tryMode" aria-pressed="false">试动</button>
+ </div>
+ <div id="partTabs" aria-label="筛选零件" role="group"></div>
+ <div id="partRows" role="group" aria-label="选择部件"></div>
+ <div class="benchTools">
+  <div class="benchInfo"><strong id="partSelected">选取零件</strong><span id="partStatus"></span></div>
+  <p id="benchHint" role="status">拖出模型上的部件，也可以从清册选取。</p>
+  <button id="contactPart" hidden></button>
+  <div class="benchActions"><button id="locatePart">聚焦</button><button id="turnPart">翻动</button><button id="partAction">取下</button></div>
+  <section class="inspection" aria-label="物理检查">
+   <div class="inspectHead">
+    <button id="physicsToggle" role="switch" aria-checked="false" aria-controls="physicsData">物理检查<i aria-hidden="true"></i></button>
+    <strong id="physicsTarget" hidden></strong>
+   </div>
+   <div id="physicsData" hidden>
+    <div class="inspectHead"><b id="physicsKind"></b><span id="physicsSource"></span></div>
+    <table aria-label="六轴约束">
+     <tr><th scope="row">平移</th><td>Tx <b></b></td><td>Ty <b></b></td><td>Tz <b></b></td></tr>
+     <tr><th scope="row">转动</th><td>Rx <b></b></td><td>Ry <b></b></td><td>Rz <b></b></td></tr>
+    </table>
+    <table aria-label="物理测试数据">
+     <tr><th scope="row">位移</th><td data-metric="displacement"></td><td>m</td></tr>
+     <tr><th scope="row">线速度</th><td data-metric="speed"></td><td>m/s</td></tr>
+     <tr><th scope="row">冲量</th><td data-metric="impulse"></td><td>N s</td></tr>
+     <tr><th scope="row">能量</th><td data-metric="energy"></td><td>J</td></tr>
+     <tr><th scope="row">干涉量</th><td data-metric="penetration"></td><td>m</td></tr>
+    </table>
+    <details><summary>读数说明</summary>轴相对支承，散件按世界轴。位移从选中时的质心算，冲量为单步法向合计，能量为动能。</details>
+   </div>
+  </section>
+ </div>
+</aside>
+</div>
+<div id="cycleBar" hidden>
+ <strong id="serial">虚拟弹</strong>
+ <div id="stages" aria-label="定位回放阶段"><button id="step1">推弹</button><button id="step2">入膛</button><button id="step3">击发</button><button id="step4">抽壳</button><button id="step5">抛壳</button></div>
+ <span id="cycleHint">试射后可点击阶段回看</span>
+</div>
+<div class="rack">
+ <div class="readiness">
+  <div id="stateLine"><i id="lamp"></i><strong id="state" role="status">手动操作</strong><span id="version">原样</span></div>
+  <div id="message">向左拖动拉机柄或曲柄。</div>
+ </div>
+ <div class="actions">
+  <select id="preset" aria-label="当前射击模式"><option value="0">连发</option><option value="1">单发</option><option value="2" hidden>三连发</option></select>
+  <div class="inputState"><span id="triggerState">扳机松开</span><span id="mouseHint">左键拖动，右键松手，空格控制扳机</span></div>
+ </div>
+</div>
+<div id="designer" hidden>
+ <div class="editMain">
+  <div class="row"><h2>零件编辑</h2><button id="undo">撤销</button><button id="basePlan">恢复原样</button><button class="accent" id="try">返回透视</button></div>
+  <div class="row" id="selection"></div>
+  <div class="row line"><button id="newPlate">＋ 绘制板件</button><button id="cancelDraw" hidden>取消</button><button id="drill">画孔</button><button id="remove">删除</button><button id="hideItem">隐藏</button><button id="resetOne">复原此件</button></div>
+  <div class="pairs">
+  <label>轮廓 <input id="widthValue" type="range" min="50" max="160" step="5"><output id="widthOut"></output></label>
+  <label>厚度 <input id="depthValue" type="range" min="25" max="250" step="5"><output id="depthOut"></output></label>
+  </div>
+  <div id="tip" role="status">拖动选中的示意件，切换俯视调整另一方向。</div>
+ </div>
+ <div class="editParams">
+  <div class="row"><h2 id="chosen">枪机</h2><span id="surfaceText">材质（游戏相对量）</span></div>
+  <div id="materials" role="group" aria-label="零件材质"></div>
+  <div id="matTip"></div>
+  <div class="pairs">
+   <label>重量 <input type="range" id="weightValue"><output id="weightOut"></output></label>
+   <label>摩擦 <input type="range" id="frictionValue"><output id="frictionOut"></output></label>
+   <label>回弹 <input type="range" id="bounceValue"><output id="bounceOut"></output></label>
+   <label>韧性 <input type="range" id="toughnessValue"><output id="toughnessOut"></output></label>
+  </div>
+  <div class="row line"><label>弹量<select id="capInput"><option value="32">32</option><option>12</option><option>18</option><option>24</option></select></label>
+  <label>模式<select id="editPreset"><option value="0">连发</option><option value="1">单发</option><option value="2">自定三连发</option></select></label>
+  <button id="lockDraft">定型</button><button id="fromSaved">取回</button></div>
+ </div>
+</div>
+<div class="workbench">
+ <section class="edit">
+  <div class="panelhead">
+   <h2>活动件特写</h2>
+   <div class="seg sel" aria-label="选择观察部位"><button id="part0" aria-pressed="true">拉机柄</button><button id="part1" aria-pressed="false">弹匣</button><button id="part2" aria-pressed="false">扳机</button><button id="part3" aria-pressed="false" hidden>内构</button></div>
+   <button id="restore">恢复原样</button>
+  </div>
+  <div class="detailbox"><canvas id="detail" aria-label="跟随枪身的活动件放大视图"></canvas><span id="releaseMark" aria-hidden="true" hidden></span><span id="detailHint"></span><span id="zoomTitle" hidden>弹膛特写</span></div>
+  <div class="foot">
+   <strong id="partTitle">拉机柄</strong>
+   <span id="rangeLabel">装配间隙</span>
+   <button id="save">定型</button><button id="recover">取回</button>
+  </div>
+ </section>
+ <section class="record">
+  <div class="panelhead">
+   <h2>运动记录</h2>
+   <div class="seg conditions"><button id="clean" aria-pressed="true">标准</button><button id="dust" aria-pressed="false">积尘</button><button id="highDrag" aria-pressed="false">高阻</button></div>
+  </div>
+  <div class="summary"><strong id="number">等待试射</strong><span id="result">相对位移</span><span id="momentum" aria-label="碰撞动量与门槛，游戏相对量">动量 — / 75</span></div>
+  <div class="plotbox">
+   <canvas id="trace" aria-label="外露活动件相对枪身的位移"></canvas>
+   <div id="empty">试射或晃动样枪，记录活动件的运动</div>
+  </div>
+  <div class="replay">
+   <button id="play">回放</button>
+   <input type="range" min="0" step="1" value="0" max="1" id="time" aria-label="逐帧查看运动">
+   <span id="frame">0 / 0</span>
+   <button id="impact">峰值帧</button>
+  </div>
+  <div class="foot"><span id="inspect">拖动时间条，切换部位查看同一帧</span><button id="touch" hidden>接触帧</button><button id="exit" hidden>结束回放</button></div>
+ </section>
+</div>
+<dialog id="libraryDialog" aria-labelledby="libraryTitle">
+ <div class="libraryTitle"><h2 id="libraryTitle">样枪库</h2><span id="libraryCount"></span><button id="libraryClose">关闭</button></div>
+ <div id="libraryList"></div>
+ <p>每款样枪单独保存编辑稿和拆下的物件。清册按游戏分件计数，内部运动使用简化模型。</p>
+</dialog>
+<div id="guide" hidden>
+ <section role="dialog" aria-labelledby="guideTitle" aria-modal="true">
+  <div class="panelhead"><h2 id="guideTitle">操作说明</h2><button id="close">关闭</button></div>
+  <ol>
+   <li><b>直接上手。</b> 拖动模型上的活动件，也可以直接操作下方特写。<span class="touchOnly">拖动时，另一根手指也能按住右下角的扳机键。双指在画布上捏合或分开可缩放，一起移动可平移。</span><span class="mouseOnly">点住模型上的扳机或按住空格施力。拖动其他零件时也能使用空格。</span>所有行程、碰撞和得分都采用游戏设定。</li>
+   <li><b>拆装。</b> 直接拖动零件，或在清册选中后按「取下」。金色标出选中件，绿色显示原位。「聚焦」能找回落在远处的小件。「装回」会尝试找一条通路，拖动即可打断。遇到阻挡，可点提示选中挡住它的部件。游戏模型中封在同一外壳内的组合面会使用拆装辅助。松手后，零件与台面、手绘板和其他散件照常碰撞。切到「试动」操作活动件。</li>
+   <li id="variantGuide" hidden></li>
+   <li id="karGuide" hidden><b>Kar98k 手动单发。</b> 向左拖拉柄标记，再向右拖回。松手可停在中途。透视中能看到虚拟弹和冲击块。弹仓有空位时，把拉柄标记拖到左端，点「桥夹」后向下拖动新标记。特写会显示补充进度。拆装台可聚焦弹仓底板、底板卡扣和卡扣回位簧，打开物理检查查看各自的接触和自由度。</li>
+   <li id="coltGuide" hidden><b>M1911 半自动。</b> 向握把方向拖套筒标记，松手看回弹。每次按下扳机，模型都会记录一次输入。按住释放钮让弹匣自行滑落，也可直接拖动。切到透视可观察击锤。显示「空仓挂机」时，补充虚拟弹后轻拖套筒标记再松手。</li>
+   <li id="magGuide"><b>手动换匣。</b> 在模型或特写中按住释放钮，直接拖出弹匣，松手后按钮回弹。也可以直接拉弹匣检查卡合。把备用匣或拾起的弹匣对准匣口插入。</li>
+   <li><b>观察旷量。</b> 特写下方显示装配允许的活动范围，数值为游戏相对量。拖动枪身，曲线记录实际位移。修改轮廓、厚度或位置后可重复观察。<span class="mouseOnly">右键单击枪身松手，左键单击拾起。</span><span class="touchOnly">双击枪身松手，单击拾起。</span></li>
+   <li><b>碰撞动量。</b> 按游戏中活动件的重量和碰撞速度计分，门槛为 75。松开扳机后仍可能击发。点「碰撞」或「破裂帧」核对当时的重量和扳机输入。动量不足时，未击发的虚拟弹会留在模型里。</li>
+   <li><b>透视与回放。</b> 内构特写中，铜色亮起表示相互接触。试射后点「推弹」到「抛壳」任一阶段，跟踪同一枚虚拟弹。拖动曲线或时间条逐帧查看。点「结束回放」返回操作。</li>
+   <li><b>自由视角。</b> 拖动空白处旋转。<span class="mouseOnly">也可用右键旋转，中键平移，滚轮以指针为中心缩放。</span><span class="touchOnly">双指可在绘图时调整视角。从工具栏或画布外滑动可滚动页面。</span>左视、右视、俯视保留缩放和中心。「全景」重置构图，「局部」放大内构。点「聚焦」查看选中件。拖选框移动零件。</li>
+   <li><b>绘图。</b> 在侧视或俯视下选「绘制板件」，逐点画外形，点起点闭合。板件固定在枪身上，端面、侧壁和孔壁都按画出的网格碰撞。橙点标出接触位置，点「板件接触」「零件接触」或「破裂帧」回看。隐藏板件可以临时移除它的碰撞。</li>
+   <li><b>材质试验。</b> 选中零件后点击材质样片，微调重量、摩擦、回弹和韧性。数值是游戏相对量，100% 为原始设定。关闭顶栏「磨损」可暂停损伤和破裂，已有损伤保留。点「重试本稿」用同一份设计重新试验。</li>
+   <li><b>保存设计。</b> 每把样枪可各定型一版，包含布局、材质、板件、模式和弹量。试验损伤不会写入定型稿。</li>
+  </ol>
+  <p><span id="autoGuide">斯登可切换单发和连发，拉机柄随枪机运动。早期 M3 只有连发，右侧曲柄独立回位，防尘盖也参与游戏接触计算。「自定」为游戏预设。</span>透视只改变外壳的显示。零件使用游戏模型和相对量，标记、文字和高亮环不参与碰撞。</p>
+  <p class="refs">馆藏参考　加拿大第 48 高地团博物馆　1943 年斯登 Mk II（T 形枪托）<br>澳大利亚战争纪念馆　M3 藏品 REL/03050<br>Kar98k　REL/19354.001　M1911　REL27837.001</p>
+  <div class="keys mouseOnly"><span>左键抓取</span><span>右键松手</span><span>滚轮缩放</span><span>空格扳机</span></div>
+ </section>
+</div>
+</div>
+<script type="module">/*JS*/</script>

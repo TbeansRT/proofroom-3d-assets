@@ -1,0 +1,12 @@
+.\work\range-checks-1230\offline-qa\run-8ujShx .\work\range-checks-1230\candidate2.html c2466e848f6815917dd8a90c3da5d03c4cdf2d47261353f7a618f497ac0547b1
+online false
+1-before SMLE Mk III 机身与桥座 在位 58 / 58 在位 拖出金色部件或点「取下」。可切换透视观察内层。 取下
+1-400 SMLE Mk III 机身与桥座 已取下 57 / 58 在位 金色是选中件，绿色是原位。拖动拿起，松手放下。 装回
+1-1800 SMLE Mk III 机身与桥座 已松开 57 / 58 在位 碰到 击针，可先移开它或换个方向拖动。 装回
+1-7000 SMLE Mk III 机身与桥座 已松开 57 / 58 在位 碰到 击针，可先移开它或换个方向拖动。 装回
+1-back SMLE Mk III 机身与桥座 在位 58 / 58 在位 已装回 · 机身与桥座 取下
+2-before SMLE Mk III 机身与桥座 在位 58 / 58 在位 已装回 · 机身与桥座 取下
+2-400 SMLE Mk III 机身与桥座 已取下 57 / 58 在位 金色是选中件，绿色是原位。拖动拿起，松手放下。 装回
+2-1800 SMLE Mk III 机身与桥座 已松开 57 / 58 在位 碰到 击针，可先移开它或换个方向拖动。 装回
+2-7000 SMLE Mk III 机身与桥座 已松开 57 / 58 在位 碰到 击针，可先移开它或换个方向拖动。 装回
+2-back SMLE Mk III 机身与桥座 在位 58 / 58 在位 已装回 · 机身与桥座 取下

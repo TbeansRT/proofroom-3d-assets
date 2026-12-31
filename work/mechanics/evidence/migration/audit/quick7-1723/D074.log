@@ -1,0 +1,91 @@
+{"stage":"read","ms":89.3175,"data":"D074"}
+{"stage":"state","ms":311.9646,"data":{"tick":0,"changes":[],"parts":65,"links":53}}
+{"stage":"release","ms":316.1859,"data":["joint-A1-A2","joint-A2-A3","joint-A2-A4","joint-A1-B1","joint-E4-E1","joint-A2-E1"]}
+{"stage":"state","ms":444.1774,"data":{"tick":1,"changes":[{"type":"detach","id":"joint-A1-A2","reason":"手动解除"},{"type":"detach","id":"joint-A2-A3","reason":"手动解除"},{"type":"detach","id":"joint-A2-A4","reason":"手动解除"},{"type":"detach","id":"joint-A1-B1","reason":"手动解除"},{"type":"detach","id":"joint-E4-E1","reason":"手动解除"},{"type":"detach","id":"joint-A2-E1","reason":"手动解除"}],"parts":65,"links":47}}
+{"stage":"replayed","ms":645.7324,"data":1}
+{"stage":"refit","ms":645.8357,"data":["joint-A1-A2","joint-A2-A3","joint-A2-A4","joint-A1-B1","joint-E4-E1","joint-A2-E1"]}
+{"stage":"state","ms":701.4174,"data":{"tick":2,"changes":[{"type":"misaligned","id":"joint-A1-A2","offset":0.00035851006103895425,"angle":0.0018870906799945287},{"type":"misaligned","id":"joint-A2-A3","offset":0.00039354052214331063,"angle":0.000045118292099001065},{"type":"misaligned","id":"joint-A2-A4","offset":0.0003037389381780528,"angle":0.0016780436091548756},{"type":"misaligned","id":"joint-A1-B1","offset":0.00026279098906311455,"angle":0.013533908566426302},{"type":"attach","id":"joint-E4-E1"},{"type":"misaligned","id":"joint-A2-E1","offset":0.0008518224679456612,"angle":0}],"parts":65,"links":48}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    'bond-01',
+    'bond-02',
+    'bond-03',
+    'bond-04',
+...
+    'bond-17',
+-   'joint-A1-A2',
+    'joint-A1-A5',
+    'joint-A1-A6',
+-   'joint-A1-B1',
+    'joint-A1-B2',
+    'joint-A1-B5',
+    'joint-A1-E10',
+    'joint-A1-E11',
+    'joint-A1-E12',
+    'joint-A1-E13',
+-   'joint-A2-A3',
+-   'joint-A2-A4',
+    'joint-A2-D1',
+    'joint-A2-D2',
+-   'joint-A2-E1',
+    'joint-A2-E14',
+    'joint-A2-E3',
+    'joint-A2-E6',
+    'joint-A2-E7',
+    'joint-A2-E9',
+
+    at check (work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:20:10)
+    at work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:58:14 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'bond-01',      'bond-02',      'bond-03',
+    'bond-04',      'bond-05',      'bond-06',
+    'bond-07',      'bond-08',      'bond-09',
+    'bond-10',      'bond-11',      'bond-12',
+    'bond-13',      'bond-14',      'bond-15',
+    'bond-16',      'bond-17',      'joint-A1-A5',
+    'joint-A1-A6',  'joint-A1-B2',  'joint-A1-B5',
+    'joint-A1-E10', 'joint-A1-E11', 'joint-A1-E12',
+    'joint-A1-E13', 'joint-A2-D1',  'joint-A2-D2',
+    'joint-A2-E14', 'joint-A2-E3',  'joint-A2-E6',
+    'joint-A2-E7',  'joint-A2-E9',  'joint-A4-E8',
+    'joint-A5-B4',  'joint-B2-E13', 'joint-B3-C1',
+    'joint-B3-E2',  'joint-B4-E12', 'joint-C1-E5',
+    'joint-D1-D3',  'joint-E2-E5',  'joint-E4-E1',
+    'joint-E6-E14', 'joint-E7-E8',  'pad-1',
+    'pad-2',        'pad-3',        'pad-4'
+  ],
+  expected: [
+    'bond-01',      'bond-02',      'bond-03',
+    'bond-04',      'bond-05',      'bond-06',
+    'bond-07',      'bond-08',      'bond-09',
+    'bond-10',      'bond-11',      'bond-12',
+    'bond-13',      'bond-14',      'bond-15',
+    'bond-16',      'bond-17',      'joint-A1-A2',
+    'joint-A1-A5',  'joint-A1-A6',  'joint-A1-B1',
+    'joint-A1-B2',  'joint-A1-B5',  'joint-A1-E10',
+    'joint-A1-E11', 'joint-A1-E12', 'joint-A1-E13',
+    'joint-A2-A3',  'joint-A2-A4',  'joint-A2-D1',
+    'joint-A2-D2',  'joint-A2-E1',  'joint-A2-E14',
+    'joint-A2-E3',  'joint-A2-E6',  'joint-A2-E7',
+    'joint-A2-E9',  'joint-A4-E8',  'joint-A5-B4',
+    'joint-B2-E13', 'joint-B3-C1',  'joint-B3-E2',
+    'joint-B4-E12', 'joint-C1-E5',  'joint-D1-D3',
+    'joint-E2-E5',  'joint-E4-E1',  'joint-E6-E14',
+    'joint-E7-E8',  'pad-1',        'pad-2',
+    'pad-3',        'pad-4'
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3
+

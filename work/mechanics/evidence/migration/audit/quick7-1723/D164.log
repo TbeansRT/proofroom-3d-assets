@@ -1,0 +1,90 @@
+{"stage":"read","ms":92.9458,"data":"D164"}
+{"stage":"state","ms":339.527,"data":{"tick":0,"changes":[],"parts":63,"links":52}}
+{"stage":"release","ms":343.2208,"data":["joint-E1-A1","joint-A1-A2","joint-A1-A4","joint-E1-B3","joint-E4-E2","joint-A1-E2"]}
+{"stage":"state","ms":475.5688,"data":{"tick":1,"changes":[{"type":"detach","id":"joint-E1-A1","reason":"手动解除"},{"type":"detach","id":"joint-A1-A2","reason":"手动解除"},{"type":"detach","id":"joint-A1-A4","reason":"手动解除"},{"type":"detach","id":"joint-E1-B3","reason":"手动解除"},{"type":"detach","id":"joint-E4-E2","reason":"手动解除"},{"type":"detach","id":"joint-A1-E2","reason":"手动解除"}],"parts":63,"links":46}}
+{"stage":"replayed","ms":659.4336,"data":1}
+{"stage":"refit","ms":659.522,"data":["joint-E1-A1","joint-A1-A2","joint-A1-A4","joint-E1-B3","joint-E4-E2","joint-A1-E2"]}
+{"stage":"state","ms":720.8586,"data":{"tick":2,"changes":[{"type":"misaligned","id":"joint-E1-A1","offset":0.00025426322374015397,"angle":0.0008848712916266224},{"type":"misaligned","id":"joint-A1-A2","offset":0.0005335499013194701,"angle":0.002241278983687016},{"type":"misaligned","id":"joint-A1-A4","offset":0.0004412028369085058,"angle":0.0013603059554498041},{"type":"attach","id":"joint-E1-B3"},{"type":"attach","id":"joint-E4-E2"},{"type":"misaligned","id":"joint-A1-E2","offset":0.0004902663518844409,"angle":0}],"parts":63,"links":48}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    'bond-01',
+    'bond-02',
+    'bond-03',
+    'bond-04',
+...
+    'bond-17',
+-   'joint-A1-A2',
+-   'joint-A1-A4',
+    'joint-A1-D1',
+    'joint-A1-D2',
+    'joint-A1-E14',
+-   'joint-A1-E2',
+    'joint-A1-E6',
+    'joint-A1-E7',
+    'joint-A1-E9',
+    'joint-A3-B2',
+    'joint-A3-B5',
+...
+    'joint-C1-E5',
+-   'joint-E1-A1',
+    'joint-E1-B3',
+    'joint-E1-B4',
+    'joint-E1-E10',
+    'joint-E1-E11',
+    'joint-E1-E12',
+
+    at check (work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:20:10)
+    at work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:58:14 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'bond-01',      'bond-02',      'bond-03',
+    'bond-04',      'bond-05',      'bond-06',
+    'bond-07',      'bond-08',      'bond-09',
+    'bond-10',      'bond-11',      'bond-12',
+    'bond-13',      'bond-14',      'bond-15',
+    'bond-16',      'bond-17',      'joint-A1-D1',
+    'joint-A1-D2',  'joint-A1-E14', 'joint-A1-E6',
+    'joint-A1-E7',  'joint-A1-E9',  'joint-A3-B2',
+    'joint-A3-B5',  'joint-A3-B6',  'joint-A3-E13',
+    'joint-A3-E15', 'joint-A4-E8',  'joint-B1-C1',
+    'joint-B1-E3',  'joint-B2-E13', 'joint-B4-E12',
+    'joint-C1-E5',  'joint-E1-B3',  'joint-E1-B4',
+    'joint-E1-E10', 'joint-E1-E11', 'joint-E1-E12',
+    'joint-E15-E1', 'joint-E3-E5',  'joint-E4-E2',
+    'joint-E6-E14', 'joint-E7-E8',  'pad-1',
+    'pad-2',        'pad-3',        'pad-4'
+  ],
+  expected: [
+    'bond-01',      'bond-02',      'bond-03',
+    'bond-04',      'bond-05',      'bond-06',
+    'bond-07',      'bond-08',      'bond-09',
+    'bond-10',      'bond-11',      'bond-12',
+    'bond-13',      'bond-14',      'bond-15',
+    'bond-16',      'bond-17',      'joint-A1-A2',
+    'joint-A1-A4',  'joint-A1-D1',  'joint-A1-D2',
+    'joint-A1-E14', 'joint-A1-E2',  'joint-A1-E6',
+    'joint-A1-E7',  'joint-A1-E9',  'joint-A3-B2',
+    'joint-A3-B5',  'joint-A3-B6',  'joint-A3-E13',
+    'joint-A3-E15', 'joint-A4-E8',  'joint-B1-C1',
+    'joint-B1-E3',  'joint-B2-E13', 'joint-B4-E12',
+    'joint-C1-E5',  'joint-E1-A1',  'joint-E1-B3',
+    'joint-E1-B4',  'joint-E1-E10', 'joint-E1-E11',
+    'joint-E1-E12', 'joint-E15-E1', 'joint-E3-E5',
+    'joint-E4-E2',  'joint-E6-E14', 'joint-E7-E8',
+    'pad-1',        'pad-2',        'pad-3',
+    'pad-4'
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3
+

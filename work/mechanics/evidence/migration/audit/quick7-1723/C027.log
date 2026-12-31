@@ -1,0 +1,78 @@
+{"stage":"read","ms":130.0512,"data":"C027"}
+{"stage":"state","ms":440.1993,"data":{"tick":0,"changes":[],"parts":64,"links":65}}
+{"stage":"release","ms":446.3274,"data":["joint-A1-A2","joint-C1-A7","joint-A3-A7","joint-A11-A10","joint-A1-B1","joint-B1-B9"]}
+{"stage":"state","ms":642.0371,"data":{"tick":1,"changes":[{"type":"detach","id":"joint-A1-A2","reason":"手动解除"},{"type":"detach","id":"joint-C1-A7","reason":"手动解除"},{"type":"detach","id":"joint-A3-A7","reason":"手动解除"},{"type":"detach","id":"joint-A11-A10","reason":"手动解除"},{"type":"detach","id":"joint-A1-B1","reason":"手动解除"},{"type":"detach","id":"joint-B1-B9","reason":"手动解除"},{"type":"detach","id":"pad-1","reason":"接头拉断"},{"type":"fracture","id":"pad-1","energy":0.00011937255266218328,"parts":["A2","shell-01"]},{"type":"detach","id":"pad-2","reason":"接头拉断"},{"type":"fracture","id":"pad-2","energy":0.00013030581815746083,"parts":["A2","shell-01"]}],"parts":64,"links":57}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    'bond-01',
+    'bond-02',
+    'bond-03',
+    'bond-04',
+...
+    'joint-E8-E9',
+-   'pad-1',
+-   'pad-2',
+    'pad-3',
+    'pad-4'
+  ]
+
+    at check (work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:20:10)
+    at work/mechanics/evidence/migration/audit/quick7-1723/snapshot/tests/migration/quick-t5.mjs:50:13 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'bond-01',       'bond-02',       'bond-03',
+    'bond-04',       'bond-05',       'joint-A1-A11',
+    'joint-A1-A5',   'joint-A1-B4',   'joint-A1-C1',
+    'joint-A1-E6',   'joint-A1-E7',   'joint-A1-E8',
+    'joint-A1-E9',   'joint-A2-D3',   'joint-A2-D5',
+    'joint-A3-A8',   'joint-A5-E2',   'joint-A6-E4',
+    'joint-A9-A12',  'joint-B1-B5',   'joint-B1-B8',
+    'joint-B1-E1',   'joint-B10-B12', 'joint-B11-B13',
+    'joint-B14-E10', 'joint-B4-B10',  'joint-B4-B11',
+    'joint-B4-B14',  'joint-B4-E10',  'joint-B5-B6',
+    'joint-B5-E3',   'joint-B8-B7',   'joint-C1-A3',
+    'joint-C1-A4',   'joint-C1-A9',   'joint-C1-C2',
+    'joint-C1-C3',   'joint-C1-C4',   'joint-C1-C5',
+    'joint-C1-D8',   'joint-C3-C6',   'joint-C3-C7',
+    'joint-C4-C8',   'joint-C4-C9',   'joint-D2-D6',
+    'joint-D3-D1',   'joint-D3-D4',   'joint-D5-D7',
+    'joint-D7-D2',   'joint-E1-E3',   'joint-E2-E4',
+    'joint-E5-E7',   'joint-E6-B3',   'joint-E6-E5',
+    'joint-E8-E9',   'pad-3',         'pad-4'
+  ],
+  expected: [
+    'bond-01',       'bond-02',       'bond-03',
+    'bond-04',       'bond-05',       'joint-A1-A11',
+    'joint-A1-A5',   'joint-A1-B4',   'joint-A1-C1',
+    'joint-A1-E6',   'joint-A1-E7',   'joint-A1-E8',
+    'joint-A1-E9',   'joint-A2-D3',   'joint-A2-D5',
+    'joint-A3-A8',   'joint-A5-E2',   'joint-A6-E4',
+    'joint-A9-A12',  'joint-B1-B5',   'joint-B1-B8',
+    'joint-B1-E1',   'joint-B10-B12', 'joint-B11-B13',
+    'joint-B14-E10', 'joint-B4-B10',  'joint-B4-B11',
+    'joint-B4-B14',  'joint-B4-E10',  'joint-B5-B6',
+    'joint-B5-E3',   'joint-B8-B7',   'joint-C1-A3',
+    'joint-C1-A4',   'joint-C1-A9',   'joint-C1-C2',
+    'joint-C1-C3',   'joint-C1-C4',   'joint-C1-C5',
+    'joint-C1-D8',   'joint-C3-C6',   'joint-C3-C7',
+    'joint-C4-C8',   'joint-C4-C9',   'joint-D2-D6',
+    'joint-D3-D1',   'joint-D3-D4',   'joint-D5-D7',
+    'joint-D7-D2',   'joint-E1-E3',   'joint-E2-E4',
+    'joint-E5-E7',   'joint-E6-B3',   'joint-E6-E5',
+    'joint-E8-E9',   'pad-1',         'pad-2',
+    'pad-3',         'pad-4'
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3
+

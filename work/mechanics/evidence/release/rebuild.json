@@ -1,0 +1,40 @@
+{
+  "live": {
+    "acceptance": {
+      "files": 182,
+      "concatenatedSHA256": "241c17929683aa4cc32ac131b949d752bd40c42e7f605d133a778952e1782f97"
+    },
+    "rigs": {
+      "files": 18,
+      "concatenatedSHA256": "ebea4d5ffa73be724b9c7ae87cbeef2858cc18ece53af79468c21afe84740e30"
+    },
+    "material-rigs": {
+      "files": 6,
+      "concatenatedSHA256": "fbb6317faff6faf6414050f4eff1996f2f09b98db69c7f61da9eecbca2499f6f"
+    },
+    "energy-events": {
+      "rows": 20,
+      "concatenatedSHA256": "c6e41c7004fe1b5c5dd92f6fa7934b704fbb069c66dd202754d3571f864e7454"
+    },
+    "timestep": {
+      "rows": 48,
+      "concatenatedSHA256": "3b9edfd7f9c67c1c616ce1da9b8df7881e0aee029da0c9d6ff1197ee110debd3"
+    }
+  },
+  "cross": {
+    "portableSolver": "e0c6afc332006d9039feb3cd0c876abce95968f8abeaaf01278254a0892067ec",
+    "independentSolver": "ca36d48cd36ac3207c4beae4edb01ca2267cc055c430be2361f172b967a73cf9",
+    "acceptance": 182,
+    "acceptanceTraces": 182,
+    "rigs": 24,
+    "rigsTraces": 18,
+    "energy-events": 20,
+    "material-rigs": 9,
+    "material-rigsTraces": 6,
+    "timestep": 48,
+    "bothChecksSHA256": "5cbe014bdbe5ca28d7be6b8a38fea848aed7d8d67003aa913200bc6253bbfa4d"
+  },
+  "physicalStateOnly": "两种编译的物理记录。剔除实际耗时，保留模拟步数与输入。",
+  "rawWasm": "cc9fca298740139d656725a32a6d83e1ddcb63975caf2bf5fca22198d4ed40c8",
+  "secondWasm": "eac6d085317b77ae1820845e1c574327a2938cd2ef283afe472b84b94f9b17a0"
+}

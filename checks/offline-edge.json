@@ -1,0 +1,148 @@
+{
+  "mode": "edge",
+  "runs": [
+    {
+      "name": "01-样枪试制室-3D原版.html",
+      "hash": "4A4D4FC7BBDD2C99EA7E2E89C0E409CE1C0CCF4517343FCF9DC2850194CBC175",
+      "models": [
+        {
+          "name": "STEN Mk II",
+          "count": 35,
+          "render": "20A374E43A8D6A423AB3D065BCE69DC149EDF95A4050713C2023C0AB1B1E03C9",
+          "bytes": 1769137
+        },
+        {
+          "name": "M3",
+          "count": 40,
+          "render": "FE4C4C93B5B4186C77A9C379FF720DA60B109AD7A2040577C1A76D519C8E41CB",
+          "bytes": 1753806
+        },
+        {
+          "name": "Kar98k",
+          "count": 51,
+          "render": "ECCA57A8DEE69B76A0CC33E1001EEB03E97C5ABD81EA134A70BF1283527847D8",
+          "bytes": 1767550
+        },
+        {
+          "name": "SMLE Mk III",
+          "count": 58,
+          "render": "2ED714B739C92AF01BD88807AD0C0A7D54F814C6A6573BFAEABB89305497A061",
+          "bytes": 1770288
+        },
+        {
+          "name": "GLOCK 17",
+          "count": 30,
+          "render": "C7370DD3560DBFBCE650577AA9D66CC8509FEA835AF895CD2267BF8CCE97784D",
+          "bytes": 1671286
+        },
+        {
+          "name": "P320",
+          "count": 28,
+          "render": "D99C1F7D498AB1FEAE8E5C12551BA440870A5643B7AC73F6221C1DDFBDEDD3D9",
+          "bytes": 1678333
+        },
+        {
+          "name": "PDP",
+          "count": 39,
+          "render": "CB5BF2A98DCE8FC4615233DB86AEF167A8D17E1B32F90B628A39AFAD1B0F786C",
+          "bytes": 1689057
+        },
+        {
+          "name": "M1911",
+          "count": 50,
+          "render": "88516D4D8A5D139DBE176DD99D6C5D48541280A5A225EC5152E8CC0BA2FF785E",
+          "bytes": 1725501
+        }
+      ],
+      "errors": [],
+      "network": [],
+      "warnings": [
+        "using deprecated parameters for the initialization function; pass a single object instead"
+      ],
+      "title": "样枪试制室　拆装工作台",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "catalog": [
+        "STEN Mk II",
+        "M3",
+        "Kar98k",
+        "M1911",
+        "SMLE Mk III",
+        "GLOCK 17",
+        "P320",
+        "PDP"
+      ],
+      "count": 331
+    },
+    {
+      "name": "02-样枪试制室-3D通用引擎试玩版.html",
+      "hash": "5728A33ADABBFD4B6A4A01C4466E1E93C6B0EEBB7B0DA142073E43372F52DBB6",
+      "models": [
+        {
+          "name": "STEN Mk II",
+          "count": 35,
+          "render": "C4DD2F7F953AFE074FFCB332DA6D9853A60A72BE13F5405555EE97346F7F2A42",
+          "bytes": 293554
+        },
+        {
+          "name": "M3",
+          "count": 40,
+          "render": "FA06E4E1C2BF001BEB71B6A1285B55A4C4A08199FBC5AE9DA9022F2734C611D3",
+          "bytes": 342782
+        },
+        {
+          "name": "Kar98k",
+          "count": 53,
+          "render": "96EFD040C2F789765CDCC46E43787E2674EAD0B417204C449398F62862DAAB3D",
+          "bytes": 268359
+        },
+        {
+          "name": "SMLE Mk III",
+          "count": 58,
+          "render": "95F7A17A9386617ED211C4338B26A6570198A72EB7B2A02FD54D15BB4CF128BC",
+          "bytes": 241609
+        },
+        {
+          "name": "GLOCK 17",
+          "count": 30,
+          "render": "565C96389D9FA70E09398352C818BAB461E7BBF63215EBD051D6B4315F3F4558",
+          "bytes": 354068
+        },
+        {
+          "name": "P320",
+          "count": 28,
+          "render": "F11D747BB0C092140C6502F320221DD111D6652D54DC4D2DF05EC608E92B2731",
+          "bytes": 368334
+        },
+        {
+          "name": "PDP",
+          "count": 39,
+          "render": "60E09D98381A20F858BF2C36259857974651CB9B1C30C0984783981DAEFB2C09",
+          "bytes": 370147
+        },
+        {
+          "name": "M1911",
+          "count": 50,
+          "render": "7732FEC5CF46EB6B703150487FF0175AB79121B7E232F4396541B1030B7BD1BE",
+          "bytes": 388595
+        }
+      ],
+      "errors": [],
+      "network": [],
+      "warnings": [],
+      "title": "样枪试制室",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "catalog": [
+        "STEN Mk II",
+        "M3",
+        "Kar98k",
+        "M1911",
+        "SMLE Mk III",
+        "GLOCK 17",
+        "P320",
+        "PDP"
+      ],
+      "count": 333
+    }
+  ],
+  "version": "159.0.4402.78"
+}
